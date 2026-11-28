@@ -3,6 +3,24 @@
 Follow these rules every time you add or edit a page. They describe how the site already works.
 Do not redesign it.
 
+## Read this first: existing tours are finished
+
+1. **Every tour page on the site today is finished.** The older tours were converted to the
+   current format on 2026-11-28. Do not convert, rework, re-format or re-word any existing tour
+   page. Leave each one as it is.
+2. **Every tour has a tour summary**, except `bear-ridge-and-sea-otter-coast`, which stays as it
+   is for now. Do not add one there unless the owner asks.
+3. **Fiona the Hippo is done.** The owner's changes to it are made. Leave it as it is.
+4. **Photo credits were checked on 2026-11-28.** Do not change an existing credit unless you have
+   verified the real owner, as "Voice, credits, captions and the sitemap" describes.
+5. **The one change you make to an existing tour page** is the older/newer links on the tours
+   next to a new tour (see "Wayfinding links"). Change anything else on an existing page only
+   when the owner asks for that change.
+6. **Every new tour from now on uses the current format**, with all the design rules in this
+   guide: the tour page template, the tour summary as a lead paragraph, photos shown whole with
+   captions below, the share-preview tags, the wayfinding links, and the credit and first-person
+   rules. Follow "Checklist: adding a new tour" below, step by step.
+
 ## Folder layout
 
 ```
@@ -76,22 +94,32 @@ Copy a tour page that already has a `<p class="tour-summary">` (the current form
    `<div class="tour-body">` with the post text.
 4. Extra photos inside the body use `<figure class="photo tilt-l">` or `tilt-r`. Put a
    `<p class="credit">` under any photo that is not Louie's.
-5. End the body with `<p class="on-fb">` linking the original Facebook post, then
-   `<p class="back">` linking back to all tours.
+5. End the body with `<p class="on-fb">` linking the original Facebook post, in the first
+   person: `<p class="on-fb">I posted this on Facebook — <a href="<post address>" target="_blank"
+   rel="noopener">open the original post →</a></p>`. After the body,
+   put the older/newer links (`<nav class="tour-nav">`), then `<p class="back">` linking back
+   to all tours. See "Wayfinding links" below.
 6. The same `<footer>` as every other tour page.
 
 ### The tour summary
 
-Every tour opens with a `<p class="tour-summary">` lead, directly under the `where` line. When an
-older tour without one is converted to the current format, add one.
+Every tour opens with a `<p class="tour-summary">` lead, directly under the `where` line.
 
 **Content format**
 
 - One to three sentences, first person ("I"), in the voice of the Facebook post.
+- Build it from Louie's own words and facts in that post, often its opening sentence or two. Do
+  not add facts the post does not have, and do not write marketing copy. Example: "Wolf Woods is
+  surprisingly the least-visited area in the zoo, so come along and I'll tell you about it,
+  starting at the sign."
 - Say where I am and what I saw: the zoo, the area, and the animals or moments worth the visit.
   It is the hook, so keep it short.
 - **The first body paragraph must not repeat or restate it.** The body picks up where the summary
-  stops. Avoid the Glacier Run pattern, where the summary and the first body paragraph both open
+  stops. If the summary is the post's opening sentence, move that sentence up out of the body
+  rather than copying it. If the whole post is one sentence, the summary holds it and the body
+  keeps only the Facebook line.
+- The page's meta description, `og:description` and the `Article` JSON-LD `description` all
+  carry the same text as the summary. Avoid the Glacier Run pattern, where the summary and the first body paragraph both open
   "Glacier Run at Louisville Zoo…".
 - Plain text only: no links, photo credits or build notes.
 
@@ -103,17 +131,97 @@ older tour without one is converted to the current format, add one.
 - The style lives in one rule in `assets/theme.css`. Never restyle it inline in a page. To change
   how every summary looks, change that one rule.
 
+## Wayfinding links
+
+Every tour page carries these links, so a visitor can move between tours without going back to
+the top of the home page.
+
+| Link | Where it is | Write it like this |
+| --- | --- | --- |
+| Header "Photo Tours" | `<header class="top">` | `<a href="https://dmoneyoh.github.io/SafariLouieDotCom/#tours">Photo Tours</a>` |
+| Zoo name | inside `<p class="where">` | `<a href="../../?zoo=<zoo key>#tours"><zoo name></a>`, then the rest of the line as text |
+| Older and newer tours | directly above `<p class="back">` | see below |
+| "All photo tours" | `<p class="back">` | `<a href="https://dmoneyoh.github.io/SafariLouieDotCom/#tours">&larr; All photo tours</a>` |
+
+`#tours` is the tour grid on the home page, below the hero.
+
+### The zoo name
+
+Link the zoo name only when the tour's home card has a real zoo as its `data-zoo`, and only when
+the `where` line starts with that zoo's name. The home page reads `?zoo=` from the address and
+shows that zoo's tours.
+
+| `data-zoo` | Zoo name as written in the `where` line |
+| --- | --- |
+| `columbus` | `Columbus Zoo &amp; Aquarium` |
+| `cincinnati` | `Cincinnati Zoo &amp; Botanical Garden` |
+| `louisville` | `Louisville Zoo` |
+| `disney` | `Disney&#x27;s Animal Kingdom` |
+| `newport` | `Newport Aquarium` |
+
+Example: `<p class="where"><a href="../../?zoo=columbus#tours">Columbus Zoo &amp; Aquarium</a> · Photo Tour #6</p>`.
+
+Leave the `where` line as plain text when the card's `data-zoo` is `more` (Akron, Detroit, The
+Wilds, field notes and other places), or when the line does not start with the zoo's name (for
+example "Newport, Kentucky").
+
+### Older and newer tours
+
+The tours form one chain in the same order as the home page grid, newest first. That order
+follows each tour's date (the `<time datetime>` on the page). When two tours share a date, the
+home page grid decides which comes first.
+
+A tour in the middle of the chain carries both links:
+
+```html
+<nav class="tour-nav" aria-label="Older and newer tours"><a href="../<older tour slug>/">&larr; Older tour</a> &middot; <a href="../<newer tour slug>/">Newer tour &rarr;</a></nav>
+```
+
+The newest tour has only the older link, and the oldest tour has only the newer link. Leave out
+the `&middot;` when there is only one link:
+
+```html
+<nav class="tour-nav" aria-label="Older and newer tours"><a href="../<older tour slug>/">&larr; Older tour</a></nav>
+```
+
+The style lives in `.tour-nav` in `assets/theme.css`. Do not restyle it in a page.
+
+### When you add a tour
+
+Adding a tour changes the links on its neighbours. This is the one change you make to an existing
+tour page when you add a new one.
+
+**A new newest tour** (the usual case, its card goes first on the home page):
+
+1. The new tour gets only the older link, pointing at the tour that was newest before it.
+2. On that previous newest tour, add the newer link pointing at the new tour, with the
+   `&middot;` between the two links.
+
+**A tour that goes between two existing tours** (a backfill of an older post, placed in the home
+grid by its date):
+
+1. The new tour gets both links: older to the tour just below its card in the home grid, newer
+   to the tour just above it.
+2. On the tour just above it (the newer neighbour), change the older link to the new tour.
+3. On the tour just below it (the older neighbour), change the newer link to the new tour.
+
+Then check: following "Older tour" from the newest tour reaches every tour once, in home-page
+order, and ends at the oldest tour.
+
 ## Home page patterns
 
 - Each tour has one card: `<article id="<tour-slug>" class="tour" data-zoo="...">` holding
   `<a class="tour-link" href="tours/<tour-slug>/">`, a `polaroid` photo with a `hand` caption, and a
   `tour-body` with date, zoo and tour number, `<h3>` title, summary and "Read the full tour".
+- The card's `summary` is the same text as the tour page's `<p class="tour-summary">`, in the
+  first person, and the tour's `blogPost` `"description"` in the JSON-LD matches it.
 - `data-zoo` is one of `columbus`, `cincinnati`, `louisville`, `newport`, `disney` or `more`.
 - The newest tour card goes first.
 - The hero slides at the top use the `home-hero-*` photos.
 - When you add a tour, also add it in three more places, copying the shape of the entries already
   there: the `blogPost` list and the `ItemList` (raise `numberOfItems` by one) in the JSON-LD near
-  the top of `index.html`, and a `<url>` line for `tours/<tour-slug>/` in `sitemap.xml`.
+  the top of `index.html`, and a `<url>` line for `tours/<tour-slug>/` in `sitemap.xml`. Then
+  update the older/newer links on its neighbouring tours (see "Wayfinding links").
 - The `"image"` in each `blogPost` entry is the same full URL as that tour page's `og:image`.
 
 ## Share previews (Facebook and other sites)
@@ -170,11 +278,19 @@ its `og:image` and `twitter:image`. Keep those pointing at a real file in `asset
 
 ## Voice, credits, captions and the sitemap
 
-- Write every post in the first person: "I", never "Louie". Follow the voice of Louie's own
-  Facebook posts, keep his wording, and tidy only. Do not rewrite it. The one place his name stays
-  is the credit line "Photo by Louie".
+- **The editing standard, in the owner's words:** write the posts so they are "grammatically and
+  punctually correct, but keeping Louie's voice". Fix grammar, punctuation, casing, spacing and
+  misspellings, and remove stray hashtags and Facebook clutter (such as "pictured in this post").
+  Keep his voice, his facts and his phrasing, including "&", "lol", "!!" and his emoji. Where a
+  phrase is garbled, use the most likely reading in his voice. If it really has two readings,
+  leave it as it is. Do not add facts or descriptions, and do not write marketing copy.
+- Write every post in the first person: "I", never "Louie". The one place his name stays in a
+  post is the credit line "Photo by Louie".
+- **The footer stays in the third person.** "Follow him there for the next one" and "thanks for
+  walking with Louie" are the owner's choice. Do not change them.
 - A credit names the real photographer or owner of the photo. Only Louie's own photos say
-  "Photo by Louie". A zoo's photo says, for example, "Photo: Columbus Zoo and Aquarium".
+  "Photo by Louie". A zoo's photo says, for example, "Photo: Columbus Zoo and Aquarium". Never
+  add "Photo by Louie" to a photo that is not his.
 - **Every photo not clearly Louie's gets a discovered, verified credit.** If a photo is not
   specifically attributed to Louie, or Louie says it was taken by someone else or came from
   somewhere else, find out who took it, verify it, and put that credit on the site under the
@@ -194,6 +310,60 @@ its `og:image` and `twitter:image`. Keep those pointing at a real file in `asset
   original", "no watermark" or "alternate hero".
 - `sitemap.xml` lists only real pages: the home page and one `<url>` per tour page. Never add
   `?page=` URLs or other filter or paging addresses.
+
+## Checklist: adding a new tour
+
+Work on a new branch, never on `main`. Then, in order:
+
+1. **Slug.** Make the slug from the tour title (see "Folder layout").
+2. **Photos.** Save each photo as a file in `assets/images/`, named `<tour-slug>.jpg`,
+   `<tour-slug>-2.jpg` and so on, from the full-size original. Never paste a photo as base64.
+3. **Page.** Copy a current tour page (one with a `<p class="tour-summary">`, for example
+   `tours/kilimanjaro-safaris/index.html`) to `tours/<tour-slug>/index.html`. Follow "Tour page
+   template" for the order of the parts.
+4. **Date.** Set the `<time datetime>`, the date text, `article:published_time` and the JSON-LD
+   `datePublished` to the post's date.
+5. **Where line.** Write the zoo and tour number. If the zoo is one of the five in "The zoo
+   name", link the zoo name (see "Wayfinding links").
+6. **Summary.** Write the `<p class="tour-summary">` from the post's own words: one to three
+   first-person sentences (see "The tour summary"). Put the same text in the meta description,
+   `og:description` and the JSON-LD `description`.
+7. **Post text.** Put Louie's post in `<div class="tour-body">`, edited to the standard in
+   "Voice, credits, captions and the sitemap", in the first person. The first paragraph must not repeat
+   the summary.
+8. **Photos on the page.** Use `<figure class="photo">` with a short caption in the
+   `<figcaption>`, below the photo. Write no size or crop on the `<img>`. Keep `alt` text on every
+   photo.
+9. **Credits.** Put a `<p class="credit">` under any photo that is not Louie's, naming the real
+   owner, discovered and verified as "Voice, credits, captions and the sitemap" describes.
+   "Photo by Louie" goes only on his own photos.
+10. **Facebook line.** End the body with `<p class="on-fb">I posted this on Facebook — …</p>`.
+11. **Share previews.** Fill in the share-preview tags once each (see "Share previews"), with the
+    main photo's full address and real size.
+12. **Wayfinding.** Add the older/newer links to the new page, and update them on the
+    neighbouring tours (see "When you add a tour").
+13. **Home page.** Add the tour card (newest first, or by date for a backfill), with the tour
+    summary as its card text, the `blogPost` entry and the `ItemList` entry. Raise `numberOfItems` and every tour count the home page
+    shows, for example "All tours (64)" and that zoo's count in the filter.
+14. **Sitemap.** Add a `<url>` for `tours/<tour-slug>/` in `sitemap.xml`.
+15. **Check.** Open the page and the home page. Every link and photo works, the summary sits
+    under the `where` line, the photo is whole, and "Older tour" and "Newer tour" go to the
+    right pages.
+16. **Change log.** Add a dated entry to `CHANGES.md`.
+
+## Older tours: converted on 2026-11-28 (record only, do not repeat)
+
+The older tours that still had raw Facebook text were converted to the current format once, on
+2026-11-28. This is a record of what that pass did. **It is finished. Do not run it again, and do
+not convert, re-tidy or re-word any existing tour page.**
+
+- Every converted tour got a tour summary built from its own post: the opening sentence or two
+  where that was a first-person lead, otherwise one or two sentences made from the post's own
+  words and facts. The descriptions and the home card text were set to the same text.
+- The post text was edited to the standard under "Voice, credits, captions and the sitemap".
+  Nothing was added.
+- "Louie posted this on Facebook" became "I posted this on Facebook".
+- Credits, captions, `alt` text, photos and share-preview tags were left exactly as they were.
 
 ## Colours and fonts
 

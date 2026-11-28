@@ -22,6 +22,90 @@ Newest entry first. Add an entry for every change to the site: the date, what ch
 **Still unverified.** The sources of the sea lion, red panda, manatee, pygmy hippo, bear, sea
 otter and shark ray photos could not be confirmed, so their credits are unchanged.
 
+## 2026-11-28: Older tours edited for grammar, every tour gets a summary, home cards match
+
+**What changed.**
+
+- **Editing standard:** the owner asked for posts that are "grammatically and punctually correct,
+  but keeping Louie's voice". The older tours that carried Louie's raw Facebook text now have
+  their grammar and punctuation corrected, with his voice, facts and phrasing kept. Garbled
+  phrases use the most likely reading, for example "musty list" became "must-see list", "in toll"
+  became "in tow" and "tigers in gibbons" became "tigers and gibbons". "(pictured in this post)"
+  was removed from Wild Asia, because it pointed at a Facebook photo.
+- **Summaries:** the 15 tours that had no summary now have one, made from their own post's words
+  and facts. Every tour now has a summary, except Bear Ridge & Sea Otter Coast, which stays as it
+  is for now. Each new summary is also the page's description.
+- **Fiona the Hippo:** the paragraph that described the photo now reads "I shared this photo of
+  her with the news." Nothing else on the page changed.
+- **Home page cards:** the card text for the 44 converted tours is now the tour's summary, so it
+  is first person and correctly written. The card for Fiona says "I shared this photo", not
+  "Louie shared". The search-engine copy of each card's text (the `blogPost` description) matches.
+- **Not changed:** the footer stays in the third person ("Follow him there", "thanks for walking
+  with Louie"), by the owner's choice. No photo credit changed on any page, because the owner is
+  reviewing them as a separate step.
+
+**Why.** The owner wants every post written correctly in Louie's voice, and every tour opening
+with a summary.
+
+**What it means for future edits.** `SITE-GUIDE.md` records the editing standard in the owner's
+words, says the footer stays in the third person, says every tour has a summary and that the home
+card text matches it, and says not to change photo credits.
+
+## 2026-11-28: Older tours converted to the current format
+
+**What changed.**
+
+- **44 older tour pages** that still carried raw Facebook text now follow the current format.
+  43 changed. The Whole Newport Aquarium needed no change.
+- **Tour summary:** 29 of them now open with a tour summary. Each one is the post's own opening
+  sentence or two, moved up from the body, so the body does not repeat it. The page's
+  descriptions now carry the same text, as on the tours converted before.
+- **15 have no summary on purpose**, because the post does not open with a first-person
+  sentence that can lead the page. They are listed in `SITE-GUIDE.md` under "Read this first".
+- **Post text:** tidied only. Casing, spacing, run-together sentences ended with a full stop,
+  paragraphs joined or split at sentence ends (a sentence split across two paragraphs is one
+  again), and 22 obvious misspellings (for
+  example "Jospeh" to "Joseph" and "witb" to "with"). Louie's own words stay, including "&",
+  "lol", "!!" and his emoji. Nothing was added.
+- **First person:** "Louie posted this on Facebook" now reads "I posted this on Facebook".
+- Credits, captions, `alt` text, photos, share-preview tags and the home page are unchanged.
+- Fiona the Hippo and Bear Ridge & Sea Otter Coast are unchanged. They wait on the owner's
+  decisions.
+
+**Why.** Two formats sat side by side on the site: 19 tours with a summary and tidy first-person
+text, and 45 with raw Facebook text.
+
+**What it means for future edits.** `SITE-GUIDE.md` now opens with "Read this first": every
+existing tour is finished, so do not convert, rework or re-format any existing tour page. Every
+new tour uses the current format with all the design rules (photos shown whole, captions below,
+the summary as a lead, share previews, the older/newer links, credits and first person). The
+guide has a new step-by-step "Checklist: adding a new tour", and a record of this conversion,
+marked as done and not to be repeated.
+
+## 2026-11-28: Tour pages link to older and newer tours
+
+**What changed.**
+
+- **Older and newer tours:** every tour page now has an "← Older tour · Newer tour →" pair
+  above "All photo tours". The links follow the home page order, newest first, which follows each
+  tour's date. The newest tour (Fiona the Hippo) has only the older link, and the oldest (Polar
+  Frontier) has only the newer link.
+- **"All photo tours" and the header's "Photo Tours"** now go to the tour grid on the home page
+  (`#tours`). Before, they went to the top of the home page, where the hero fills the screen.
+- **Zoo name:** on 50 tour pages, the zoo name under the title now links to the home page
+  filtered to that zoo's tours (for example `?zoo=columbus#tours`). The other 14 stay plain text:
+  13 are filed under "Field notes & more" (Akron, Detroit, The Wilds and other places), and The
+  Whole Newport Aquarium's line reads "Newport, Kentucky", which is not the zoo's name.
+- Two small style rules in `assets/theme.css` (`.tour-nav` and `.where a`) use the existing
+  colours. No post text changed.
+
+**Why.** A tour ended with one link back to the top of the home page, so there was no easy way to
+read the next tour.
+
+**What it means for future edits.** Adding a tour now also means updating the older/newer links
+on its neighbouring tours. `SITE-GUIDE.md` has a new "Wayfinding links" part with the markup and
+the steps, for a new newest tour and for a backfill.
+
 ## 2026-11-28: Tour summary styled as a lead paragraph
 
 **What changed.**
