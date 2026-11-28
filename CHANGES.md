@@ -2,6 +2,35 @@
 
 Newest entry first. Add an entry for every change to the site: the date, what changed, and why.
 
+## 2026-11-28: Every photo now comes from Louie's Facebook posts
+
+**What changed.** Every photo on the site was checked against the tour's own Facebook post. Photos
+with Louie's tiger mark or species label are his. Every unmarked photo was found in its tour's post,
+except the borrowed photos below, which were replaced with Louie's own photo of the same animal from
+the same post. Their borrowed credit lines are gone, and captions, `alt` text and share-preview
+sizes were updated to match.
+
+- **Asia Quest at 20:** red panda (was credited to the Columbus Zoo and Aquarium).
+- **Bear Ridge & Sea Otter Coast:** Asiatic black bear (was a Pexels photo) and sea otter (was
+  credited to Cincy Zoo Guide).
+- **Gorilla Forest:** western lowland gorilla (was a Columbus Zoo photo) and pygmy hippo (was
+  credited to the Metro Richmond Zoo).
+- **Heart of Africa:** giraffe (was a Columbus Zoo photo).
+- **Lemur Lookout & Dragons:** ring-tailed lemur (was a Cincinnati Zoo photo).
+- **Shores & Aquarium:** Florida manatee (was credited to the Columbus Zoo and Aquarium).
+- **The New Elephant Trek:** Asian elephant (was a DJJAM Photo picture from Flickr).
+- **The Whole Newport Aquarium:** shark ray (was credited to the Newport Aquarium).
+- **Home page:** the gorilla and red panda hero slides now show Louie's photos from the same posts,
+  and the gorilla slide's credit reads "Photo by Louie".
+- **Footer, every page:** the "Animal portraits: Columbus Zoo and Aquarium, …" sentence is gone,
+  because no zoo portraits remain.
+- **Morning Safari at The Wilds:** the lead image is The Wilds' logo, which Louie included in his
+  post. It now carries the credit "Logo: The Wilds." and its `alt` text no longer calls it Louie's
+  photo.
+
+**Why.** The site owner's rule (see "Photos" in `SITE-GUIDE.md`): only photos from Louie's own
+Facebook posts are used, and anything in his post that he did not take is credited to its owner.
+
 ## 2026-11-28: Adventure Cove shows Louie's own sea lion
 
 **What changed.**
