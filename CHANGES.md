@@ -2,6 +2,30 @@
 
 Newest entry first. Add an entry for every change to the site: the date, what changed, and why.
 
+## 2026-11-28: Tour pages link to older and newer tours
+
+**What changed.**
+
+- **Older and newer tours:** every tour page now has an "← Older tour · Newer tour →" pair
+  above "All photo tours". The links follow the home page order, newest first, which follows each
+  tour's date. The newest tour (Fiona the Hippo) has only the older link, and the oldest (Polar
+  Frontier) has only the newer link.
+- **"All photo tours" and the header's "Photo Tours"** now go to the tour grid on the home page
+  (`#tours`). Before, they went to the top of the home page, where the hero fills the screen.
+- **Zoo name:** on 50 tour pages, the zoo name under the title now links to the home page
+  filtered to that zoo's tours (for example `?zoo=columbus#tours`). The other 14 stay plain text:
+  13 are filed under "Field notes & more" (Akron, Detroit, The Wilds and other places), and The
+  Whole Newport Aquarium's line reads "Newport, Kentucky", which is not the zoo's name.
+- Two small style rules in `assets/theme.css` (`.tour-nav` and `.where a`) use the existing
+  colours. No post text changed.
+
+**Why.** A tour ended with one link back to the top of the home page, so there was no easy way to
+read the next tour.
+
+**What it means for future edits.** Adding a tour now also means updating the older/newer links
+on its neighbouring tours. `SITE-GUIDE.md` has a new "Wayfinding links" part with the markup and
+the steps, for a new newest tour and for a backfill.
+
 ## 2026-11-28: Tour summary styled as a lead paragraph
 
 **What changed.**
