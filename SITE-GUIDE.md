@@ -76,8 +76,9 @@ Copy a tour page that already has a `<p class="tour-summary">` (the current form
    `<div class="tour-body">` with the post text.
 4. Extra photos inside the body use `<figure class="photo tilt-l">` or `tilt-r`. Put a
    `<p class="credit">` under any photo that is not Louie's.
-5. End the body with `<p class="on-fb">` linking the original Facebook post, then
-   `<p class="back">` linking back to all tours.
+5. End the body with `<p class="on-fb">` linking the original Facebook post. After the body,
+   put the older/newer links (`<nav class="tour-nav">`), then `<p class="back">` linking back
+   to all tours. See "Wayfinding links" below.
 6. The same `<footer>` as every other tour page.
 
 ### The tour summary
@@ -103,6 +104,83 @@ older tour without one is converted to the current format, add one.
 - The style lives in one rule in `assets/theme.css`. Never restyle it inline in a page. To change
   how every summary looks, change that one rule.
 
+## Wayfinding links
+
+Every tour page carries these links, so a visitor can move between tours without going back to
+the top of the home page.
+
+| Link | Where it is | Write it like this |
+| --- | --- | --- |
+| Header "Photo Tours" | `<header class="top">` | `<a href="https://dmoneyoh.github.io/SafariLouieDotCom/#tours">Photo Tours</a>` |
+| Zoo name | inside `<p class="where">` | `<a href="../../?zoo=<zoo key>#tours"><zoo name></a>`, then the rest of the line as text |
+| Older and newer tours | directly above `<p class="back">` | see below |
+| "All photo tours" | `<p class="back">` | `<a href="https://dmoneyoh.github.io/SafariLouieDotCom/#tours">&larr; All photo tours</a>` |
+
+`#tours` is the tour grid on the home page, below the hero.
+
+### The zoo name
+
+Link the zoo name only when the tour's home card has a real zoo as its `data-zoo`, and only when
+the `where` line starts with that zoo's name. The home page reads `?zoo=` from the address and
+shows that zoo's tours.
+
+| `data-zoo` | Zoo name as written in the `where` line |
+| --- | --- |
+| `columbus` | `Columbus Zoo &amp; Aquarium` |
+| `cincinnati` | `Cincinnati Zoo &amp; Botanical Garden` |
+| `louisville` | `Louisville Zoo` |
+| `disney` | `Disney&#x27;s Animal Kingdom` |
+| `newport` | `Newport Aquarium` |
+
+Example: `<p class="where"><a href="../../?zoo=columbus#tours">Columbus Zoo &amp; Aquarium</a> · Photo Tour #6</p>`.
+
+Leave the `where` line as plain text when the card's `data-zoo` is `more` (Akron, Detroit, The
+Wilds, field notes and other places), or when the line does not start with the zoo's name (for
+example "Newport, Kentucky").
+
+### Older and newer tours
+
+The tours form one chain in the same order as the home page grid, newest first. That order
+follows each tour's date (the `<time datetime>` on the page). When two tours share a date, the
+home page grid decides which comes first.
+
+A tour in the middle of the chain carries both links:
+
+```html
+<nav class="tour-nav" aria-label="Older and newer tours"><a href="../<older tour slug>/">&larr; Older tour</a> &middot; <a href="../<newer tour slug>/">Newer tour &rarr;</a></nav>
+```
+
+The newest tour has only the older link, and the oldest tour has only the newer link. Leave out
+the `&middot;` when there is only one link:
+
+```html
+<nav class="tour-nav" aria-label="Older and newer tours"><a href="../<older tour slug>/">&larr; Older tour</a></nav>
+```
+
+The style lives in `.tour-nav` in `assets/theme.css`. Do not restyle it in a page.
+
+### When you add a tour
+
+Adding a tour changes the links on its neighbours. This is the one change you make to an existing
+tour page when you add a new one.
+
+**A new newest tour** (the usual case, its card goes first on the home page):
+
+1. The new tour gets only the older link, pointing at the tour that was newest before it.
+2. On that previous newest tour, add the newer link pointing at the new tour, with the
+   `&middot;` between the two links.
+
+**A tour that goes between two existing tours** (a backfill of an older post, placed in the home
+grid by its date):
+
+1. The new tour gets both links: older to the tour just below its card in the home grid, newer
+   to the tour just above it.
+2. On the tour just above it (the newer neighbour), change the older link to the new tour.
+3. On the tour just below it (the older neighbour), change the newer link to the new tour.
+
+Then check: following "Older tour" from the newest tour reaches every tour once, in home-page
+order, and ends at the oldest tour.
+
 ## Home page patterns
 
 - Each tour has one card: `<article id="<tour-slug>" class="tour" data-zoo="...">` holding
@@ -113,7 +191,8 @@ older tour without one is converted to the current format, add one.
 - The hero slides at the top use the `home-hero-*` photos.
 - When you add a tour, also add it in three more places, copying the shape of the entries already
   there: the `blogPost` list and the `ItemList` (raise `numberOfItems` by one) in the JSON-LD near
-  the top of `index.html`, and a `<url>` line for `tours/<tour-slug>/` in `sitemap.xml`.
+  the top of `index.html`, and a `<url>` line for `tours/<tour-slug>/` in `sitemap.xml`. Then
+  update the older/newer links on its neighbouring tours (see "Wayfinding links").
 - The `"image"` in each `blogPost` entry is the same full URL as that tour page's `og:image`.
 
 ## Share previews (Facebook and other sites)

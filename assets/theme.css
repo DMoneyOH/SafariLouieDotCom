@@ -54,6 +54,13 @@
   .on-fb{margin-top:10px;padding-top:8px;border-top:1px dashed var(--line);font-size:.85rem;color:var(--ink-soft);font-family:"Public Sans",system-ui,sans-serif}
   .on-fb a{font-weight:700;color:var(--ink);text-decoration:none;border-bottom:2px solid var(--gold)}
   .on-fb a:hover{color:var(--forest)}
+  /* Older/newer tour links above .back, and the zoo name in .where linking to that zoo's tours. */
+  .tour-nav{margin-top:28px;font-family:"Public Sans",system-ui,sans-serif;color:var(--ink-soft)}
+  .tour-nav a{color:var(--ink);text-decoration:none;border-bottom:2px solid var(--gold);font-weight:700}
+  .tour-nav a:hover{color:var(--forest)}
+  .tour-nav + .back{margin-top:14px}
+  .where a{color:inherit;text-decoration:none;border-bottom:1px solid var(--gold)}
+  .where a:hover{color:var(--gold)}
   .back{margin-top:28px;font-family:"Public Sans",system-ui,sans-serif}
   .back a{color:var(--ink);text-decoration:none;border-bottom:2px solid var(--gold);font-weight:700}
   .back a:hover{color:var(--forest)}
