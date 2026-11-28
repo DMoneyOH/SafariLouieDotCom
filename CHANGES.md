@@ -2,6 +2,35 @@
 
 Newest entry first. Add an entry for every change to the site: the date, what changed, and why.
 
+## 2026-11-28: Older tours edited for grammar, every tour gets a summary, home cards match
+
+**What changed.**
+
+- **Editing standard:** the owner asked for posts that are "grammatically and punctually correct,
+  but keeping Louie's voice". The older tours that carried Louie's raw Facebook text now have
+  their grammar and punctuation corrected, with his voice, facts and phrasing kept. Garbled
+  phrases use the most likely reading, for example "musty list" became "must-see list", "in toll"
+  became "in tow" and "tigers in gibbons" became "tigers and gibbons". "(pictured in this post)"
+  was removed from Wild Asia, because it pointed at a Facebook photo.
+- **Summaries:** the 15 tours that had no summary now have one, made from their own post's words
+  and facts. Every tour now has a summary, except Bear Ridge & Sea Otter Coast, which stays as it
+  is for now. Each new summary is also the page's description.
+- **Fiona the Hippo:** the paragraph that described the photo now reads "I shared this photo of
+  her with the news." Nothing else on the page changed.
+- **Home page cards:** the card text for the 44 converted tours is now the tour's summary, so it
+  is first person and correctly written. The card for Fiona says "I shared this photo", not
+  "Louie shared". The search-engine copy of each card's text (the `blogPost` description) matches.
+- **Not changed:** the footer stays in the third person ("Follow him there", "thanks for walking
+  with Louie"), by the owner's choice. No photo credit changed on any page, because the owner is
+  reviewing them as a separate step.
+
+**Why.** The owner wants every post written correctly in Louie's voice, and every tour opening
+with a summary.
+
+**What it means for future edits.** `SITE-GUIDE.md` records the editing standard in the owner's
+words, says the footer stays in the third person, says every tour has a summary and that the home
+card text matches it, and says not to change photo credits.
+
 ## 2026-11-28: Older tours converted to the current format
 
 **What changed.**
