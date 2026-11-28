@@ -8,8 +8,8 @@ Do not redesign it.
 1. **Every tour page on the site today is finished.** The older tours were converted to the
    current format on 2026-11-28. Do not convert, rework, re-format or re-word any existing tour
    page. Leave each one as it is.
-2. **Some existing tours have no tour summary on purpose.** Their posts have no first-person
-   sentence that can lead the page. Do not add one: `africa`, `asia-trail-national-zoo`,
+2. **Some existing tours have no tour summary on purpose.** Their posts do not open with a
+   first-person sentence that can lead the page. Do not add one: `africa`, `asia-trail-national-zoo`,
    `cat-canyon`, `deserts-indianapolis-zoo`, `family-visit-to-the-zoo`,
    `grizzly-ridge-akron-zoo`, `manatee-springs`, `polar-frontier-columbus-zoo`, `roo-valley`,
    `the-historic-reptile-house`, `the-whole-newport-aquarium`, `wild-asia-akron-zoo`,
@@ -320,7 +320,7 @@ Work on a new branch, never on `main`. Then, in order:
    `<figcaption>`, below the photo. Write no size or crop on the `<img>`. Keep `alt` text on every
    photo.
 9. **Credits.** Put a `<p class="credit">` under any photo that is not Louie's, naming the real
-   owner. Do not add a credit line to his own photos.
+   owner. "Photo by Louie" goes only on his own photos.
 10. **Facebook line.** End the body with `<p class="on-fb">I posted this on Facebook — …</p>`.
 11. **Share previews.** Fill in the share-preview tags once each (see "Share previews"), with the
     main photo's full address and real size.
@@ -347,8 +347,8 @@ not convert, re-tidy or re-word any existing tour page.**
   sitemap". Nothing was added.
 - "Louie posted this on Facebook" became "I posted this on Facebook".
 - Credits, captions, `alt` text, photos and share-preview tags were left exactly as they were.
-- The pages listed under "Read this first" kept no summary, because their posts have no
-  first-person sentence that can lead the page.
+- The pages listed under "Read this first" kept no summary, because their posts do not open
+  with a first-person sentence that can lead the page.
 
 ## Colours and fonts
 

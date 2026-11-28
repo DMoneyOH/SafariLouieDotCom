@@ -11,8 +11,8 @@ Newest entry first. Add an entry for every change to the site: the date, what ch
 - **Tour summary:** 29 of them now open with a tour summary. Each one is the post's own opening
   sentence or two, moved up from the body, so the body does not repeat it. The page's
   descriptions now carry the same text, as on the tours converted before.
-- **15 have no summary on purpose**, because the post has no first-person sentence that can lead
-  the page. They are listed in `SITE-GUIDE.md` under "Read this first".
+- **15 have no summary on purpose**, because the post does not open with a first-person
+  sentence that can lead the page. They are listed in `SITE-GUIDE.md` under "Read this first".
 - **Post text:** tidied only. Casing, spacing, run-together sentences ended with a full stop,
   paragraphs joined or split at sentence ends (a sentence split across two paragraphs is one
   again), and 22 obvious misspellings (for
