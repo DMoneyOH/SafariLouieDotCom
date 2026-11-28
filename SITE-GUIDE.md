@@ -38,6 +38,21 @@ the start of the photo's file name.
 
 ## Photos
 
+- **Photo source rule (most important).** Every photo on this site must come from one of
+  Louie's own Facebook posts on the Safari Louie page. A tour's photos come from that tour's
+  own post (the post its "open the original post" link points to).
+  - Do not use photos from zoo websites, news sites, stock photo sites (such as Pexels), Flickr,
+    search results, other social accounts, or AI image generators.
+  - Do not use a "better looking" photo of the same animal from anywhere else, even with a credit.
+  - The only exception is when the site owner asks in so many words for a specific other photo.
+  - If the post has no suitable photo for a spot, leave that spot without a photo. Never fill it
+    from another source.
+  - Louie does not caption or watermark every photo he takes. A photo with no label or mark still
+    counts as his when it is in his post.
+  - If Louie's post itself includes a photo he did not take (for example, he shares a zoo's
+    photo or says someone else took it), the site may use it, with a credit naming the real
+    owner as described under "Voice, credits, captions and the sitemap".
+  - Louie's own photos carry no credit line on the site.
 - **Never put a photo inside the HTML as base64** (`src="data:image/..."`). Every photo is a
   separate file in `assets/images/`.
 - Save the photo as JPEG (`.jpg`) or WebP (`.webp`).
@@ -304,8 +319,8 @@ its `og:image` and `twitter:image`. Keep those pointing at a real file in `asset
   - Credit: name the photographer when one is known, and the zoo or site that published it, for
     example "Gorilla photo: Amanda Carberry, Columbus Zoo and Aquarium."
   - If the owner cannot be verified, say so to the site owner before publishing.
-- A borrowed photo needs the owner's permission, not only a credit. Most zoo sites and many
-  photographers reserve all rights. Prefer Louie's own photo from the same Facebook post.
+- A borrowed photo needs the owner's permission, not only a credit. Under the photo source rule
+  (see "Photos"), only photos that appear in Louie's own Facebook posts are used.
 - Captions and credits are visitor copy. Never put design or build notes in them, such as "clean
   original", "no watermark" or "alternate hero".
 - `sitemap.xml` lists only real pages: the home page and one `<url>` per tour page. Never add
