@@ -11,8 +11,8 @@ Do not redesign it.
 2. **Every tour has a tour summary**, except `bear-ridge-and-sea-otter-coast`, which stays as it
    is for now. Do not add one there unless the owner asks.
 3. **Fiona the Hippo is done.** The owner's changes to it are made. Leave it as it is.
-4. **Do not change any photo credit.** The owner is reviewing every photo credited to someone
-   other than Louie. Credit changes are a separate step he decides.
+4. **Photo credits were checked on 2026-11-28.** Do not change an existing credit unless you have
+   verified the real owner, as "Voice, credits, captions and the sitemap" describes.
 5. **The one change you make to an existing tour page** is the older/newer links on the tours
    next to a new tour (see "Wayfinding links"). Change anything else on an existing page only
    when the owner asks for that change.
@@ -290,7 +290,22 @@ its `og:image` and `twitter:image`. Keep those pointing at a real file in `asset
   walking with Louie" are the owner's choice. Do not change them.
 - A credit names the real photographer or owner of the photo. Only Louie's own photos say
   "Photo by Louie". A zoo's photo says, for example, "Photo: Columbus Zoo and Aquarium". Never
-  change an existing credit, and never add "Photo by Louie" to a photo that is not his.
+  add "Photo by Louie" to a photo that is not his.
+- **Every photo not clearly Louie's gets a discovered, verified credit.** If a photo is not
+  specifically attributed to Louie, or Louie says it was taken by someone else or came from
+  somewhere else, find out who took it, verify it, and put that credit on the site under the
+  photo. Do not publish the photo with a guessed or default credit.
+  - Discover: look at the photo file's own details (many files name their photographer), any
+    watermark, and where Louie got it.
+  - Verify: find the same photo on its owner's own site or account. A watermark names the owner:
+    a "©" mark in the corner belongs to that photographer, not to the zoo where the photo was
+    taken. Never credit a zoo for a photo you have not seen on that zoo's own site or in its own
+    files.
+  - Credit: name the photographer when one is known, and the zoo or site that published it, for
+    example "Gorilla photo: Amanda Carberry, Columbus Zoo and Aquarium."
+  - If the owner cannot be verified, say so to the site owner before publishing.
+- A borrowed photo needs the owner's permission, not only a credit. Most zoo sites and many
+  photographers reserve all rights. Prefer Louie's own photo from the same Facebook post.
 - Captions and credits are visitor copy. Never put design or build notes in them, such as "clean
   original", "no watermark" or "alternate hero".
 - `sitemap.xml` lists only real pages: the home page and one `<url>` per tour page. Never add
@@ -320,7 +335,8 @@ Work on a new branch, never on `main`. Then, in order:
    `<figcaption>`, below the photo. Write no size or crop on the `<img>`. Keep `alt` text on every
    photo.
 9. **Credits.** Put a `<p class="credit">` under any photo that is not Louie's, naming the real
-   owner. "Photo by Louie" goes only on his own photos.
+   owner, discovered and verified as "Voice, credits, captions and the sitemap" describes.
+   "Photo by Louie" goes only on his own photos.
 10. **Facebook line.** End the body with `<p class="on-fb">I posted this on Facebook — …</p>`.
 11. **Share previews.** Fill in the share-preview tags once each (see "Share previews"), with the
     main photo's full address and real size.
