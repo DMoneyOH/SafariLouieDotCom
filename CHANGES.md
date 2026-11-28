@@ -13,8 +13,9 @@ Newest entry first. Add an entry for every change to the site: the date, what ch
   the Columbus Zoo and Aquarium. The credit now names her.
 - **Heart of Africa:** the giraffe photo's own file names its photographer, Grahm S. Jones, for
   the Columbus Zoo and Aquarium. The credit now names him.
-- **Site guide:** how to check a borrowed photo before crediting it, and that a credit is not
-  permission.
+- **Site guide:** every photo that is not clearly Louie's, or that Louie says came from
+  someone else, gets its credit discovered, verified and shown on the site; how to do each step;
+  and that a credit is not permission.
 
 **Why.** A credit has to name the real owner. The elephant credit named the wrong one.
 
