@@ -175,6 +175,13 @@ its `og:image` and `twitter:image`. Keep those pointing at a real file in `asset
   is the credit line "Photo by Louie".
 - A credit names the real photographer or owner of the photo. Only Louie's own photos say
   "Photo by Louie". A zoo's photo says, for example, "Photo: Columbus Zoo and Aquarium".
+- Check a borrowed photo before you credit it. Name the photographer when the photo file or its
+  source page names one, for example "Gorilla photo: Amanda Carberry, Columbus Zoo and Aquarium".
+  A watermark names the owner: a "©" mark in the corner belongs to that photographer, not to the
+  zoo where the photo was taken. Never credit a zoo for a photo you have not seen on that zoo's
+  own site or in its own files.
+- A borrowed photo needs the owner's permission, not only a credit. Most zoo sites and many
+  photographers reserve all rights. Prefer Louie's own photo from the same Facebook post.
 - Captions and credits are visitor copy. Never put design or build notes in them, such as "clean
   original", "no watermark" or "alternate hero".
 - `sitemap.xml` lists only real pages: the home page and one `<url>` per tour page. Never add

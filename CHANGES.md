@@ -2,6 +2,25 @@
 
 Newest entry first. Add an entry for every change to the site: the date, what changed, and why.
 
+## 2026-11-28: Photo credits checked and corrected
+
+**What changed.**
+
+- **Elephant Trek:** the elephant photo was credited to the Cincinnati Zoo, but it carries a
+  "©DJJAM Photo" watermark and comes from that photographer's Flickr account. The credit now
+  reads "Elephant photo: DJJAM Photo (Flickr)."
+- **Gorilla Forest:** the gorilla photo's own file names its photographer, Amanda Carberry, for
+  the Columbus Zoo and Aquarium. The credit now names her.
+- **Heart of Africa:** the giraffe photo's own file names its photographer, Grahm S. Jones, for
+  the Columbus Zoo and Aquarium. The credit now names him.
+- **Site guide:** how to check a borrowed photo before crediting it, and that a credit is not
+  permission.
+
+**Why.** A credit has to name the real owner. The elephant credit named the wrong one.
+
+**Still unverified.** The sources of the sea lion, red panda, manatee, pygmy hippo, bear, sea
+otter and shark ray photos could not be confirmed, so their credits are unchanged.
+
 ## 2026-11-28: Tour summary styled as a lead paragraph
 
 **What changed.**
