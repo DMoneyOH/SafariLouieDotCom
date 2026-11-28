@@ -2,6 +2,19 @@
 
 Newest entry first. Add an entry for every change to the site: the date, what changed, and why.
 
+## 2026-11-28: Adventure Cove shows Louie's own sea lion
+
+**What changed.**
+
+- **Adventure Cove:** the sea lion photo is now Louie's own, from his Photo Tours #32 Facebook
+  post, with his species label and Safari Louie mark. It replaces a borrowed photo that was
+  credited to the Columbus Zoo and Aquarium but was not in Louie's post and could not be found
+  on the zoo's site. The borrowed credit line is gone, as on every tour showing Louie's photos.
+- The caption, `alt` text and share-preview size were updated to match the new photo. The home
+  page card uses the same file, so it shows Louie's photo too.
+
+**Why.** The site is Louie's photos. Where his post has his own photo of the animal, use it.
+
 ## 2026-11-28: Photo credits checked and corrected
 
 **What changed.**
