@@ -50,7 +50,10 @@ Do not redesign it.
    Quiet Sunday, Back to Cincinnati After 17 Years, A 6-Hour Walk on a Cold Sunday). Batch 9
    added eight posts from September to December 2022 (Merry Christmas 2022, Just What I
    Needed, Two Hours After Work, First Day of Autumn, Six Hours and 30,000 Steps, A Wet Sunday
-   at the Indianapolis Zoo, Fort Wayne Children's Zoo, A Calm Friday at the Toledo Zoo).
+   at the Indianapolis Zoo, Fort Wayne Children's Zoo, A Calm Friday at the Toledo Zoo). Batch
+   10 added seven posts from January to September 2022 (Worth a Walk, After a Tough Week,
+   Smithsonian's National Zoo, Finally, A Wild Weekend in Two Places, A Little Bit of a Wet
+   Week, A Wild Morning at The Wilds, We Have the Guts).
    - A post with no "Photo Tours #N" title takes a short page title from Louie's own words, and
      its `where` line has no tour number. No two tours share a title: when the words repeat a
      yearly post (Christmas), add the year, for example "Merry Christmas 2023".
