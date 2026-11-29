@@ -2,6 +2,40 @@
 
 Newest entry first. Add an entry for every change to the site: the date, what changed, and why.
 
+## 2026-11-29: Older tours, batch 10: seven posts from January to September 2022
+
+**What changed.**
+
+- Seven of Louie's 2022 Facebook posts are now on the site, each with its post text edited for
+  grammar and punctuation in his voice, a tour summary from the post, and up to four of his
+  photos from the post, captioned with the species he listed:
+  - `worth-a-walk`, Worth a Walk, Columbus Zoo, 1 September 2022;
+  - `after-a-tough-week`, After a Tough Week, Columbus Zoo, 29 August 2022;
+  - `smithsonians-national-zoo`, Smithsonian's National Zoo, Finally, Smithsonian's National
+    Zoo, 17 August 2022;
+  - `a-wild-weekend-in-two-places`, A Wild Weekend in Two Places, The Wilds and Columbus Zoo,
+    31 July 2022;
+  - `a-little-bit-of-a-wet-week`, A Little Bit of a Wet Week, Columbus Zoo, 28 July 2022;
+  - `a-wild-morning-at-the-wilds`, A Wild Morning at The Wilds, The Wilds, 3 July 2022;
+  - `we-have-the-guts`, We Have the Guts, Columbus Zoo, 15 January 2022.
+- Filing: four posts are tagged or checked in at the Columbus Zoo and Aquarium; the National
+  Zoo and The Wilds posts are checked in there and use `data-zoo="more"`; the wild weekend post
+  is tagged at both The Wilds and the Columbus Zoo, so it is under Field notes & more, and its
+  photo descriptions name no place.
+- The National Zoo post's first two photos and the cold-day post's first photo show people, so
+  they are not used. The cold-day post has six photos and the tough-week post eight.
+- The tough-week and National Zoo posts end with a merchandise link, which is not tour text and
+  is not on the page.
+- The National Zoo tour is titled "Smithsonian's National Zoo, Finally" so it does not repeat the
+  Asia Trail tour's place name as a title.
+- They are the oldest tours so far: A Calm Friday at the Toledo Zoo now links to Worth a Walk as
+  its older tour, and We Have the Guts is the oldest tour.
+- Home page: seven new cards, `blogPost` and `ItemList` entries, and the tour counts (135 in
+  all, Columbus Zoo 44, Field notes & more 58). `sitemap.xml` lists the seven pages.
+- `SITE-GUIDE.md`, "Read this first", item 8: batch 10.
+
+**Why.** The owner asked for all of Louie's older tours to be on the site.
+
 ## 2026-11-29: Older tours, batch 9: eight posts from September to December 2022
 
 **What changed.**
