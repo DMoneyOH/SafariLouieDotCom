@@ -2,6 +2,26 @@
 
 Newest entry first. Add an entry for every change to the site: the date, what changed, and why.
 
+## 2026-11-28: Tour page header matches the home page
+
+**What changed.**
+
+- Every tour page (all 64) now has the home page's header: the gold strip with "Zoo & aquarium
+  photo tours", Facebook and About Louie, then Louie's logo badge, the "Safari Louie / Animal
+  Photos" wordmark and the main nav (Photo Tours, By Zoo, Lewis & Clark, About Louie). It
+  replaces the plain dark bar with three text links.
+- The header style is in `assets/theme.css`, copied from the home page's own header style. The
+  home page is unchanged.
+- The tour strip leaves out the home page's tour and species counts, which change with every new
+  tour. On phones, the strip's Facebook and About Louie links each stay on one line.
+- `SITE-GUIDE.md` has a new section, "The tour page header", and the template step for the
+  header points to it.
+
+**Why.** The owner asked for the tour pages' header to match the home page.
+
+**Left as is.** Louie's tour text, photos, captions, `alt` text, share tags and wayfinding links,
+and the home page itself.
+
 ## 2026-11-28: Lewis's Earth Day reel plays on its tour page
 
 **What changed.**

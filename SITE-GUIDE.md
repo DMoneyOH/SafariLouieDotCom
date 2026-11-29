@@ -31,7 +31,7 @@ Do not redesign it.
 ```
 index.html                    home page: hero, tour cards, By Zoo, Lewis & Clark, About
 tours/<tour-slug>/index.html  one page per photo tour
-assets/theme.css              shared colours and fonts for the tour pages
+assets/theme.css              shared colours, fonts and header style for the tour pages
 assets/images/                every photo on the site
 sitemap.xml, robots.txt       search-engine files
 CHANGES.md                    change log
@@ -179,7 +179,8 @@ Copy a tour page that already has a `<p class="tour-summary">` (the current form
 1. `<head>`: title `<Tour title> | Safari Louie`, meta description, canonical and `og:` tags with
    the tour's own URL, the share-preview image tags (see "Share previews" below), the `Article`
    JSON-LD, the Google Fonts link, and `<link rel="stylesheet" href="../../assets/theme.css" />`.
-2. `<header class="top">`: text logo plus Photo Tours, About Louie and Facebook links.
+2. `<header class="top">`: the same header as the home page, copied unchanged from an existing
+   tour page (see "The tour page header" below).
 3. `<main>`, in this order: `<p class="date">` with a `<time>`, `<h1>` title, `<p class="where">`
    with the zoo and tour number, `<p class="tour-summary">` (a short first-person summary), the
    main photo in `<figure class="photo">` with a handwritten `<figcaption>`, then
@@ -193,6 +194,31 @@ Copy a tour page that already has a `<p class="tour-summary">` (the current form
    put the older/newer links (`<nav class="tour-nav">`), then `<p class="back">` linking back
    to all tours. See "Wayfinding links" below.
 6. The same `<footer>` as every other tour page.
+
+### The tour page header
+
+Every tour page opens with the same header as the home page, and it must keep matching it: the
+gold strip ("Zoo & aquarium photo tours", Facebook, About Louie), then Louie's logo badge, the
+"Safari Louie / Animal Photos" wordmark and the main nav (Photo Tours, By Zoo, Lewis & Clark,
+About Louie).
+
+- Copy the whole `<header class="top">` block from an existing tour page. Every tour page has
+  the same block, character for character. Do not change it for one tour.
+- Its links use the site's full address, for example
+  `https://dmoneyoh.github.io/SafariLouieDotCom/#by-zoo`. The logo is
+  `../../assets/images/home-logo.jpg`.
+- The main nav is a plain `<nav>` (no class), and "Photo Tours" is its first link. The site
+  check looks for exactly that.
+- The style lives in the `header.top` rules in `assets/theme.css`, copied from the home page's
+  own header style in `index.html`. Never restyle the header inline in a page.
+- If the home page header changes (its strip, logo, wordmark or nav links), change the tour
+  header in the same change: the `header.top` rules in `assets/theme.css` and the block on every
+  tour page.
+- The home page's photo hero is not part of the header. Tour pages have no hero.
+- The tour strip leaves out the home page's tour and species counts, because those numbers change
+  with every new tour.
+- There is no phone menu yet. On a phone the nav wraps onto two lines, as it does on the home
+  page.
 
 ### The tour summary
 
