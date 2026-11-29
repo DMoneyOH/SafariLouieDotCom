@@ -61,10 +61,12 @@ Do not redesign it.
    Memphis, My Beautiful Mandy, My First Cincinnati Zoo Trip, 2006). A throwback post keeps its
    Facebook date and is filed under the zoo it names. Batch 13 added the last set-aside posts (The
    Southern Bald Ibis, My Uncle's Trip to Omaha, A Scope for My Phone, How I Started, One Year
-   of Safari Louie, New Species: The Ringtail, The New Baby Koala). Every tour-style post on the
+   of Safari Louie, New Species: The Ringtail, The New Baby Koala). Batch 14 added two throwback
+   posts (17 Years Since My First Cincinnati Trip, The North Carolina Zoo's New Asia Area; the
+   second uses the zoo's own pictures, each credited "Image: North Carolina Zoo"). Every tour-style post on the
    Safari Louie Facebook page through 2025 is now on the site. Not imported, on purpose: the
    single-species profile posts of 2020 and 2021, short videos, and posts with no photo of his
-   (or, for Omaha, his uncle's) that can be used. A later post becomes a tour through the
+   (or, credited, his uncle's or the zoo's) that can be used. A later post becomes a tour through the
    checklist as usual.
    - A post with no "Photo Tours #N" title takes a short page title from Louie's own words, and
      its `where` line has no tour number. No two tours share a title: when the words repeat a
