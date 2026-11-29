@@ -2,6 +2,29 @@
 
 Newest entry first. Add an entry for every change to the site: the date, what changed, and why.
 
+## 2026-11-29: Older tours, batch 1: Photo Tours #2 to #5
+
+**What changed.**
+
+- Four of Louie's 2025 Facebook tours are now on the site, each with its post text edited for
+  grammar and punctuation in his voice, a tour summary from the post, and four of his labelled
+  photos from the post:
+  - `night-hunters`, Photo Tour #2, Cincinnati Zoo, 10 May 2025;
+  - `african-journey`, Photo Tour #3, Fort Wayne Zoo, Indiana, 17 May 2025;
+  - `museum-of-science`, Photo Tour #4, Toledo Zoo & Aquarium, 24 May 2025;
+  - `the-rainforest`, Photo Tour #5, Cleveland Metroparks Zoo, 30 May 2025.
+- They are the oldest tours on the site, so they sit at the end of the home grid, and Polar
+  Frontier (Photo Tour #6) now links to The Rainforest as its older tour.
+- Home page: four new cards, `blogPost` and `ItemList` entries, and the tour counts (68 in all,
+  Cincinnati 23, Field notes & more 16). `sitemap.xml` lists the four pages.
+- `SITE-GUIDE.md`, "Read this first", item 8: the older posts are being added in batches, how to
+  check a post is not already on the site, and how a zoo outside the five is written.
+
+**Why.** The owner asked for all of Louie's older tours to be on the site.
+
+**Left as is.** The post that starts "From my return from the South" is already on the site as
+`international-tiger-day`, so it was not added again.
+
 ## 2026-11-29: Bear Ridge & Sea Otter Coast gets Louie's post and a summary
 
 **What changed.**
