@@ -2,6 +2,39 @@
 
 Newest entry first. Add an entry for every change to the site: the date, what changed, and why.
 
+## 2026-11-29: Older tours, batch 6: eight posts from July to October 2023
+
+**What changed.**
+
+- Eight of Louie's 2023 Facebook posts are now on the site, each with its post text edited for
+  grammar and punctuation in his voice, a tour summary from the post, and up to four of his
+  labelled photos from the post:
+  - `a-wet-return-to-the-toledo-zoo`, A Wet Return to the Toledo Zoo, Toledo Zoo,
+    22 October 2023;
+  - `trying-out-my-new-tripod`, Trying Out My New Tripod, Columbus Zoo, 18 October 2023;
+  - `why-i-love-working-at-the-zoo`, Why I Love Working at the Zoo, 26 September 2023;
+  - `a-walk-through-the-cleveland-metroparks-zoo`, A Walk Through the Cleveland Metroparks Zoo,
+    Cleveland Metroparks Zoo, 11 September 2023;
+  - `an-adventure-at-the-akron-zoo`, An Adventure at the Akron Zoo, Akron Zoo,
+    10 September 2023;
+  - `a-nice-calm-peaceful-walk`, A Nice, Calm, Peaceful Walk, 8 September 2023;
+  - `my-international-tiger-day-2023`, My International Tiger Day Walk, 30 July 2023;
+  - `the-true-king-of-the-jungle`, The True King of the Jungle, 29 July 2023 (his 2023
+    International Tiger Day post, a different post from the 2024 one).
+- Filing: the tripod post is tagged at the Columbus Zoo and names "the residents of Columbus";
+  Toledo, Cleveland and Akron are filed under those zoos (plain text, `more`); the other four
+  name no zoo and are field notes.
+- Why I Love Working at the Zoo has five photos on Facebook; the page shows four of them.
+- The True King of the Jungle has three photos: its photos are of three tiger species, and the
+  four-photo rule takes one per species.
+- They are the oldest tours so far: A Last-Minute Trip to the Toledo Zoo now links to A Wet
+  Return to the Toledo Zoo as its older tour, and The True King of the Jungle is the oldest tour.
+- Home page: eight new cards, `blogPost` and `ItemList` entries, and the tour counts (105 in
+  all, Columbus Zoo 31, Field notes & more 44). `sitemap.xml` lists the eight pages.
+- `SITE-GUIDE.md`, "Read this first", item 8: batch 6.
+
+**Why.** The owner asked for all of Louie's older tours to be on the site.
+
 ## 2026-11-29: Older tours, batch 5: eight posts from November 2023 to April 2024
 
 **What changed.**

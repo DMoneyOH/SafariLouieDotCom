@@ -39,7 +39,10 @@ Do not redesign it.
    Sunday Morning in Asia Quest). Batch 5 added eight posts from November 2023 to April 2024 (Why
    I Photograph Endangered Species, A Trip Back to Cincy, My Second Time for UNEXTINCT, I Finally
    Went to See UNEXTINCT, First Wildlife Adventure of 2024, My Wild 2023 Year, Merry Christmas,
-   Everyone, A Last-Minute Trip to the Toledo Zoo).
+   Everyone, A Last-Minute Trip to the Toledo Zoo). Batch 6 added eight posts from July to
+   October 2023 (A Wet Return to the Toledo Zoo, Trying Out My New Tripod, Why I Love Working at
+   the Zoo, A Walk Through the Cleveland Metroparks Zoo, An Adventure at the Akron Zoo, A Nice,
+   Calm, Peaceful Walk, My International Tiger Day Walk, The True King of the Jungle).
    - A post with no "Photo Tours #N" title takes a short page title from Louie's own words, and
      its `where` line has no tour number.
    - When the post does not name a zoo and its photos' labels do not settle it, do not guess:
