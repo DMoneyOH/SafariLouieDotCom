@@ -20,6 +20,11 @@ Do not redesign it.
    guide: the tour page template, the tour summary as a lead paragraph, photos shown whole with
    captions below, the share-preview tags, the wayfinding links, and the credit and first-person
    rules. Follow "Checklist: adding a new tour" below, step by step.
+7. **The four-photo rule is applied to every existing tour.** On 2026-11-28, at the owner's
+   request, every photo tour was given up to four of Louie's photos from its own post, picked by
+   "Photos per tour: up to four" below. Do not re-pick or redo them. Every new tour follows the
+   same rule. The one exception today is `earth-day-with-lewis-the-tiger`, a video post (see
+   "Video posts").
 
 ## Folder layout
 
@@ -56,10 +61,14 @@ the start of the photo's file name.
 - **Never put a photo inside the HTML as base64** (`src="data:image/..."`). Every photo is a
   separate file in `assets/images/`.
 - Save the photo as JPEG (`.jpg`) or WebP (`.webp`).
-- Name it after the tour: `<tour-slug>.jpg` for the tour's main photo,
-  `<tour-slug>-2.jpg` for a second photo, `<tour-slug>-3.jpg` for a third.
-- If the home card shows a different photo from the tour page, name it `<tour-slug>-card.jpg`.
-  If the card shows the same photo, reuse the tour's file. Do not save a second copy.
+- Name it after the tour: `<tour-slug>.jpg` for the tour's lead photo, then
+  `<tour-slug>-2.jpg`, `<tour-slug>-3.jpg` and `<tour-slug>-4.jpg` in the order they are picked.
+- The home card and the share preview use the lead photo, `<tour-slug>.jpg`. Do not save a
+  separate card or share copy.
+- **Photo size, in the owner's words: "use largest copy for clarity, but size appropriately for
+  site".** Always take the largest copy the post offers. Then resize it to about 1600 pixels on
+  the long edge and save it as JPEG at about quality 85. Never enlarge a photo that is already
+  smaller than that; save it at its own size.
 - Home-page photos that belong to no tour start with `home-`, for example `home-hero-lewis.jpg`.
 - Use lowercase letters, digits and hyphens only. No spaces. The site is case-sensitive, so
   `Fiona.JPG` and `fiona.jpg` are different files.
@@ -94,6 +103,60 @@ that cuts a photo's edge can cut his name off it.
 - **Use the full-size photo** from Louie's phone or his Facebook post, not a small thumbnail.
   A small photo shows at its real size, so a 240-pixel-wide photo looks small on the page.
 
+### Photos per tour: up to four
+
+Each tour page shows **up to four** of Louie's photos, all from that tour's own Facebook post,
+then sends the reader to the post for the rest. Show fewer when the post has fewer suitable
+photos. Never show more than four.
+
+**Picking the photos**
+
+1. Go through the post's photos in the order Louie posted them.
+2. Take the photos that carry his species label or his tiger mark, **one per species**. Skip a
+   second photo of a species already picked.
+3. Only if fewer than four are picked, fill the set with his unlabelled animal photos, in post
+   order.
+4. At most **one** photo of a sign, entrance or building, and only to fill the set.
+5. Never use a photo of a person, a family photo, or a photo from another post or album.
+
+**The lead photo** is the first labelled animal photo, not the sign. It is the large photo under
+the tour summary, the home card photo, the share-preview image (`og:image` and `twitter:image`)
+and the `image` in the JSON-LD. If the post has no labelled animal, the lead is the first
+suitable animal photo.
+
+**Placing the other photos**
+
+- Put each extra photo right after the first body paragraph that names its species.
+- If no paragraph names it, put it just above the Facebook line.
+- Use `<figure class="photo tilt-l">` and `tilt-r` in turn, and give each extra photo's `<img>`
+  `loading="lazy"`. The lead photo has no `loading` attribute.
+
+**Captions and `alt` text**
+
+- The caption is the short species name from Louie's label, spelled correctly, for example
+  "Southern Sea Otter". For an unlabelled photo, write a short plain description.
+- The `alt` text starts "Louie's photo of" and says what the photo shows and where, for
+  example "Louie's photo of a Red Panda, Akron Zoo".
+
+**The Facebook line** says how many photos the post has, so readers know there is more:
+`<p class="on-fb">I posted this on Facebook — <a href="<post address>" target="_blank"
+rel="noopener">see all 20 photos there →</a></p>`. Use the post's real photo count. A tour
+whose wording differs (for example "This tour lives on Facebook —") keeps its own wording before
+the link; only the link text changes.
+
+### Video posts
+
+When a tour's Facebook post is a video (a reel), its page mimics a photo tour: the same template,
+summary and wording rules. The video takes the place of the photos.
+
+- Embed Louie's Facebook video with Facebook's own embed player. Do not download or re-host the
+  video.
+- The home card and the share preview use a still from his post. If the post has no still, the
+  owner picks one.
+
+`earth-day-with-lewis-the-tiger` is a video post. Its page is not changed to this format yet;
+leave it as it is until the owner asks.
+
 ## Tour page template
 
 Copy a tour page that already has a `<p class="tour-summary">` (the current format, for example
@@ -111,7 +174,8 @@ Copy a tour page that already has a `<p class="tour-summary">` (the current form
    `<p class="credit">` under any photo that is not Louie's.
 5. End the body with `<p class="on-fb">` linking the original Facebook post, in the first
    person: `<p class="on-fb">I posted this on Facebook — <a href="<post address>" target="_blank"
-   rel="noopener">open the original post →</a></p>`. After the body,
+   rel="noopener">see all N photos there →</a></p>`, where N is the post's real photo count
+   (see "Photos per tour: up to four"). After the body,
    put the older/newer links (`<nav class="tour-nav">`), then `<p class="back">` linking back
    to all tours. See "Wayfinding links" below.
 6. The same `<footer>` as every other tour page.
@@ -299,10 +363,12 @@ its `og:image` and `twitter:image`. Keep those pointing at a real file in `asset
   Keep his voice, his facts and his phrasing, including "&", "lol", "!!" and his emoji. Where a
   phrase is garbled, use the most likely reading in his voice. If it really has two readings,
   leave it as it is. Do not add facts or descriptions, and do not write marketing copy.
-- Write every post in the first person: "I", never "Louie". The one place his name stays in a
-  post is the credit line "Photo by Louie".
-- **The footer stays in the third person.** "Follow him there for the next one" and "thanks for
-  walking with Louie" are the owner's choice. Do not change them.
+- **Voice, in the owner's words: "only the tour posts need first person, all other site can be
+  third person".** The tour posts (a tour page's own text: the summary, the post text and the
+  Facebook line) are in Louie's first person: "I", never "Louie". The one place his name stays
+  in a post is the credit line "Photo by Louie". Everything else on the site may be in the third
+  person, including the home page About section, the Lewis & Clark feature, the footer and the
+  copy around the tour cards. Do not rewrite existing text to change its person.
 - A credit names the real photographer or owner of the photo. Only Louie's own photos say
   "Photo by Louie". A zoo's photo says, for example, "Photo: Columbus Zoo and Aquarium". Never
   add "Photo by Louie" to a photo that is not his.
@@ -331,8 +397,11 @@ its `og:image` and `twitter:image`. Keep those pointing at a real file in `asset
 Work on a new branch, never on `main`. Then, in order:
 
 1. **Slug.** Make the slug from the tour title (see "Folder layout").
-2. **Photos.** Save each photo as a file in `assets/images/`, named `<tour-slug>.jpg`,
-   `<tour-slug>-2.jpg` and so on, from the full-size original. Never paste a photo as base64.
+2. **Photos.** Pick up to four photos from the tour's own post, by "Photos per tour: up to
+   four". Save each from the largest copy the post offers, resized to about 1600 pixels on the
+   long edge (see "Photos"), in `assets/images/` as `<tour-slug>.jpg` (the lead),
+   `<tour-slug>-2.jpg`, `-3` and `-4`. Never paste a photo as base64. For a video post, see
+   "Video posts".
 3. **Page.** Copy a current tour page (one with a `<p class="tour-summary">`, for example
    `tours/kilimanjaro-safaris/index.html`) to `tours/<tour-slug>/index.html`. Follow "Tour page
    template" for the order of the parts.
@@ -346,13 +415,15 @@ Work on a new branch, never on `main`. Then, in order:
 7. **Post text.** Put Louie's post in `<div class="tour-body">`, edited to the standard in
    "Voice, credits, captions and the sitemap", in the first person. The first paragraph must not repeat
    the summary.
-8. **Photos on the page.** Use `<figure class="photo">` with a short caption in the
-   `<figcaption>`, below the photo. Write no size or crop on the `<img>`. Keep `alt` text on every
-   photo.
+8. **Photos on the page.** Put the lead photo in `<figure class="photo">` under the summary, and
+   each extra photo after the first paragraph that names its species (otherwise above the
+   Facebook line), with `loading="lazy"`. Give each a short caption in the `<figcaption>`, below
+   the photo, and `alt` text starting "Louie's photo of". Write no size or crop on the `<img>`.
 9. **Credits.** Put a `<p class="credit">` under any photo that is not Louie's, naming the real
    owner, discovered and verified as "Voice, credits, captions and the sitemap" describes.
    "Photo by Louie" goes only on his own photos.
-10. **Facebook line.** End the body with `<p class="on-fb">I posted this on Facebook — …</p>`.
+10. **Facebook line.** End the body with `<p class="on-fb">I posted this on Facebook — …</p>`,
+    its link reading "see all N photos there →" with the post's real photo count.
 11. **Share previews.** Fill in the share-preview tags once each (see "Share previews"), with the
     main photo's full address and real size.
 12. **Wayfinding.** Add the older/newer links to the new page, and update them on the
@@ -379,6 +450,8 @@ not convert, re-tidy or re-word any existing tour page.**
   Nothing was added.
 - "Louie posted this on Facebook" became "I posted this on Facebook".
 - Credits, captions, `alt` text, photos and share-preview tags were left exactly as they were.
+  (The photos, captions, `alt` text and share-preview tags were then redone for every tour by the
+  four-photo pass, also on 2026-11-28. See "Photos per tour: up to four".)
 
 ## Colours and fonts
 

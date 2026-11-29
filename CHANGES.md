@@ -2,6 +2,37 @@
 
 Newest entry first. Add an entry for every change to the site: the date, what changed, and why.
 
+## 2026-11-28: Up to four of Louie's photos on every tour page
+
+**What changed.**
+
+- Every photo tour (63 of 64) now shows up to four of Louie's photos, all from that tour's own
+  Facebook post, picked by the new rule in `SITE-GUIDE.md` ("Photos per tour: up to four"):
+  labelled animals first, one per species, then unlabelled animals to fill, and at most one sign.
+- The lead photo is the first labelled animal, not the entrance sign. The home card, the share
+  preview and the home page's JSON-LD use it.
+- Extra photos sit after the first paragraph that names their species, otherwise above the
+  Facebook line, and load lazily. Each has a short caption below it and `alt` text that starts
+  "Louie's photo of".
+- The Facebook line's link now reads "see all N photos there →" with the post's real photo count.
+- Photos were taken from the largest copy each post offers and resized to 1600 pixels on the long
+  edge. The old `-card`, `-share` and `.webp` copies are removed.
+- Morning Safari at The Wilds no longer leads with The Wilds' logo, so its "Logo: The Wilds."
+  credit is gone.
+- Gorilla Forest: the summary no longer says the gorilla is "looking straight at the camera",
+  because the photo changed.
+- `figure.photo` has more space below it, so a caption no longer crowds the next paragraph.
+- `earth-day-with-lewis-the-tiger` is a video post and was left as it is.
+
+**Owner rules added to `SITE-GUIDE.md`:** video posts (a reel tour mimics a photo tour, with
+Facebook's own video player in place of the photos), photo size (largest copy, resized for the
+site), and voice (only the tour posts need first person; the rest of the site can be third
+person). No page text was changed for the voice rule.
+
+**Why.** The owner asked for one main photo per tour on the home page and up to four photos on
+each tour page, then a link to the rest on Facebook, applied to all existing tours and every new
+one.
+
 ## 2026-11-28: Every photo now comes from Louie's Facebook posts
 
 **What changed.** Every photo on the site was checked against the tour's own Facebook post. Photos
