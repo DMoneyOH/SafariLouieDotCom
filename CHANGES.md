@@ -2,6 +2,34 @@
 
 Newest entry first. Add an entry for every change to the site: the date, what changed, and why.
 
+## 2026-11-29: Older tours, batch 3: seven 2024 posts
+
+**What changed.**
+
+- Seven of Louie's 2024 Facebook posts are now on the site, each with its post text edited for
+  grammar and punctuation in his voice, a tour summary from the post, and four of his labelled
+  photos from the post:
+  - `2024-a-wild-year`, 2024: A Wild Year, 30 December 2024 (his year in review);
+  - `happy-holidays-2024`, Happy Holidays, 2024, 10 December 2024;
+  - `a-calm-day-at-the-zoo`, A Calm Day at the Zoo, 2 November 2024;
+  - `pallas-cat-kittens-in-asia-quest`, Pallas's Cat Kittens in Asia Quest, Columbus Zoo,
+    11 September 2024;
+  - `a-blazing-hot-day-in-akron`, A Blazing Hot Day in Akron, Akron Zoo, 24 August 2024;
+  - `carnivores-posing-for-me`, Carnivores Posing for Me, 17 August 2024;
+  - `international-cat-day`, International Cat Day, 8 August 2024.
+- Filing: the Asia Quest post goes under the Columbus Zoo (Asia Quest is a Columbus Zoo area) and
+  the Akron post under Akron Zoo; the other five name no zoo and are field notes.
+- The Akron post offers its photos only at 1440 pixels wide, so those four are 1440 x 810 and the
+  page's share-preview size says so.
+- They are the oldest tours so far: Back for the 2025 Season now links to 2024: A Wild Year as its
+  older tour, and International Cat Day is the oldest tour.
+- Home page: seven new cards, `blogPost` and `ItemList` entries, and the tour counts (81 in all,
+  Columbus Zoo 24, Field notes & more 28). `sitemap.xml` lists the seven pages.
+- `SITE-GUIDE.md`, "Read this first", item 8: batch 3, how a post naming a zoo area is filed, and
+  what to do with a smaller photo.
+
+**Why.** The owner asked for all of Louie's older tours to be on the site.
+
 ## 2026-11-29: Older tours, batch 2: six unnumbered 2025 posts
 
 **What changed.**
