@@ -36,7 +36,10 @@ Do not redesign it.
    International Cat Day). Batch 4 added eight posts from May to July 2024 (My Favorite Animal,
    the Amur Tiger, My Return from Texas and Missouri, A Stop at the Saint Louis Zoo, Deep in the
    Heart of Texas, Happy 4th of July, A 20,000-Step Walk, After a Long Weekend at Work, A Nice
-   Sunday Morning in Asia Quest).
+   Sunday Morning in Asia Quest). Batch 5 added eight posts from November 2023 to April 2024 (Why
+   I Photograph Endangered Species, A Trip Back to Cincy, My Second Time for UNEXTINCT, I Finally
+   Went to See UNEXTINCT, First Wildlife Adventure of 2024, My Wild 2023 Year, Merry Christmas,
+   Everyone, A Last-Minute Trip to the Toledo Zoo).
    - A post with no "Photo Tours #N" title takes a short page title from Louie's own words, and
      its `where` line has no tour number.
    - When the post does not name a zoo and its photos' labels do not settle it, do not guess:
