@@ -53,6 +53,9 @@ and the home page itself.
   embed player, where the cover photo was. The video is not downloaded or re-hosted.
 - The home card and the share preview keep the reel's cover still.
 - `SITE-GUIDE.md`, "Video posts", now gives the player's exact shape so new video posts match.
+- The player's frame matches the video's real shape. The Earth Day reel is wide, so its frame is
+  16:9; it was first built as an upright 9:16 frame, which did not fit the video. The guide now
+  says to play a video before choosing its frame, because a reel is not always upright.
 
 **Why.** The owner asked for video posts to show the video, like a photo tour shows photos.
 
