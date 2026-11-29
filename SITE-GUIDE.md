@@ -56,7 +56,10 @@ Do not redesign it.
    Week, A Wild Morning at The Wilds, We Have the Guts). Batch 11 added seven posts from
    November 2020 to September 2021 (An Amazing Day at The Wilds, A Wild Weekend in Pittsburgh,
    International Tiger Day 2021, A Nice Trip to the Zoo, Earth Day 2021, Wildlights 2020, Two
-   Baby Giraffes).
+   Baby Giraffes). Batch 12 added six posts the first passes had set aside (International
+   Tiger Day 2022, Three Pallas's Cat Kittens, Seven Years Since San Diego, A Pangolin at
+   Memphis, My Beautiful Mandy, My First Cincinnati Zoo Trip, 2006). A throwback post keeps its
+   Facebook date and is filed under the zoo it names.
    - A post with no "Photo Tours #N" title takes a short page title from Louie's own words, and
      its `where` line has no tour number. No two tours share a title: when the words repeat a
      yearly post (Christmas), add the year, for example "Merry Christmas 2023".

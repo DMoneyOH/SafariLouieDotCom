@@ -2,6 +2,35 @@
 
 Newest entry first. Add an entry for every change to the site: the date, what changed, and why.
 
+## 2026-11-29: Older tours, batch 12: six posts the import had set aside
+
+**What changed.**
+
+- Six of Louie's 2021 and 2022 Facebook posts that the first passes set aside as not plain zoo
+  walks are now on the site, at the owner's request. Each has its post text edited for grammar
+  and punctuation in his voice, a tour summary from the post, and up to four of his photos:
+  - `international-tiger-day-2022`, International Tiger Day 2022, Columbus Zoo, 29 July 2022;
+  - `three-pallass-cat-kittens`, Three Pallas's Cat Kittens, Columbus Zoo, 3 June 2022;
+  - `seven-years-since-san-diego`, Seven Years Since San Diego, San Diego Zoo and SeaWorld San
+    Diego, 7 May 2021 (looks back to his first trip there);
+  - `a-pangolin-at-memphis`, A Pangolin at Memphis, Memphis Zoo, 19 April 2021 (photos from
+    August 2020);
+  - `my-beautiful-mandy`, My Beautiful Mandy, field notes, 19 March 2021 (a tribute to his dog);
+  - `first-trip-to-the-cincinnati-zoo-2006`, My First Cincinnati Zoo Trip, 2006, Cincinnati
+    Zoo, 18 February 2021 (photos from 2006).
+- Filing: the two Columbus posts are checked in there; the throwbacks are filed under the zoo
+  they name; the Mandy post is field notes.
+- Photos with people in them are left out. Three set-aside posts are not on the site: the
+  January 2023 Cincinnati throwback (its one photo is a collage with Louie in it), the North
+  Carolina Zoo post (its pictures are the zoo's plans, not his photos) and the Easter 2023 post
+  (its pictures are not his).
+- Home page: six new cards, `blogPost` and `ItemList` entries, and the tour counts (148 in
+  all, Columbus Zoo 51, Cincinnati Zoo 28, Field notes & more 63). `sitemap.xml` lists the six
+  pages.
+- `SITE-GUIDE.md`, "Read this first", item 8: batch 12.
+
+**Why.** The owner asked for the set-aside posts to be on the site too.
+
 ## 2026-11-29: Older tours, batch 11: seven posts from November 2020 to September 2021
 
 **What changed.**
