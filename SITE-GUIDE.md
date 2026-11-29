@@ -47,7 +47,10 @@ Do not redesign it.
    My All-Time Favorite Cincy Visit, After 60 School Groups, Practice Shots Before the Queen
    City). Batch 8 added seven posts from January to April 2023 (A Few Hours Before My Shift,
    A Really Cold Day in Asia Quest, My Birthday Safari, After a 3-Hour Orientation, A Cloudy,
-   Quiet Sunday, Back to Cincinnati After 17 Years, A 6-Hour Walk on a Cold Sunday).
+   Quiet Sunday, Back to Cincinnati After 17 Years, A 6-Hour Walk on a Cold Sunday). Batch 9
+   added eight posts from September to December 2022 (Merry Christmas, Everyone, Just What I
+   Needed, Two Hours After Work, First Day of Autumn, Six Hours and 30,000 Steps, A Wet Sunday
+   at the Indianapolis Zoo, Fort Wayne Children's Zoo, A Calm Friday at the Toledo Zoo).
    - A post with no "Photo Tours #N" title takes a short page title from Louie's own words, and
      its `where` line has no tour number.
    - When the post does not name a zoo and its photos' labels do not settle it, do not guess:
