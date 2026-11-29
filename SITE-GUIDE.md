@@ -25,6 +25,15 @@ Do not redesign it.
    "Photos per tour: up to four" below. Do not re-pick or redo them. Every new tour follows the
    same rule. The one exception is `earth-day-with-lewis-the-tiger`, a video post, which shows
    Louie's reel instead of photos (see "Video posts").
+8. **Louie's older Facebook tours are being added, in batches, at the owner's request
+   (2026-11-29).** Each one is a backfill: follow "Checklist: adding a new tour" and place it by
+   its post date (see "When you add a tour"). Batch 1 added Photo Tours #2 to #5 (Night Hunters,
+   African Journey, Museum of Science, The Rainforest), now the oldest tours on the site.
+   - Before adding a post, check it is not already on the site: search the tour pages for its
+     Facebook link and its opening words. For example, the post that starts "From my return
+     from the South" is already `international-tiger-day`.
+   - A zoo that is not one of the five in "The zoo name" uses `data-zoo="more"`, and its `where`
+     line is plain text, for example `Toledo Zoo &amp; Aquarium · Photo Tour #4`.
 
 ## Folder layout
 
