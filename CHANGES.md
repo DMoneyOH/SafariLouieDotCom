@@ -2,6 +2,32 @@
 
 Newest entry first. Add an entry for every change to the site: the date, what changed, and why.
 
+## 2026-11-29: Older tours, batch 2: six unnumbered 2025 posts
+
+**What changed.**
+
+- Six more of Louie's 2025 Facebook posts are now on the site, each with its post text edited for
+  grammar and punctuation in his voice, a tour summary from the post, and four of his labelled
+  photos from the post:
+  - `another-busy-wet-week`, Another Long, Busy and Wet Week, 31 May 2025;
+  - `a-really-wet-day`, A Really Wet Day, 14 May 2025;
+  - `what-i-do-for-earth-day`, What I Do for Earth Day, 27 April 2025;
+  - `celebrating-earth-day-weekend`, Celebrating Earth Day Weekend, 26 April 2025;
+  - `after-a-long-wet-week`, After a Long, Wet Week, 6 April 2025;
+  - `back-for-the-2025-season`, Back for the 2025 Season, 21 March 2025.
+- None of these posts names its zoo, so each is filed as field notes (`data-zoo="more"`) with no
+  place in its `alt` text.
+- They sit among the batch 1 tours by date. The older and newer links changed on Polar Frontier,
+  The Rainforest, African Journey and Night Hunters. Back for the 2025 Season is now the oldest
+  tour.
+- Home page: six new cards, `blogPost` and `ItemList` entries (later positions and page numbers
+  move up), and the tour counts (74 in all, Field notes & more 22). `sitemap.xml` lists the six
+  pages.
+- `SITE-GUIDE.md`, "Read this first", item 8: titles for unnumbered posts, how a post with no
+  named zoo is filed, and how a one-sentence post is laid out.
+
+**Why.** The owner asked for all of Louie's older tours to be on the site.
+
 ## 2026-11-29: Older tours, batch 1: Photo Tours #2 to #5
 
 **What changed.**

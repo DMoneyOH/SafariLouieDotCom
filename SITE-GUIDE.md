@@ -28,7 +28,16 @@ Do not redesign it.
 8. **Louie's older Facebook tours are being added, in batches, at the owner's request
    (2026-11-29).** Each one is a backfill: follow "Checklist: adding a new tour" and place it by
    its post date (see "When you add a tour"). Batch 1 added Photo Tours #2 to #5 (Night Hunters,
-   African Journey, Museum of Science, The Rainforest), now the oldest tours on the site.
+   African Journey, Museum of Science, The Rainforest). Batch 2 added six unnumbered 2025 posts
+   (Back for the 2025 Season, After a Long, Wet Week, Celebrating Earth Day Weekend, What I Do
+   for Earth Day, A Really Wet Day, Another Long, Busy and Wet Week), placed among them by date.
+   - A post with no "Photo Tours #N" title takes a short page title from Louie's own words, and
+     its `where` line has no tour number.
+   - When the post does not name a zoo and its photos' labels do not settle it, do not guess:
+     the `where` line is `field notes`, the card uses `data-zoo="more"`, the `alt` text has no
+     place ("Louie's photo of a Capybara"), and the home `blogPost` headline is the title alone.
+   - A one-sentence post becomes the tour summary, and the body keeps only the extra photos and
+     the Facebook line (see "The tour summary").
    - Before adding a post, check it is not already on the site: search the tour pages for its
      Facebook link and its opening words. For example, the post that starts "From my return
      from the South" is already `international-tiger-day`.
