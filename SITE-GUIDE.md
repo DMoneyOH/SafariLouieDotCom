@@ -403,7 +403,8 @@ order, and ends at the oldest tour.
   first person, and the tour's `blogPost` `"description"` in the JSON-LD matches it.
 - `data-zoo` is one of `columbus`, `cincinnati`, `louisville`, `newport`, `disney` or `more`.
 - The newest tour card goes first.
-- The hero slides at the top use the `home-hero-*` photos.
+- The hero slides at the top use the `home-hero-*` photos. When a hero photo changes, rewrite that
+  slide's title, text and dot label so they describe the new photo.
 - When you add a tour, also add it in three more places, copying the shape of the entries already
   there: the `blogPost` list and the `ItemList` (raise `numberOfItems` by one) in the JSON-LD near
   the top of `index.html`, and a `<url>` line for `tours/<tour-slug>/` in `sitemap.xml`. Then

@@ -38,6 +38,19 @@ Newest entry first. Add an entry for every change to the site: the date, what ch
 
 **Why.** The owner asked for all of Louie's older tours to be on the site.
 
+## 2026-11-29: Gorilla hero slide: text matches Louie's photo
+
+**What changed.**
+
+- The gorilla hero slide's title, text and dot label now describe the photo it shows: a
+  western lowland gorilla silverback seen through the mesh at Gorilla Forest. The old text
+  described a gorilla with a baby on her back, from the borrowed photo replaced on 28 November.
+- `assets/images/home-hero-gorilla.jpg` is now the untouched Facebook download (2048 by 1152),
+  in place of a re-saved, smaller copy of the same photo.
+- `SITE-GUIDE.md`: a changed hero photo needs its slide text rewritten.
+
+**Why.** The owner saw there is no baby in the photo.
+
 ## 2026-11-29: Older tours, batch 8: seven posts from January to April 2023
 
 **What changed.**
