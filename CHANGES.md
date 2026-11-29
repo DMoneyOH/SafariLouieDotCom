@@ -2,6 +2,22 @@
 
 Newest entry first. Add an entry for every change to the site: the date, what changed, and why.
 
+## 2026-11-29: Bear Ridge & Sea Otter Coast gets Louie's post and a summary
+
+**What changed.**
+
+- `tours/bear-ridge-and-sea-otter-coast/` now carries Louie's full Facebook post text, edited for
+  grammar and punctuation in his voice, in five paragraphs: the hill's history, the black bear
+  sisters Juniper and Hazel, the sea otters Kevin and Chloe, the striped skunk, and the old and new
+  habitats. Before, the page had only one line that was not from his post.
+- It now opens with a tour summary built from the post. The same text is in the meta description,
+  `og:description`, the page's JSON-LD, the home card and the home page's `blogPost` entry.
+- The three extra photos now sit after the paragraph that names their animal, with alternating
+  tilts. No photo was added or changed.
+- `SITE-GUIDE.md`: the "every tour has a summary" note no longer names Bear Ridge as the exception.
+
+**Why.** It was the one tour without Louie's words or a summary.
+
 ## 2026-11-28: Phone menu on the home page and tour pages
 
 **What changed.**
