@@ -2,6 +2,42 @@
 
 Newest entry first. Add an entry for every change to the site: the date, what changed, and why.
 
+## 2026-11-29: Older tours, batch 9: eight posts from September to December 2022
+
+**What changed.**
+
+- Eight of Louie's 2022 Facebook posts are now on the site, each with its post text edited for
+  grammar and punctuation in his voice, a tour summary from the post, and up to four of his
+  photos from the post, captioned with the species he listed:
+  - `merry-christmas-everyone-2022`, Merry Christmas, Everyone, 24 December 2022;
+  - `just-what-i-needed`, Just What I Needed, 3 November 2022;
+  - `two-hours-after-work`, Two Hours After Work, Columbus Zoo, 1 November 2022;
+  - `first-day-of-autumn`, First Day of Autumn, Columbus Zoo, 22 September 2022;
+  - `six-hours-and-30000-steps`, Six Hours and 30,000 Steps, 15 September 2022;
+  - `a-wet-sunday-at-the-indianapolis-zoo`, A Wet Sunday at the Indianapolis Zoo,
+    Indianapolis Zoo, 11 September 2022;
+  - `fort-wayne-childrens-zoo`, Fort Wayne Children's Zoo, Fort Wayne Children's Zoo,
+    11 September 2022;
+  - `a-calm-friday-at-the-toledo-zoo`, A Calm Friday at the Toledo Zoo, Toledo Zoo,
+    11 September 2022.
+- Filing: the after-work post names the Columbus Zoo, Congo Expedition and Asia Quest; the
+  autumn post is checked in at the Columbus Zoo and Aquarium; the Indianapolis, Fort Wayne and
+  Toledo posts are checked in at those zoos and use `data-zoo="more"`; the Christmas, calm walk
+  and 30,000 steps posts name no zoo and are field notes.
+- The Christmas post's first image is a greeting card with people in it, so it is not used.
+  The post has nine photos and the after-work post six; the autumn post has seven, all of the
+  new giraffe calf.
+- The 30,000 steps post ends with a merchandise link, which is not tour text and is not on the
+  page.
+- They are the oldest tours so far: A 6-Hour Walk on a Cold Sunday now links to Merry
+  Christmas, Everyone (2022) as its older tour, and A Calm Friday at the Toledo Zoo is the oldest
+  tour.
+- Home page: eight new cards, `blogPost` and `ItemList` entries, and the tour counts (128 in
+  all, Columbus Zoo 40, Field notes & more 55). `sitemap.xml` lists the eight pages.
+- `SITE-GUIDE.md`, "Read this first", item 8: batch 9.
+
+**Why.** The owner asked for all of Louie's older tours to be on the site.
+
 ## 2026-11-29: Older tours, batch 8: seven posts from January to April 2023
 
 **What changed.**
