@@ -8,8 +8,8 @@ Do not redesign it.
 1. **Every tour page on the site today is finished.** The older tours were converted to the
    current format on 2026-11-28. Do not convert, rework, re-format or re-word any existing tour
    page. Leave each one as it is.
-2. **Every tour has a tour summary**, except `bear-ridge-and-sea-otter-coast`, which stays as it
-   is for now. Do not add one there unless the owner asks.
+2. **Every tour has a tour summary.** The last one, `bear-ridge-and-sea-otter-coast`, got its
+   summary and Louie's full post text on 2026-11-29, at the owner's request.
 3. **Fiona the Hippo is done.** The owner's changes to it are made. Leave it as it is.
 4. **Photo credits were checked on 2026-11-28.** Do not change an existing credit unless you have
    verified the real owner, as "Voice, credits, captions and the sitemap" describes.
