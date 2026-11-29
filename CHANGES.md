@@ -2,6 +2,22 @@
 
 Newest entry first. Add an entry for every change to the site: the date, what changed, and why.
 
+## 2026-11-28: Home card captions match their photos
+
+**What changed.**
+
+- 24 handwritten captions on the home page cards were rewritten to describe the card's photo.
+  After the four-photo change, many cards still described the old lead photo (for example, "the
+  red panda" over a tufted deer, or "the Wolf Woods sign" over a gray fox).
+- Two captions had broken characters where a dash was; both now read cleanly.
+- `SITE-GUIDE.md`, "Home page patterns", now says the `hand` caption describes the card's own
+  photo, and that changing a lead photo means rewriting its caption in the same change.
+
+**Why.** A caption that names an animal the photo does not show confuses visitors.
+
+**Left as is.** Louie's own tour text. Where it mentions a photo, such as Gorilla Forest's
+"looking straight at the camera", the photo it means is still on the tour page.
+
 ## 2026-11-28: Up to four of Louie's photos on every tour page
 
 **What changed.**
