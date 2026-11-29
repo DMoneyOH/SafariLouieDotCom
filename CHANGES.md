@@ -2,6 +2,17 @@
 
 Newest entry first. Add an entry for every change to the site: the date, what changed, and why.
 
+## 2026-11-29: Christmas tours: one title each
+
+**What changed.**
+
+- The two tours titled "Merry Christmas, Everyone" are now "Merry Christmas 2022" and
+  "Merry Christmas 2023": page titles, headings, social titles, JSON-LD headlines, home cards
+  and `ItemList` names. Their addresses do not change.
+- `SITE-GUIDE.md`: no two tours share a title; a yearly post takes its year.
+
+**Why.** The owner asked for the two titles to be different.
+
 ## 2026-11-29: Older tours, batch 9: eight posts from September to December 2022
 
 **What changed.**
