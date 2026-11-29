@@ -23,8 +23,8 @@ Do not redesign it.
 7. **The four-photo rule is applied to every existing tour.** On 2026-11-28, at the owner's
    request, every photo tour was given up to four of Louie's photos from its own post, picked by
    "Photos per tour: up to four" below. Do not re-pick or redo them. Every new tour follows the
-   same rule. The one exception today is `earth-day-with-lewis-the-tiger`, a video post (see
-   "Video posts").
+   same rule. The one exception is `earth-day-with-lewis-the-tiger`, a video post, which shows
+   Louie's reel instead of photos (see "Video posts").
 
 ## Folder layout
 
@@ -154,8 +154,22 @@ summary and wording rules. The video takes the place of the photos.
 - The home card and the share preview use a still from his post. If the post has no still, the
   owner picks one.
 
-`earth-day-with-lewis-the-tiger` is a video post. Its page is not changed to this format yet;
-leave it as it is until the owner asks.
+- Put the player where the lead photo would go, in this shape (copy it from
+  `tours/earth-day-with-lewis-the-tiger/index.html` and change the reel address, the `title` and
+  the caption):
+  `<figure class="photo video">`, then a `<div>` with a 16:9 shape, holding Facebook's `<iframe>`
+  from
+  `https://www.facebook.com/plugins/video.php?href=<the post's video address, URL-encoded>&show_text=false&width=560&height=315`,
+  then the `<figcaption>`. The iframe's `title` describes the video the way `alt` text describes
+  a photo.
+- Match the frame to the video's real shape. Louie's Earth Day reel is wide (landscape), so it
+  uses 16:9. For an upright video, use a 9:16 shape, 320 px wide at most and centred, with
+  `width=320&height=568` in the address. Play the video before you choose: a reel is not
+  always upright.
+- The Facebook line says "I posted this reel on Facebook" and links to the post.
+- Check the page at phone width: the video must play inside the page.
+
+`earth-day-with-lewis-the-tiger` is the first video post in this format (2026-11-28).
 
 ## Tour page template
 
