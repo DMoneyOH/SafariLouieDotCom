@@ -38,8 +38,10 @@
   header.top .utility nav{display:flex;gap:1.25rem}
   header.top .utility a{text-decoration:none;display:inline-flex;align-items:center;min-height:2rem;padding-inline:.25rem;color:#201503}
   header.top .utility a:hover{text-decoration:underline}
-  /* Tour pages only (not on the home page yet): keeps "Facebook" and "About Louie" on one line each on phones. */
+  /* Keeps "Facebook" and "About Louie" on one line each (the home page has the same rules). Below 360px
+     the two links move under the tag, so the strip never scrolls sideways. */
   header.top .utility a{white-space:nowrap}
+  @media(max-width:359px){header.top .utility-inner{flex-wrap:wrap;row-gap:0}}
   header.top .head-bar{width:min(1180px,100% - 2.5rem);margin-inline:auto;display:flex;align-items:flex-start;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding-block:1.1rem}
   header.top .wordmark{display:flex;align-items:center;gap:.75rem;text-decoration:none;line-height:1}
   header.top .hero-logo{width:56px;height:56px;object-fit:cover;flex:none;border-radius:14px;border:2px solid var(--gold);box-shadow:0 6px 18px rgba(0,0,0,.5);background:#a9cbbb}
@@ -55,6 +57,32 @@
     header.top .head-bar{padding-block:.8rem}
     header.top .hero-logo{width:48px;height:48px;border-radius:12px}
   }
+  /* Phone menu (home page and tour pages, same rules in both): at 720px and below the main
+     nav folds behind the Menu button. The small script after the nav adds .has-menu and opens
+     and closes it; without the script the button stays hidden and the nav wraps as before. */
+  .menu-btn{display:none}
+  @media(max-width:720px){
+    .has-menu .menu-btn[aria-expanded]{display:inline-flex;align-items:center;gap:.55rem;align-self:center;margin-left:auto;min-height:2.75rem;min-width:2.75rem;padding:.45rem 1rem;border-radius:999px;border:2px solid rgba(245,240,225,.75);background:rgba(12,21,38,.45);color:var(--ink);font:700 .92rem/1 "Public Sans",system-ui,sans-serif;cursor:pointer}
+    .has-menu .menu-btn[aria-expanded]:hover,.has-menu .menu-btn[aria-expanded="true"]{border-color:var(--gold);color:var(--gold)}
+    .menu-icon,.menu-icon::before,.menu-icon::after{display:block;width:18px;height:2px;border-radius:2px;background:currentColor}
+    .menu-icon{position:relative;flex:none}
+    .menu-icon::before,.menu-icon::after{content:"";position:absolute;left:0;transition:transform .15s ease}
+    .menu-icon::before{top:-6px}
+    .menu-icon::after{top:6px}
+    .menu-btn[aria-expanded="true"] .menu-icon{background:transparent}
+    .menu-btn[aria-expanded="true"] .menu-icon::before{transform:translateY(6px) rotate(45deg)}
+    .menu-btn[aria-expanded="true"] .menu-icon::after{transform:translateY(-6px) rotate(-45deg)}
+    .has-menu .menu-btn[aria-expanded] + nav{display:none}
+    .has-menu .menu-btn[aria-expanded="true"] + nav{display:flex;flex-direction:column;gap:0;flex-basis:100%;max-width:20rem;margin-left:auto;padding:.3rem 0;background:var(--deep);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+    .has-menu .menu-btn[aria-expanded] + nav a{display:flex;min-height:2.75rem;padding:.7rem 1.1rem;font-size:1rem;color:var(--ink);border-bottom:0;border-top:1px solid var(--line);text-shadow:none}
+    .has-menu .menu-btn[aria-expanded] + nav a:first-child{border-top:0}
+    .has-menu .menu-btn[aria-expanded] + nav a:hover{color:var(--gold)}
+  }
+  @media(max-width:399px){
+    .has-menu .menu-btn[aria-expanded]{padding:.45rem;justify-content:center}
+    .menu-label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  }
+  @media(prefers-reduced-motion:reduce){.menu-icon::before,.menu-icon::after{transition:none}}
   .date{font-family:"Caveat",cursive;font-size:1.2rem;color:var(--rust);line-height:1.1;margin:0}
   h1{font-family:"Bitter",Georgia,serif;font-size:clamp(1.8rem,5vw,2.5rem);line-height:1.2;margin:0 0 6px;color:var(--ink)}
   .where{font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-soft);margin:0 0 10px;font-weight:600;font-family:"Public Sans",system-ui,sans-serif}

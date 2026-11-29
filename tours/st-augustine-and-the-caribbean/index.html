@@ -46,7 +46,22 @@
       <img class="hero-logo" src="../../assets/images/home-logo.jpg" alt="Safari Louie logo &mdash; a tiger head with the words Safari Louie and Animal Photos" width="900" height="900" />
       <span class="wm-stack"><span class="wm-top">Safari <em>Louie</em></span><span class="wm-sub">Animal Photos</span></span>
     </a>
+    <button class="menu-btn" type="button" aria-expanded="false"><span class="menu-icon" aria-hidden="true"></span><span class="menu-label">Menu</span></button>
     <nav><a href="https://dmoneyoh.github.io/SafariLouieDotCom/#tours">Photo Tours</a><a href="https://dmoneyoh.github.io/SafariLouieDotCom/#by-zoo">By Zoo</a><a href="https://dmoneyoh.github.io/SafariLouieDotCom/#lewis">Lewis &amp; Clark</a><a href="https://dmoneyoh.github.io/SafariLouieDotCom/#about">About Louie</a></nav>
+    <script>
+    /* Phone menu: the Menu button just before the nav opens and closes it. */
+    (function () {
+      var nav = document.currentScript.previousElementSibling;
+      var btn = nav.previousElementSibling;
+      function setOpen(open) { btn.setAttribute("aria-expanded", open ? "true" : "false"); }
+      btn.parentNode.classList.add("has-menu");
+      btn.addEventListener("click", function () { setOpen(btn.getAttribute("aria-expanded") !== "true"); });
+      nav.addEventListener("click", function (e) { if (e.target.closest("a")) setOpen(false); });
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape" && btn.getAttribute("aria-expanded") === "true") { setOpen(false); btn.focus(); }
+      });
+    })();
+    </script>
   </div>
 </header>
 <main>

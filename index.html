@@ -1618,6 +1618,10 @@
   .utility nav{display:flex;gap:1.25rem}
   .utility a{text-decoration:none;display:inline-flex;align-items:center;min-height:2rem;padding-inline:.25rem;color:#201503}
   .utility a:hover{text-decoration:underline}
+  /* Keeps "Facebook" and "About Louie" on one line each (tour pages have the same rules). Below 360px
+     the two links move under the tag, so the strip never scrolls sideways. */
+  .utility a{white-space:nowrap}
+  @media(max-width:359px){.utility-inner{flex-wrap:wrap;row-gap:0}}
   @media(max-width:640px){.utility .stats{display:none}}
   .hero{
     position:relative; min-height:94svh; display:flex; flex-direction:column;
@@ -1723,6 +1727,32 @@
     .hero-top{padding-top:.8rem}
     .hero-logo{width:48px;height:48px;border-radius:12px}
   }
+  /* Phone menu (home page and tour pages, same rules in both): at 720px and below the main
+     nav folds behind the Menu button. The small script after the nav adds .has-menu and opens
+     and closes it; without the script the button stays hidden and the nav wraps as before. */
+  .menu-btn{display:none}
+  @media(max-width:720px){
+    .has-menu .menu-btn[aria-expanded]{display:inline-flex;align-items:center;gap:.55rem;align-self:center;margin-left:auto;min-height:2.75rem;min-width:2.75rem;padding:.45rem 1rem;border-radius:999px;border:2px solid rgba(245,240,225,.75);background:rgba(12,21,38,.45);color:var(--ink);font:700 .92rem/1 "Public Sans",system-ui,sans-serif;cursor:pointer}
+    .has-menu .menu-btn[aria-expanded]:hover,.has-menu .menu-btn[aria-expanded="true"]{border-color:var(--gold);color:var(--gold)}
+    .menu-icon,.menu-icon::before,.menu-icon::after{display:block;width:18px;height:2px;border-radius:2px;background:currentColor}
+    .menu-icon{position:relative;flex:none}
+    .menu-icon::before,.menu-icon::after{content:"";position:absolute;left:0;transition:transform .15s ease}
+    .menu-icon::before{top:-6px}
+    .menu-icon::after{top:6px}
+    .menu-btn[aria-expanded="true"] .menu-icon{background:transparent}
+    .menu-btn[aria-expanded="true"] .menu-icon::before{transform:translateY(6px) rotate(45deg)}
+    .menu-btn[aria-expanded="true"] .menu-icon::after{transform:translateY(-6px) rotate(-45deg)}
+    .has-menu .menu-btn[aria-expanded] + nav{display:none}
+    .has-menu .menu-btn[aria-expanded="true"] + nav{display:flex;flex-direction:column;gap:0;flex-basis:100%;max-width:20rem;margin-left:auto;padding:.3rem 0;background:var(--deep);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+    .has-menu .menu-btn[aria-expanded] + nav a{display:flex;min-height:2.75rem;padding:.7rem 1.1rem;font-size:1rem;color:var(--ink);border-bottom:0;border-top:1px solid var(--line);text-shadow:none}
+    .has-menu .menu-btn[aria-expanded] + nav a:first-child{border-top:0}
+    .has-menu .menu-btn[aria-expanded] + nav a:hover{color:var(--gold)}
+  }
+  @media(max-width:399px){
+    .has-menu .menu-btn[aria-expanded]{padding:.45rem;justify-content:center}
+    .menu-label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  }
+  @media(prefers-reduced-motion:reduce){.menu-icon::before,.menu-icon::after{transition:none}}
 
   .action-bar{position:relative;z-index:4;margin-top:-4.1rem;font-family:"Public Sans",system-ui,sans-serif}
   .action-bar-inner{width:min(1180px,100% - 2.5rem);margin-inline:auto}
@@ -1836,12 +1866,27 @@
       <img class="hero-logo" src="assets/images/home-logo.jpg" alt="Safari Louie logo — a tiger head with the words Safari Louie and Animal Photos" width="900" height="900" />
       <span class="wm-stack"><span class="wm-top">Safari <em>Louie</em></span><span class="wm-sub">Animal Photos</span></span>
     </a>
+    <button class="menu-btn" type="button" aria-expanded="false"><span class="menu-icon" aria-hidden="true"></span><span class="menu-label">Menu</span></button>
     <nav class="main-nav" aria-label="Main">
       <a href="#tours" id="navTours">Photo Tours</a>
       <a href="#by-zoo">By Zoo</a>
       <a href="#lewis">Lewis &amp; Clark</a>
       <a href="#about" id="navAbout">About Louie</a>
     </nav>
+    <script>
+    /* Phone menu: the Menu button just before the nav opens and closes it. */
+    (function () {
+      var nav = document.currentScript.previousElementSibling;
+      var btn = nav.previousElementSibling;
+      function setOpen(open) { btn.setAttribute("aria-expanded", open ? "true" : "false"); }
+      btn.parentNode.classList.add("has-menu");
+      btn.addEventListener("click", function () { setOpen(btn.getAttribute("aria-expanded") !== "true"); });
+      nav.addEventListener("click", function (e) { if (e.target.closest("a")) setOpen(false); });
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape" && btn.getAttribute("aria-expanded") === "true") { setOpen(false); btn.focus(); }
+      });
+    })();
+    </script>
   </div>
   <div class="hero-slides" aria-hidden="true">
     <div class="hero-slide is-active" data-slide="lewis">
