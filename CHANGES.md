@@ -2,6 +2,36 @@
 
 Newest entry first. Add an entry for every change to the site: the date, what changed, and why.
 
+## 2026-11-29: Older tours, batch 8: seven posts from January to April 2023
+
+**What changed.**
+
+- Seven of Louie's 2023 Facebook posts are now on the site, each with its post text edited for
+  grammar and punctuation in his voice, a tour summary from the post, and up to four of his
+  photos from the post, captioned with the species he listed:
+  - `a-few-hours-before-my-shift`, A Few Hours Before My Shift, Columbus Zoo, 30 April 2023;
+  - `a-really-cold-day-in-asia-quest`, A Really Cold Day in Asia Quest, Columbus Zoo,
+    18 March 2023;
+  - `my-birthday-safari`, My Birthday Safari, Columbus Zoo, 9 March 2023;
+  - `after-a-3-hour-orientation`, After a 3-Hour Orientation, Columbus Zoo, 27 February 2023;
+  - `a-cloudy-quiet-sunday`, A Cloudy, Quiet Sunday, 5 February 2023;
+  - `back-to-cincinnati-after-17-years`, Back to Cincinnati After 17 Years, Cincinnati Zoo,
+    28 January 2023;
+  - `a-6-hour-walk-on-a-cold-sunday`, A 6-Hour Walk on a Cold Sunday, Columbus Zoo,
+    15 January 2023.
+- Filing: five posts are checked in at the Columbus Zoo and Aquarium on Facebook (one also
+  names Asia Quest); the Cincinnati post names the zoo; the cloudy Sunday post names no zoo and
+  is field notes.
+- After a 3-Hour Orientation has three photos: the post has three.
+- They are the oldest tours so far: Practice Shots Before the Queen City now links to A Few
+  Hours Before My Shift as its older tour, and A 6-Hour Walk on a Cold Sunday is the oldest tour.
+- Home page: seven new cards, `blogPost` and `ItemList` entries, and the tour counts (120 in
+  all, Columbus Zoo 38, Cincinnati Zoo 27, Field notes & more 49). `sitemap.xml` lists the
+  seven pages.
+- `SITE-GUIDE.md`, "Read this first", item 8: batch 8.
+
+**Why.** The owner asked for all of Louie's older tours to be on the site.
+
 ## 2026-11-29: Older tours, batch 7: eight posts from May to July 2023
 
 **What changed.**
