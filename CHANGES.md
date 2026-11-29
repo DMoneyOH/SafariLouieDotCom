@@ -2,6 +2,17 @@
 
 Newest entry first. Add an entry for every change to the site: the date, what changed, and why.
 
+## 2026-11-28: Lewis's Earth Day reel plays on its tour page
+
+**What changed.**
+
+- `tours/earth-day-with-lewis-the-tiger/` now plays Louie's Earth Day reel in Facebook's own
+  embed player, where the cover photo was. The video is not downloaded or re-hosted.
+- The home card and the share preview keep the reel's cover still.
+- `SITE-GUIDE.md`, "Video posts", now gives the player's exact shape so new video posts match.
+
+**Why.** The owner asked for video posts to show the video, like a photo tour shows photos.
+
 ## 2026-11-28: Home card captions match their photos
 
 **What changed.**
