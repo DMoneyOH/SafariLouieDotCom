@@ -33,6 +33,9 @@ Newest entry first. Add an entry for every change to the site: the date, what ch
   all, Columbus Zoo 54, Cincinnati Zoo 29, Field notes & more 66). `sitemap.xml` lists the seven
   pages.
 - `SITE-GUIDE.md`, "Read this first", item 8: batch 13, and the import is complete.
+- The Southern Bald Ibis: the post's three encyclopedia-style fact paragraphs are replaced by one
+  short summary in Louie's voice that opens "Here's some info I found about these birds", at the
+  owner's direction. His own closing paragraph is unchanged.
 
 **Why.** The owner asked for the set-aside posts to be on the site too.
 
