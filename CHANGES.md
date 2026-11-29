@@ -20,6 +20,8 @@ Newest entry first. Add an entry for every change to the site: the date, what ch
     Zoo, 18 February 2021 (photos from 2006).
 - Filing: the two Columbus posts are checked in there; the throwbacks are filed under the zoo
   they name; the Mandy post is field notes.
+- Privacy: in the Mandy post, a family member's first name is replaced with "my sister", at the
+  owner's direction. No other change to his words.
 - Photos with people in them are left out. Three set-aside posts are not on the site: the
   January 2023 Cincinnati throwback (its one photo is a collage with Louie in it), the North
   Carolina Zoo post (its pictures are the zoo's plans, not his photos) and the Easter 2023 post
