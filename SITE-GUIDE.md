@@ -31,11 +31,20 @@ Do not redesign it.
    African Journey, Museum of Science, The Rainforest). Batch 2 added six unnumbered 2025 posts
    (Back for the 2025 Season, After a Long, Wet Week, Celebrating Earth Day Weekend, What I Do
    for Earth Day, A Really Wet Day, Another Long, Busy and Wet Week), placed among them by date.
+   Batch 3 added seven 2024 posts (2024: A Wild Year, Happy Holidays, 2024, A Calm Day at the
+   Zoo, Pallas's Cat Kittens in Asia Quest, A Blazing Hot Day in Akron, Carnivores Posing for Me,
+   International Cat Day).
    - A post with no "Photo Tours #N" title takes a short page title from Louie's own words, and
      its `where` line has no tour number.
    - When the post does not name a zoo and its photos' labels do not settle it, do not guess:
      the `where` line is `field notes`, the card uses `data-zoo="more"`, the `alt` text has no
      place ("Louie's photo of a Capybara"), and the home `blogPost` headline is the title alone.
+   - A post that names a zoo, or an area only one zoo has (Asia Quest is at the Columbus Zoo),
+     is filed under that zoo: a zoo link in the `where` line for the five main zoos, the zoo in
+     the `alt` text, and the home `blogPost` headline is the title, a dash and the zoo, as on the
+     other zoo tours.
+   - A post may offer only a smaller copy of a photo (about 1440 pixels wide). Use it as it is,
+     and give `og:image:width` and `og:image:height` the lead photo's real size.
    - A one-sentence post becomes the tour summary, and the body keeps only the extra photos and
      the Facebook line (see "The tour summary").
    - Before adding a post, check it is not already on the site: search the tour pages for its
