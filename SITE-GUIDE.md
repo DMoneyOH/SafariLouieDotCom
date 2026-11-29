@@ -48,11 +48,12 @@ Do not redesign it.
    City). Batch 8 added seven posts from January to April 2023 (A Few Hours Before My Shift,
    A Really Cold Day in Asia Quest, My Birthday Safari, After a 3-Hour Orientation, A Cloudy,
    Quiet Sunday, Back to Cincinnati After 17 Years, A 6-Hour Walk on a Cold Sunday). Batch 9
-   added eight posts from September to December 2022 (Merry Christmas, Everyone, Just What I
+   added eight posts from September to December 2022 (Merry Christmas 2022, Just What I
    Needed, Two Hours After Work, First Day of Autumn, Six Hours and 30,000 Steps, A Wet Sunday
    at the Indianapolis Zoo, Fort Wayne Children's Zoo, A Calm Friday at the Toledo Zoo).
    - A post with no "Photo Tours #N" title takes a short page title from Louie's own words, and
-     its `where` line has no tour number.
+     its `where` line has no tour number. No two tours share a title: when the words repeat a
+     yearly post (Christmas), add the year, for example "Merry Christmas 2023".
    - When the post does not name a zoo and its photos' labels do not settle it, do not guess:
      the `where` line is `field notes`, the card uses `data-zoo="more"`, the `alt` text has no
      place ("Louie's photo of a Capybara"), and the home `blogPost` headline is the title alone.
