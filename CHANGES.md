@@ -2,6 +2,41 @@
 
 Newest entry first. Add an entry for every change to the site: the date, what changed, and why.
 
+## 2026-11-29: Older tours, batch 4: eight posts from May to July 2024
+
+**What changed.**
+
+- Eight of Louie's 2024 Facebook posts are now on the site, each with its post text edited for
+  grammar and punctuation in his voice, a tour summary from the post, and up to four of his
+  labelled photos from the post:
+  - `my-favorite-animal-the-amur-tiger`, My Favorite Animal, the Amur Tiger, 29 July 2024 (his
+    International Tiger Day post);
+  - `my-return-from-texas-and-missouri`, My Return from Texas and Missouri, Columbus Zoo,
+    12 July 2024;
+  - `a-stop-at-the-saint-louis-zoo`, A Stop at the Saint Louis Zoo, Saint Louis Zoo, 6 July 2024;
+  - `deep-in-the-heart-of-texas`, Deep in the Heart of Texas, Dallas Zoo, 6 July 2024;
+  - `happy-4th-of-july`, Happy 4th of July, 4 July 2024;
+  - `a-20000-step-walk`, A 20,000-Step Walk, Columbus Zoo, 15 June 2024;
+  - `after-a-long-weekend-at-work`, After a Long Weekend at Work, 2 June 2024;
+  - `a-nice-sunday-morning-in-asia-quest`, A Nice Sunday Morning in Asia Quest, Columbus Zoo,
+    19 May 2024.
+- Filing: the two Asia Quest posts and the walk that names "the residents of Columbus" go under
+  the Columbus Zoo; Saint Louis and Dallas are filed under those zoos (plain text, `more`); the
+  other three name no zoo and are field notes.
+- The Amur tiger post has one photo: every photo in it is an Amur tiger, and the four-photo rule
+  takes one per species.
+- Happy 4th of July: its first photo (a scarlet macaw) shows part of a person, so the set starts
+  with the second photo; its massasauga photo is offered only at 960 pixels wide and is shown at
+  that size.
+- Saint Louis was posted after Dallas on the same day, so it sits above Dallas in the home grid.
+- They are the oldest tours so far: International Cat Day now links to My Favorite Animal, the
+  Amur Tiger as its older tour, and A Nice Sunday Morning in Asia Quest is the oldest tour.
+- Home page: eight new cards, `blogPost` and `ItemList` entries, and the tour counts (89 in all,
+  Columbus Zoo 27, Field notes & more 33). `sitemap.xml` lists the eight pages.
+- `SITE-GUIDE.md`, "Read this first", item 8: batch 4.
+
+**Why.** The owner asked for all of Louie's older tours to be on the site.
+
 ## 2026-11-29: Older tours, batch 3: seven 2024 posts
 
 **What changed.**
