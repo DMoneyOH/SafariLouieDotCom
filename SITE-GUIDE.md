@@ -33,7 +33,10 @@ Do not redesign it.
    for Earth Day, A Really Wet Day, Another Long, Busy and Wet Week), placed among them by date.
    Batch 3 added seven 2024 posts (2024: A Wild Year, Happy Holidays, 2024, A Calm Day at the
    Zoo, Pallas's Cat Kittens in Asia Quest, A Blazing Hot Day in Akron, Carnivores Posing for Me,
-   International Cat Day).
+   International Cat Day). Batch 4 added eight posts from May to July 2024 (My Favorite Animal,
+   the Amur Tiger, My Return from Texas and Missouri, A Stop at the Saint Louis Zoo, Deep in the
+   Heart of Texas, Happy 4th of July, A 20,000-Step Walk, After a Long Weekend at Work, A Nice
+   Sunday Morning in Asia Quest).
    - A post with no "Photo Tours #N" title takes a short page title from Louie's own words, and
      its `where` line has no tour number.
    - When the post does not name a zoo and its photos' labels do not settle it, do not guess:
