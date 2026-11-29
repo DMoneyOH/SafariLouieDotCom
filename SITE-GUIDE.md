@@ -42,7 +42,10 @@ Do not redesign it.
    Everyone, A Last-Minute Trip to the Toledo Zoo). Batch 6 added eight posts from July to
    October 2023 (A Wet Return to the Toledo Zoo, Trying Out My New Tripod, Why I Love Working at
    the Zoo, A Walk Through the Cleveland Metroparks Zoo, An Adventure at the Akron Zoo, A Nice,
-   Calm, Peaceful Walk, My International Tiger Day Walk, The True King of the Jungle).
+   Calm, Peaceful Walk, My International Tiger Day Walk, The True King of the Jungle). Batch 7 added eight posts from May to July 2023 (Open Arms, Wings
+   and Even Paws, The Georgia Aquarium, Zoo Atlanta, A Trip with My Coworkers, A Really Hot Day,
+   My All-Time Favorite Cincy Visit, After 60 School Groups, Practice Shots Before the Queen
+   City).
    - A post with no "Photo Tours #N" title takes a short page title from Louie's own words, and
      its `where` line has no tour number.
    - When the post does not name a zoo and its photos' labels do not settle it, do not guess:
