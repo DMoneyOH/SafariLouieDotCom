@@ -2,6 +2,38 @@
 
 Newest entry first. Add an entry for every change to the site: the date, what changed, and why.
 
+## 2026-11-29: Older tours, batch 7: eight posts from May to July 2023
+
+**What changed.**
+
+- Eight of Louie's 2023 Facebook posts are now on the site, each with its post text edited for
+  grammar and punctuation in his voice, a tour summary from the post, and four of his photos
+  from the post, captioned with the species he listed:
+  - `open-arms-wings-and-even-paws`, Open Arms, Wings and Even Paws, Columbus Zoo, 24 July 2023;
+  - `the-georgia-aquarium`, The Georgia Aquarium, Georgia Aquarium, 15 July 2023;
+  - `zoo-atlanta`, Zoo Atlanta, Zoo Atlanta, 15 July 2023;
+  - `a-trip-with-my-coworkers`, A Trip with My Coworkers, Cincinnati Zoo, 27 June 2023;
+  - `a-really-hot-day`, A Really Hot Day, Columbus Zoo, 2 June 2023;
+  - `my-all-time-favorite-cincy-visit`, My All-Time Favorite Cincy Visit, Cincinnati Zoo,
+    20 May 2023;
+  - `after-60-school-groups`, After 60 School Groups, 12 May 2023;
+  - `practice-shots-before-the-queen-city`, Practice Shots Before the Queen City, 10 May 2023.
+- Filing: the two posts that name "the residents in Columbus" and "Columbus's residents" go under
+  the Columbus Zoo; the two Cincinnati posts name the zoo; the Georgia Aquarium and Zoo Atlanta
+  are named in their posts (plain text, `more`); the other two name no zoo and are field notes
+  (the practice-shots post carries only a "Powell" place tag).
+- Zoo Atlanta: its first two photos (the entrance sign and a family photo) are not used.
+- The Georgia Aquarium was posted after Zoo Atlanta on the same day, so it sits above Zoo
+  Atlanta in the home grid.
+- They are the oldest tours so far: The True King of the Jungle now links to Open Arms, Wings
+  and Even Paws as its older tour, and Practice Shots Before the Queen City is the oldest tour.
+- Home page: eight new cards, `blogPost` and `ItemList` entries, and the tour counts (113 in
+  all, Columbus Zoo 33, Cincinnati Zoo 26, Field notes & more 48). `sitemap.xml` lists the
+  eight pages.
+- `SITE-GUIDE.md`, "Read this first", item 8: batch 7.
+
+**Why.** The owner asked for all of Louie's older tours to be on the site.
+
 ## 2026-11-29: Older tours, batch 6: eight posts from July to October 2023
 
 **What changed.**
