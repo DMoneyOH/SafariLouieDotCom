@@ -2,6 +2,41 @@
 
 Newest entry first. Add an entry for every change to the site: the date, what changed, and why.
 
+## 2026-11-29: Older tours, batch 5: eight posts from November 2023 to April 2024
+
+**What changed.**
+
+- Eight of Louie's Facebook posts are now on the site, each with its post text edited for
+  grammar and punctuation in his voice, a tour summary from the post, and four of his labelled
+  photos from the post:
+  - `why-i-photograph-endangered-species`, Why I Photograph Endangered Species, 29 April 2024;
+  - `a-trip-back-to-cincy`, A Trip Back to Cincy, Cincinnati Zoo, 28 April 2024;
+  - `my-second-time-for-unextinct`, My Second Time for UNEXTINCT, Columbus Zoo, 7 April 2024;
+  - `i-finally-went-to-see-unextinct`, I Finally Went to See UNEXTINCT, Columbus Zoo,
+    7 April 2024;
+  - `first-wildlife-adventure-of-2024`, First Wildlife Adventure of 2024, Columbus Zoo,
+    23 January 2024;
+  - `my-wild-2023-year`, My Wild 2023 Year, 28 December 2023 (his year review);
+  - `merry-christmas-everyone-2023`, Merry Christmas, Everyone, 23 December 2023;
+  - `a-last-minute-trip-to-the-toledo-zoo`, A Last-Minute Trip to the Toledo Zoo, Toledo Zoo,
+    4 November 2023.
+- Filing: "Cincy" is the Cincinnati Zoo; the first UNEXTINCT post names it as a night event at
+  the Columbus Zoo and Aquarium, so both UNEXTINCT posts go under the Columbus Zoo (an event
+  unique to one zoo files there); the January post names "the residents of Columbus"; Toledo is
+  filed under that zoo (plain text, `more`); the other three name no zoo and are field notes.
+- The UNEXTINCT photos are of its glowing light displays; their alt text says so.
+- The second UNEXTINCT post was posted after the first on the same day, so it sits above it in
+  the home grid.
+- They are the oldest tours so far: A Nice Sunday Morning in Asia Quest now links to Why I
+  Photograph Endangered Species as its older tour, and A Last-Minute Trip to the Toledo Zoo is
+  the oldest tour.
+- Home page: eight new cards, `blogPost` and `ItemList` entries, and the tour counts (97 in all,
+  Columbus Zoo 30, Cincinnati Zoo 24, Field notes & more 37). `sitemap.xml` lists the eight
+  pages.
+- `SITE-GUIDE.md`, "Read this first", item 8: batch 5.
+
+**Why.** The owner asked for all of Louie's older tours to be on the site.
+
 ## 2026-11-29: Older tours, batch 4: eight posts from May to July 2024
 
 **What changed.**
