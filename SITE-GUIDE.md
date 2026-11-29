@@ -157,11 +157,15 @@ summary and wording rules. The video takes the place of the photos.
 - Put the player where the lead photo would go, in this shape (copy it from
   `tours/earth-day-with-lewis-the-tiger/index.html` and change the reel address, the `title` and
   the caption):
-  `<figure class="photo video">`, then a `<div>` that is 320 px wide at most, centred, with a 9:16
-  shape for an upright reel, holding Facebook's `<iframe>` from
-  `https://www.facebook.com/plugins/video.php?href=<the post's video address, URL-encoded>&show_text=false&width=320&height=568`,
+  `<figure class="photo video">`, then a `<div>` with a 16:9 shape, holding Facebook's `<iframe>`
+  from
+  `https://www.facebook.com/plugins/video.php?href=<the post's video address, URL-encoded>&show_text=false&width=560&height=315`,
   then the `<figcaption>`. The iframe's `title` describes the video the way `alt` text describes
-  a photo. For a wide (landscape) video, use a 16:9 shape and no width limit.
+  a photo.
+- Match the frame to the video's real shape. Louie's Earth Day reel is wide (landscape), so it
+  uses 16:9. For an upright video, use a 9:16 shape, 320 px wide at most and centred, with
+  `width=320&height=568` in the address. Play the video before you choose: a reel is not
+  always upright.
 - The Facebook line says "I posted this reel on Facebook" and links to the post.
 - Check the page at phone width: the video must play inside the page.
 
