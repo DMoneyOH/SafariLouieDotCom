@@ -292,6 +292,11 @@ order, and ends at the oldest tour.
 - Each tour has one card: `<article id="<tour-slug>" class="tour" data-zoo="...">` holding
   `<a class="tour-link" href="tours/<tour-slug>/">`, a `polaroid` photo with a `hand` caption, and a
   `tour-body` with date, zoo and tour number, `<h3>` title, summary and "Read the full tour".
+- The `hand` caption on the card describes the card's own photo, which is the tour's lead photo.
+  Name the animal in the photo, in lower case except proper names, and add where it is when that
+  helps, for example "a gray fox in Wolf Woods" or "a pygmy hippo, up close". Only say what the
+  photo and its label show: never name an animal, a sign or a building that is not in the photo.
+  When you change a tour's lead photo, rewrite its card's `hand` caption in the same change.
 - The card's `summary` is the same text as the tour page's `<p class="tour-summary">`, in the
   first person, and the tour's `blogPost` `"description"` in the JSON-LD matches it.
 - `data-zoo` is one of `columbus`, `cincinnati`, `louisville`, `newport`, `disney` or `more`.
