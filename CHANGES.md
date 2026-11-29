@@ -2,6 +2,43 @@
 
 Newest entry first. Add an entry for every change to the site: the date, what changed, and why.
 
+## 2026-11-29: Older tours, batch 13: the last set-aside posts; the import is complete
+
+**What changed.**
+
+- Seven more of Louie's set-aside Facebook posts are now on the site, at the owner's request.
+  Each has its post text edited for grammar and punctuation in his voice, a tour summary from
+  the post, and up to four photos from the post:
+  - `the-southern-bald-ibis`, The Southern Bald Ibis, field notes, 24 April 2025;
+  - `omahas-henry-doorly-zoo`, My Uncle's Trip to Omaha, Omaha's Henry Doorly Zoo, 18 May
+    2024. The photos are his uncle's, as the post says. Each carries the credit line "Photo
+    credit: my uncle", and their `alt` text says they are by Louie's uncle, at the owner's
+    direction ("you can include the omaha photos as long as credit is given, but the post is
+    louies");
+  - `a-scope-for-my-phone`, A Scope for My Phone, Columbus Zoo, 5 June 2022;
+  - `how-i-started`, How I Started, Columbus Zoo, 1 June 2022 (Jupiter, his very first
+    picture);
+  - `one-year-of-safari-louie`, One Year of Safari Louie, field notes, 27 September 2021;
+  - `new-species-the-ringtail`, New Species: The Ringtail, Cincinnati Zoo, 23 July 2021;
+  - `the-new-baby-koala`, The New Baby Koala, Columbus Zoo, 17 March 2021.
+- Privacy: in One Year of Safari Louie, family members' names are replaced with "my stepdad",
+  "my cousin" and "my momma", under the owner's rule that no family member's first name goes on
+  the site.
+- Not on the site, with the reason: the serval post (a video with keepers in it), Introducing
+  Photo Tours (one promotional collage with visitors in it), the "In 2 Weeks" tiger cub post
+  (a promotional picture, not his photo) and the YouTube thumbnails post (thumbnail montages and
+  a channel link, no zoo photos).
+- Photos with people in them are left out, and links are left off.
+- Home page: seven new cards, `blogPost` and `ItemList` entries, and the tour counts (155 in
+  all, Columbus Zoo 54, Cincinnati Zoo 29, Field notes & more 66). `sitemap.xml` lists the seven
+  pages.
+- `SITE-GUIDE.md`, "Read this first", item 8: batch 13, and the import is complete.
+- The Southern Bald Ibis: the post's three encyclopedia-style fact paragraphs are replaced by one
+  short summary in Louie's voice that opens "Here's some info I found about these birds", at the
+  owner's direction. His own closing paragraph is unchanged.
+
+**Why.** The owner asked for the set-aside posts to be on the site too.
+
 ## 2026-11-29: Older tours, batch 12: six posts the import had set aside
 
 **What changed.**
