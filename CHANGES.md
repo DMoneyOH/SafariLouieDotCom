@@ -7,7 +7,7 @@ Newest entry first. Add an entry for every change to the site: the date, what ch
 **What changed.**
 
 - At 720 pixels wide and below, the main nav (Photo Tours, By Zoo, Lewis & Clark, About Louie)
-  now folds behind a round Menu button beside the wordmark, on the home page and on all 64 tour
+  now folds behind a Menu button beside the wordmark, on the home page and on all 64 tour
   pages. Tapping the button opens the links as a list under it. Tapping it again, tapping a link
   or pressing Escape closes it. On wider screens the nav is the same as before.
 - The button shows the word "Menu" on screens 400 pixels wide and wider, and only the icon on

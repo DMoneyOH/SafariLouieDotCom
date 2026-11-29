@@ -225,7 +225,7 @@ About Louie).
 The home page and every tour page have the same phone menu. Keep it whenever you copy or edit a
 header.
 
-- At 720 pixels wide and below, the main nav folds away behind a round Menu button on the right
+- At 720 pixels wide and below, the main nav folds away behind a Menu button on the right
   of the wordmark. Tapping the button opens the four links as a list under it. Tapping it again,
   tapping a link or pressing Escape closes the list. Wider than 720 pixels, the nav shows as
   usual and the button is hidden.
