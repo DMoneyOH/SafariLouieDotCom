@@ -53,7 +53,10 @@ Do not redesign it.
    at the Indianapolis Zoo, Fort Wayne Children's Zoo, A Calm Friday at the Toledo Zoo). Batch
    10 added seven posts from January to September 2022 (Worth a Walk, After a Tough Week,
    Smithsonian's National Zoo, Finally, A Wild Weekend in Two Places, A Little Bit of a Wet
-   Week, A Wild Morning at The Wilds, We Have the Guts).
+   Week, A Wild Morning at The Wilds, We Have the Guts). Batch 11 added seven posts from
+   November 2020 to September 2021 (An Amazing Day at The Wilds, A Wild Weekend in Pittsburgh,
+   International Tiger Day 2021, A Nice Trip to the Zoo, Earth Day 2021, Wildlights 2020, Two
+   Baby Giraffes).
    - A post with no "Photo Tours #N" title takes a short page title from Louie's own words, and
      its `where` line has no tour number. No two tours share a title: when the words repeat a
      yearly post (Christmas), add the year, for example "Merry Christmas 2023".

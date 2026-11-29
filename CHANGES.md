@@ -2,6 +2,38 @@
 
 Newest entry first. Add an entry for every change to the site: the date, what changed, and why.
 
+## 2026-11-29: Older tours, batch 11: seven posts from November 2020 to September 2021
+
+**What changed.**
+
+- Seven of Louie's 2020 and 2021 Facebook posts are now on the site, each with its post text
+  edited for grammar and punctuation in his voice, a tour summary from the post, and up to four
+  of his photos from the post:
+  - `an-amazing-day-at-the-wilds`, An Amazing Day at The Wilds, The Wilds, 12 September 2021;
+  - `a-wild-weekend-in-pittsburgh`, A Wild Weekend in Pittsburgh, field notes, 8 August 2021;
+  - `international-tiger-day-2021`, International Tiger Day 2021, Columbus Zoo, 29 July 2021;
+  - `a-nice-trip-to-the-zoo`, A Nice Trip to the Zoo, Columbus Zoo, 9 May 2021;
+  - `earth-day-2021`, Earth Day 2021, Columbus Zoo, 22 April 2021;
+  - `wildlights-2020`, Wildlights 2020, Columbus Zoo, 28 November 2020;
+  - `two-baby-giraffes`, Two Baby Giraffes, Columbus Zoo, 6 November 2020.
+- Filing: The Wilds, A Nice Trip to the Zoo, Earth Day 2021 and Two Baby Giraffes are checked
+  in on Facebook; the tiger day post names the Columbus Zoo's tigers; the Wildlights post's
+  first photo is the Columbus Zoo Wildlights sign. The Pittsburgh post names no zoo, so it is
+  field notes.
+- These posts list no species, so each caption names only an animal that can be seen in the
+  photo. The Pittsburgh photos are collages; most show people, so the tour uses the two that
+  do not.
+- The Wildlights post's pointer to a YouTube channel is not tour text and is not on the page.
+- Titles: the yearly posts take the year (International Tiger Day 2021, Earth Day 2021,
+  Wildlights 2020), so no title repeats an existing tour's.
+- They are the oldest tours: We Have the Guts now links to An Amazing Day at The Wilds as its
+  older tour, and Two Baby Giraffes is the oldest tour.
+- Home page: seven new cards, `blogPost` and `ItemList` entries, and the tour counts (142 in
+  all, Columbus Zoo 49, Field notes & more 60). `sitemap.xml` lists the seven pages.
+- `SITE-GUIDE.md`, "Read this first", item 8: batch 11.
+
+**Why.** The owner asked for all of Louie's older tours to be on the site.
+
 ## 2026-11-29: Older tours, batch 10: seven posts from January to September 2022
 
 **What changed.**
