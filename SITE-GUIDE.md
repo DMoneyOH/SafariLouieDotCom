@@ -45,7 +45,7 @@ the start of the photo's file name.
 
 - **Photo source rule (most important).** Every photo on this site must come from one of
   Louie's own Facebook posts on the Safari Louie page. A tour's photos come from that tour's
-  own post (the post its "open the original post" link points to).
+  own post (the post its Facebook line links to).
   - Do not use photos from zoo websites, news sites, stock photo sites (such as Pexels), Flickr,
     search results, other social accounts, or AI image generators.
   - Do not use a "better looking" photo of the same animal from anywhere else, even with a credit.
@@ -318,7 +318,7 @@ picture.
 | `og:title` | the same text as the page's `<title>` |
 | `og:description` | the same text as the page's meta description |
 | `og:url` | the tour's full address, the same as the canonical link |
-| `og:image` | the full address of the tour's main photo (the photo in `<figure class="photo">`) |
+| `og:image` | the full address of the tour's lead photo (the first `<figure class="photo">`) |
 | `og:image:width`, `og:image:height` | that photo's real size in pixels |
 | `og:image:alt` | the same text as that photo's `alt` |
 | `twitter:card` | `summary_large_image` |
@@ -348,9 +348,9 @@ Rules for the image address:
 - Match the file name exactly, including `.jpg` or `.webp` and lowercase letters. A wrong letter
   means no picture on Facebook.
 - Facebook needs a photo at least 200 pixels wide **and** 200 pixels tall, and works best at
-  1200 x 630 or larger. If the tour's only photo is smaller than 200 x 200, save an enlarged copy
-  named `<tour-slug>-share.jpg`, use it in `og:image`, `twitter:image` and the home page's
-  `blogPost` `"image"`, and leave the photo on the page as it is.
+  1200 x 630 or larger. Every tour's lead photo today is at least 960 pixels wide. If a new
+  tour's best lead is smaller than 200 x 200, pick another photo from the post as the lead; do
+  not enlarge a photo or save a separate share copy.
 
 The home page uses `assets/images/home-hero-lewis.jpg`, the Lewis photo that opens the hero, for
 its `og:image` and `twitter:image`. Keep those pointing at a real file in `assets/images/`.
