@@ -217,8 +217,26 @@ About Louie).
 - The home page's photo hero is not part of the header. Tour pages have no hero.
 - The tour strip leaves out the home page's tour and species counts, because those numbers change
   with every new tour.
-- There is no phone menu yet. On a phone the nav wraps onto two lines, as it does on the home
-  page.
+- The style for the phone menu, the strip links and anything else the two headers share is the
+  same in both files: change it in `assets/theme.css` and in the home page's own style together.
+
+#### The phone menu
+
+The home page and every tour page have the same phone menu. Keep it whenever you copy or edit a
+header.
+
+- At 720 pixels wide and below, the main nav folds away behind a Menu button on the right
+  of the wordmark. Tapping the button opens the four links as a list under it. Tapping it again,
+  tapping a link or pressing Escape closes the list. Wider than 720 pixels, the nav shows as
+  usual and the button is hidden.
+- In the header block, the button sits directly before the main `<nav>`, and a short
+  `<script>` sits directly after it. Keep all three together and in that order: the script
+  finds the button and the nav by their place next to it.
+- The button reads "Menu" on screens 400 pixels wide and wider. On narrower screens it shows only
+  the three-line icon, and screen readers still hear "Menu".
+- If the script does not run, the button stays hidden and the nav shows its links as before.
+- The menu style lives in the "Phone menu" rules. The same rules are in `assets/theme.css` and in
+  the home page's own style in `index.html`. Change both together.
 
 ### The tour summary
 

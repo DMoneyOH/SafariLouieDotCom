@@ -2,6 +2,29 @@
 
 Newest entry first. Add an entry for every change to the site: the date, what changed, and why.
 
+## 2026-11-28: Phone menu on the home page and tour pages
+
+**What changed.**
+
+- At 720 pixels wide and below, the main nav (Photo Tours, By Zoo, Lewis & Clark, About Louie)
+  now folds behind a Menu button beside the wordmark, on the home page and on all 64 tour
+  pages. Tapping the button opens the links as a list under it. Tapping it again, tapping a link
+  or pressing Escape closes it. On wider screens the nav is the same as before.
+- The button shows the word "Menu" on screens 400 pixels wide and wider, and only the icon on
+  narrower ones. Screen readers hear "Menu" and whether the list is open or closed.
+- A short script after the nav opens and closes the menu. Without it, the nav shows as before.
+- The gold strip's Facebook and About Louie links now stay on one line each on the home page
+  too, as they already did on the tour pages. Before, they broke onto two lines at phone widths
+  and at some narrow desktop widths. Below 360 pixels the two links move under the "Zoo &
+  aquarium photo tours" tag instead of breaking.
+- `SITE-GUIDE.md`, "The tour page header", has a new part, "The phone menu", so new tours keep it.
+
+**Why.** On a phone, the nav wrapped onto two rows with "About Louie" alone on the second. The
+owner asked for a phone menu.
+
+**Left as is.** Louie's tour text, photos, captions, `alt` text, share tags and wayfinding links,
+and the logo, wordmark and nav at desktop widths.
+
 ## 2026-11-28: Tour page header matches the home page
 
 **What changed.**
