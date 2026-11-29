@@ -2,6 +2,27 @@
 
 Newest entry first. Add an entry for every change to the site: the date, what changed, and why.
 
+## 2026-11-29: Older tours, batch 14: two throwback posts
+
+**What changed.**
+
+- Two of Louie's Facebook posts that earlier batches had set aside are now on the site, each
+  with its post text edited for grammar and punctuation in his voice:
+  - `seventeen-years-since-my-first-cincinnati-trip`, 17 Years Since My First Cincinnati Trip,
+    Cincinnati Zoo, 25 January 2023: his one photo, a collage from his 2006 trip with him at 6;
+  - `north-carolina-zoo-asia-plans`, The North Carolina Zoo's New Asia Area, North Carolina Zoo,
+    28 March 2022: four of the post's five pictures, which are the zoo's own concept art, slide
+    and site plan. Each carries the line "Image: North Carolina Zoo", and the alt text names the
+    zoo, not Louie.
+- The Cincinnati post is a different post from `first-trip-to-the-cincinnati-zoo-2006` (2021),
+  so it has its own title.
+- Home page: two new cards, `blogPost` and `ItemList` entries, and the tour counts (157 in all,
+  Columbus Zoo 54, Cincinnati Zoo 30, Field notes & more 67). `sitemap.xml` lists the two pages.
+- `SITE-GUIDE.md`, "Read this first", item 8: batch 14.
+
+**Why.** The owner asked for both throwback posts to be on the site, the zoo's pictures with
+credit.
+
 ## 2026-11-29: Older tours, batch 13: the last set-aside posts; the import is complete
 
 **What changed.**
