@@ -11,7 +11,10 @@ to find tours. The owner reviewed an outside AI rewrite and picked what to keep.
 
 - His gear: Louie takes his photos with an iPhone. He has upgraded his iPhone over the years and
   sometimes adds a clip-on lens (the owner's sentence).
-- Background: Louie is autistic (the owner's decision to include it: "simple and factual").
+- Background: Louie is autistic (the owner's decision to include it: "simple and factual"). The
+  paragraph says autism is part of what drives his passion for animals, and that for Louie it
+  has meant stepping out of the limiting stereotype of autism (the owner's framing and phrase,
+  picked from three drafts).
   Animals are his deep, constant passion: YouTube videos, reading online, and watching the
   animals on his zoo visits, with rare patience and focus (confirmed by the owner). He works at
   the Columbus Zoo and Aquarium because he wants to be near the animals (the owner's wording).
