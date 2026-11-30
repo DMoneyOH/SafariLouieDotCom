@@ -2,6 +2,15 @@
 
 Newest entry first. Add an entry for every change to the site: the date, what changed, and why.
 
+## 2026-11-30: About Safari Louie: his photos are taken on an iPhone
+
+**What changed.** The home page "About Safari Louie" section has a new paragraph, after the
+first one: Louie takes his photos with an iPhone (different models over the years), sometimes
+with an add-on lens attached, and never with a professional camera.
+
+**Why.** The owner asked for it, so visitors know the photos come from everyday gear. The
+paragraph states only what the owner said: no phone models, lens brands or counts.
+
 ## 2026-11-30: Photo audit follow-up: Tiger Taiga lead photo and red panda hero
 
 **What changed.**
