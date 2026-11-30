@@ -4,22 +4,25 @@ Newest entry first. Add an entry for every change to the site: the date, what ch
 
 ## 2026-11-30: About Safari Louie: background and his iPhone photos
 
-**What changed.** The home page "About Safari Louie" section has two new paragraphs, and the
-section is reordered so a reader learns who Louie is before the list of zoos: what the site is
-and the species count, his iPhone photos, who Louie is, the regular stops as their own
-paragraph, then how to find tours. The existing sentences are moved, not reworded. The new paragraphs:
+**What changed.** The home page "About Safari Louie" section is rewritten and reordered so a
+reader learns who Louie is before the list of zoos: what the site is and the species count, his
+iPhone photos, who Louie is, his regular stops, then a new "Exploring the Site" heading over how
+to find tours. The owner reviewed an outside AI rewrite and picked what to keep.
 
-- Background: Louie is autistic (the owner's decision to include it: "simple and factual"),
-  animals are Louie's constant passion (YouTube videos, reading online, watching
-  the animals on his zoo visits), and he works at the Columbus Zoo and Aquarium because he
-  wants to be near the animals (the owner's wording).
-- His gear: Louie takes his photos with an iPhone (different models over the years), sometimes
-  with a lens attached, and never with a professional camera.
+- His gear: Louie takes his photos with an iPhone. He has upgraded his iPhone over the years and
+  sometimes adds a clip-on lens (the owner's sentence).
+- Background: Louie is autistic (the owner's decision to include it: "simple and factual").
+  Animals are his deep, constant passion: YouTube videos, reading online, and watching the
+  animals on his zoo visits, with rare patience and focus (confirmed by the owner). He works at
+  the Columbus Zoo and Aquarium because he wants to be near the animals (the owner's wording).
+- Smaller edits: the em dashes in the species sentence and the last paragraph became commas,
+  "Regular stops" became "His regular stops", and the zoo-filter sentence was smoothed. A new
+  `.about-view h3` style matches the section's heading font.
 
 **Why.** The owner asked for a little background on Louie, and for visitors to know the photos
-come from everyday gear. The paragraphs state only what the owner said: no phone models, lens
-brands, counts or job titles. The gear line says "takes his photos", not "every photo", because
-some throwback tours (2006) have photos from before the iPhone existed.
+come from everyday gear. Only facts the owner gave or confirmed are used. The gear line says
+"takes his photos", not "every photo", because some throwback tours (2006) have photos from
+before the iPhone existed.
 
 ## 2026-11-30: Photo audit follow-up: Tiger Taiga lead photo and red panda hero
 
