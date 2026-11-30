@@ -2,6 +2,30 @@
 
 Newest entry first. Add an entry for every change to the site: the date, what changed, and why.
 
+## 2026-11-30: SITE-GUIDE.md ready for the maintainer handover
+
+**What changed.** `SITE-GUIDE.md` only. No page on the site changed.
+
+- New "Start here for maintainers" section at the top: who does what from 2026-12-01 (Muse does
+  routine upkeep; Maeve-main or Max run a site check only when the owner asks), how a change goes
+  live (branch, `CHANGES.md`, pull request, the owner's "merge commit PR N"), and the rules people
+  trip on most.
+- New sections: "Names and personal details" (no family first names; friends and pets are fine),
+  "Reading Louie's Facebook page" (read only, one test load, 90 seconds or more between loads,
+  stop at any block page), "Filing a tour: titles and zoo categories" (unique titles, the zoo
+  rule, Field notes, and the add-a-zoo checklist), "Fixed facts and approved wording" (Lewis &
+  Clark at Columbus, "over 1,000" species, the About wording approved on 2026-11-30) and "Site
+  check" (no script exists; what a check covers).
+- Fixed: the "site check" wording, which implied a script; the credit rules, which still said
+  Louie's tour photos carry "Photo by Louie" (they carry no credit; only the home hero says it);
+  the plain-text `where` line example that still listed Akron; the checklist's "All tours (64)"
+  example; and the checklist's page check.
+- "Publishing" now describes the pull request and merge-commit flow.
+- The batch-by-batch Facebook import list moved from the top to a record section at the end.
+
+**Why.** From 2026-12-01 Muse takes over routine upkeep, so the guide has to stand on its own for
+someone who only has the repo.
+
 ## 2026-11-30: Lewis & Clark are at the Columbus Zoo, not Cincinnati
 
 **What changed.**

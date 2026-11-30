@@ -1,7 +1,41 @@
-# Safari Louie site guide (for the site builder)
+# Safari Louie site guide (for maintainers)
 
 Follow these rules every time you add or edit a page. They describe how the site already works.
 Do not redesign it.
+
+## Start here for maintainers
+
+**Who does what (from 2026-12-01).**
+
+- **Muse** does the routine upkeep: adding Louie's new Facebook posts as tours, and small fixes
+  the owner asks for.
+- **Maeve-main or Max** runs a site check (see "Site check"), only when the owner asks for one.
+- **The owner (the Director)** previews every change and decides what goes live.
+
+**How a change goes live.**
+
+1. Make the change on a new branch, never on `main`. `main` is the live site.
+2. Add a dated entry to `CHANGES.md`: what changed and why.
+3. Open a pull request (PR) on GitHub for the branch.
+4. The owner previews it. Nothing merges until he says so, in the form "merge commit PR N". Merge
+   that PR with a merge commit (not squash, not rebase). GitHub Pages then publishes `main`.
+
+**The rules people trip on most.** Each one has a full section below.
+
+- Existing tours are finished. Do not re-word, re-format or re-pick their photos (see "Read this
+  first").
+- Every photo comes from Louie's own Facebook post for that tour. No people in photos (see
+  "Photos").
+- Louie's own photos carry no credit line. Anyone else's photo carries a visible credit (see
+  "Photos" and "Voice, credits, captions and the sitemap").
+- No family first names anywhere on the site (see "Names and personal details").
+- Tour text is Louie's words, fixed for grammar and spelling only (see "Voice, credits, captions
+  and the sitemap").
+- Facebook is read-only and slow: one test load, then 90 seconds or more between loads, and stop
+  at any block page (see "Reading Louie's Facebook page").
+- A tour that names a zoo goes under that zoo (see "Zoo categories").
+- Lewis & Clark are at the Columbus Zoo, the species count reads "over 1,000", and the About
+  section wording is approved as it is (see "Fixed facts and approved wording").
 
 ## Read this first: existing tours are finished
 
@@ -25,77 +59,110 @@ Do not redesign it.
    "Photos per tour: up to four" below. Do not re-pick or redo them. Every new tour follows the
    same rule. The one exception is `earth-day-with-lewis-the-tiger`, a video post, which shows
    Louie's reel instead of photos (see "Video posts").
-8. **Louie's older Facebook tours were added, in batches, at the owner's request
-   (2026-11-29). The import is complete.** Each one is a backfill: follow "Checklist: adding a new tour" and place it by
-   its post date (see "When you add a tour"). Batch 1 added Photo Tours #2 to #5 (Night Hunters,
-   African Journey, Museum of Science, The Rainforest). Batch 2 added six unnumbered 2025 posts
-   (Back for the 2025 Season, After a Long, Wet Week, Celebrating Earth Day Weekend, What I Do
-   for Earth Day, A Really Wet Day, Another Long, Busy and Wet Week), placed among them by date.
-   Batch 3 added seven 2024 posts (2024: A Wild Year, Happy Holidays, 2024, A Calm Day at the
-   Zoo, Pallas's Cat Kittens in Asia Quest, A Blazing Hot Day in Akron, Carnivores Posing for Me,
-   International Cat Day). Batch 4 added eight posts from May to July 2024 (My Favorite Animal,
-   the Amur Tiger, My Return from Texas and Missouri, A Stop at the Saint Louis Zoo, Deep in the
-   Heart of Texas, Happy 4th of July, A 20,000-Step Walk, After a Long Weekend at Work, A Nice
-   Sunday Morning in Asia Quest). Batch 5 added eight posts from November 2023 to April 2024 (Why
-   I Photograph Endangered Species, A Trip Back to Cincy, My Second Time for UNEXTINCT, I Finally
-   Went to See UNEXTINCT, First Wildlife Adventure of 2024, My Wild 2023 Year, Merry Christmas,
-   Everyone, A Last-Minute Trip to the Toledo Zoo). Batch 6 added eight posts from July to
-   October 2023 (A Wet Return to the Toledo Zoo, Trying Out My New Tripod, Why I Love Working at
-   the Zoo, A Walk Through the Cleveland Metroparks Zoo, An Adventure at the Akron Zoo, A Nice,
-   Calm, Peaceful Walk, My International Tiger Day Walk, The True King of the Jungle). Batch 7 added eight posts from May to July 2023 (Open Arms, Wings
-   and Even Paws, The Georgia Aquarium, Zoo Atlanta, A Trip with My Coworkers, A Really Hot Day,
-   My All-Time Favorite Cincy Visit, After 60 School Groups, Practice Shots Before the Queen
-   City). Batch 8 added seven posts from January to April 2023 (A Few Hours Before My Shift,
-   A Really Cold Day in Asia Quest, My Birthday Safari, After a 3-Hour Orientation, A Cloudy,
-   Quiet Sunday, Back to Cincinnati After 17 Years, A 6-Hour Walk on a Cold Sunday). Batch 9
-   added eight posts from September to December 2022 (Merry Christmas 2022, Just What I
-   Needed, Two Hours After Work, First Day of Autumn, Six Hours and 30,000 Steps, A Wet Sunday
-   at the Indianapolis Zoo, Fort Wayne Children's Zoo, A Calm Friday at the Toledo Zoo). Batch
-   10 added seven posts from January to September 2022 (Worth a Walk, After a Tough Week,
-   Smithsonian's National Zoo, Finally, A Wild Weekend in Two Places, A Little Bit of a Wet
-   Week, A Wild Morning at The Wilds, We Have the Guts). Batch 11 added seven posts from
-   November 2020 to September 2021 (An Amazing Day at The Wilds, A Wild Weekend in Pittsburgh,
-   International Tiger Day 2021, A Nice Trip to the Zoo, Earth Day 2021, Wildlights 2020, Two
-   Baby Giraffes). Batch 12 added six posts the first passes had set aside (International
-   Tiger Day 2022, Three Pallas's Cat Kittens, Seven Years Since San Diego, A Pangolin at
-   Memphis, My Beautiful Mandy, My First Cincinnati Zoo Trip, 2006). A throwback post keeps its
-   Facebook date and is filed under the zoo it names. Batch 13 added the last set-aside posts (The
-   Southern Bald Ibis, My Uncle's Trip to Omaha, A Scope for My Phone, How I Started, One Year
-   of Safari Louie, New Species: The Ringtail, The New Baby Koala). Batch 14 added two throwback
-   posts (17 Years Since My First Cincinnati Trip, The North Carolina Zoo's New Asia Area; the
-   second uses the zoo's own pictures, each credited "Image: North Carolina Zoo"). Every tour-style post on the
-   Safari Louie Facebook page through 2025 is now on the site. Not imported, on purpose: the
-   single-species profile posts of 2020 and 2021, short videos, and posts with no photo of his
-   (or, credited, his uncle's or the zoo's) that can be used. A later post becomes a tour through the
-   checklist as usual.
-   - A post with no "Photo Tours #N" title takes a short page title from Louie's own words, and
-     its `where` line has no tour number. No two tours share a title: when the words repeat a
-     yearly post (Christmas), add the year, for example "Merry Christmas 2023".
-   - When the post does not name a zoo and its photos' labels do not settle it, do not guess:
-     the `where` line is `field notes`, the card uses `data-zoo="more"`, the `alt` text has no
-     place ("Louie's photo of a Capybara"), and the home `blogPost` headline is the title alone.
-   - A post that names a zoo, or an area only one zoo has (Asia Quest is at the Columbus Zoo),
-     is filed under that zoo: a zoo link in the `where` line for the seven zoos in "The zoo name", the zoo in
-     the `alt` text, and the home `blogPost` headline is the title, a dash and the zoo, as on the
-     other zoo tours.
-   - A post may offer only a smaller copy of a photo (about 1440 pixels wide). Use it as it is,
-     and give `og:image:width` and `og:image:height` the lead photo's real size.
-   - A one-sentence post becomes the tour summary, and the body keeps only the extra photos and
-     the Facebook line (see "The tour summary").
-   - Before adding a post, check it is not already on the site: search the tour pages for its
-     Facebook link and its opening words. For example, the post that starts "From my return
-     from the South" is already `international-tiger-day`.
-   - A zoo that is not one of the seven in "The zoo name" uses `data-zoo="more"`, and its `where`
-     line is plain text, for example `Toledo Zoo &amp; Aquarium · Photo Tour #4`.
-   - **A tour whose own post names one of the seven zoos goes under that zoo, never under
-     "Field notes & more"** (the owner's rule, 2026-11-30: a tour that names a zoo is
-     categorized by it). Akron Zoo and Indianapolis Zoo got their own filter for this. "Field
-     notes & more" keeps posts that name no zoo, year-in-review posts that list several zoos,
-     and zoos without their own filter. When you add a zoo, add it everywhere at once: the
-     `<option>` in the zoo filter with its count, the `ZOO_LABELS` entry in the home page script,
-     a `zoo-card` in "Where should the safari go?", the table in "The zoo name", and the
-     `data-zoo` list in "Home page patterns". Then fix the counts on "All tours" and "Field notes
-     & more".
+8. **The Facebook import is complete.** Every tour-style post on the Safari Louie Facebook page
+   through 2025 is on the site (157 tours as of 2026-11-30). The batch-by-batch record is at the
+   end of this guide. From now on, each new post becomes a tour through "Checklist: adding a new
+   tour".
+
+## Names and personal details
+
+- **No family first names on the site.** Write "my mom", "my uncle" or "my family", never a
+  relative's first name, in tour text, captions, `alt` text and credits. When Louie's post names
+  a relative, drop the name and keep the relationship.
+- Friends, coworkers and pets may be named as Louie names them, for example Tyler in
+  "Tyler's Request" and his dog Mandy in "My Beautiful Mandy".
+- Louie's own name is fine everywhere.
+- The About section says Louie is autistic. The owner decided to include it and approved the
+  wording. Do not add other health or personal details.
+
+## Reading Louie's Facebook page
+
+Facebook temporarily blocked the page reader on 2026-11-29 for loading too fast. Every visit
+follows these rules:
+
+- **Read only.** Never post, comment, react, share, message, follow or change any setting.
+- **One test load first.** Load one page and check that it shows normally before you load more.
+- **Then go slowly:** at least 90 seconds between page loads, every time.
+- **Stop at once** on any block page, checkpoint, "you're temporarily blocked" notice or
+  unexpected login wall. Do not retry. Tell the owner, and wait for him before going back.
+
+## Filing a tour: titles and zoo categories
+
+### Titles
+
+- A post with a "Photo Tours #N" title keeps it. A post without one takes a short page title from
+  Louie's own words, and its `where` line has no tour number.
+- **No two tours share a title.** When the words repeat a yearly post (Christmas), add the year,
+  for example "Merry Christmas 2023".
+- Before adding a post, check it is not already on the site: search the tour pages for its
+  Facebook link and its opening words. For example, the post that starts "From my return from the
+  South" is already `international-tiger-day`.
+- A throwback post keeps its Facebook date and is filed under the zoo it names.
+- A post may offer only a smaller copy of a photo (about 1440 pixels wide). Use it as it is, and
+  give `og:image:width` and `og:image:height` the lead photo's real size.
+- A one-sentence post becomes the tour summary, and the body keeps only the extra photos and the
+  Facebook line (see "The tour summary").
+
+### Zoo categories
+
+The zoo filter on the home page has seven zoos plus "Field notes & more". The zoo keys and names
+are in "The zoo name" below.
+
+- **A tour whose own post names one of the seven zoos goes under that zoo**, never under "Field
+  notes & more" (the owner's rule, 2026-11-30). So does a post that names an area only one zoo
+  has (Asia Quest is at the Columbus Zoo). Its `where` line starts with the zoo name as a link,
+  its `alt` text names the zoo, and its home `blogPost` headline is the title, a dash and the zoo.
+- **"Field notes & more"** (`data-zoo="more"`) keeps posts that name no zoo, year-in-review posts
+  that list several zoos, and zoos without their own filter (Toledo, Cleveland, The Wilds,
+  Detroit and others). For those zoos the `where` line is plain text, for example
+  `Toledo Zoo &amp; Aquarium · Photo Tour #4`.
+- **When the post names no zoo and its photos' labels do not settle it, do not guess:** the
+  `where` line is `field notes`, the card uses `data-zoo="more"`, the `alt` text has no place
+  ("Louie's photo of a Capybara"), and the home `blogPost` headline is the title alone.
+- **Adding a zoo to the filter.** Akron Zoo and Indianapolis Zoo were added this way on
+  2026-11-30. Add the new zoo everywhere in one change:
+  1. the `<option>` in the zoo filter, with its count;
+  2. the `ZOO_LABELS` entry in the home page script;
+  3. a `zoo-card` in "Where should the safari go?";
+  4. the table in "The zoo name" and the `data-zoo` list in "Home page patterns" (this guide);
+  5. the moved tours' `data-zoo`, `where` line link, `alt` text and `blogPost` headline.
+  Then fix the counts on "All tours", the zoos the tours left and "Field notes & more".
+- **Every count in the filter matches the cards.** When a tour is added or moves, update "All
+  tours (N)" and each zoo's count in the same change.
+
+## Fixed facts and approved wording
+
+- **Lewis & Clark, the Amur tiger brothers, are at the Columbus Zoo and Aquarium.** They arrived
+  in January 2026 (Louie's Asia Quest at 20 post), and every Lewis or Clark photo and tour on the
+  site is from Columbus. Never label them, the Lewis hero or the Lewis & Clark feature as
+  Cincinnati (corrected 2026-11-30 at the owner's request).
+- **The species count reads "over 1,000"** everywhere the site speaks for itself: the header
+  strip, the hero, the About Louie strip, the About section, the Lewis & Clark feature and the
+  home page JSON-LD. Louie's own tour posts keep the numbers he wrote at the time ("850
+  species", "1,500 species", "over 1,200 species"). Do not change those.
+- **The About section wording was approved by the owner on 2026-11-30.** Do not re-word, reorder
+  or add to it without his request. That includes the lede "the eye behind the lens", the
+  paragraph about Louie being autistic, and the iPhone paragraph.
+- The tour pages' header strip shows no tour or species counts (see "The tour page header").
+
+## Site check
+
+There is no site-check script in this repo. A site check is a review run by Maeve-main or Max,
+only when the owner asks for one. It covers:
+
+- every link and photo on the home page and the tour pages works, with no missing files;
+- the older/newer chain reaches every tour once, in home-page order;
+- every tour page's header block matches the others, and its main nav is a plain `<nav>` with
+  "Photo Tours" first;
+- every tour page has its share-preview tags once each, with the right image address and size;
+- every JSON-LD block is valid, and the `blogPost` list, `ItemList` and `sitemap.xml` each list
+  every tour once;
+- the zoo filter counts match the cards, and each tour sits under the right zoo;
+- no photo is pasted in as base64, and no photo shows a person;
+- credits: Louie's own photos carry none, and every other photo carries a visible one;
+- no family first names, and the fixed facts above are still true.
+
+Maintainers do not need to run one. Do the page check in step 15 of the checklist instead.
 
 ## Folder layout
 
@@ -160,10 +227,7 @@ the start of the photo's file name.
   The three Lewis images (`home-hero-lewis.jpg`, `home-hero-lewis-small.jpg`, `home-lewis.jpg`)
   are crops of one moment from Louie's Earth Day reel. No still photo of that moment was found
   in his posts or saved originals, so leave them as they are.
-- **Lewis & Clark, the Amur tiger brothers, are at the Columbus Zoo and Aquarium.** They arrived
-  in January 2026 (Louie's Asia Quest at 20 post), and every Lewis or Clark photo and tour on the
-  site is from Columbus. Never label them, the Lewis hero or the Lewis & Clark feature as
-  Cincinnati (corrected 2026-11-30 at the owner's request).
+- The Lewis images are from the Columbus Zoo (see "Fixed facts and approved wording").
 - Use lowercase letters, digits and hyphens only. No spaces. The site is case-sensitive, so
   `Fiona.JPG` and `fiona.jpg` are different files.
 - Keep `alt` text on every photo, describing what the photo shows.
@@ -301,8 +365,8 @@ About Louie).
 - Its links use the site's full address, for example
   `https://dmoneyoh.github.io/SafariLouieDotCom/#by-zoo`. The logo is
   `../../assets/images/home-logo.jpg`.
-- The main nav is a plain `<nav>` (no class), and "Photo Tours" is its first link. The site
-  check looks for exactly that.
+- The main nav is a plain `<nav>` (no class), and "Photo Tours" is its first link. A site check
+  looks for exactly that (see "Site check").
 - The style lives in the `header.top` rules in `assets/theme.css`, copied from the home page's
   own header style in `index.html`. Never restyle the header inline in a page.
 - If the home page header changes (its strip, logo, wordmark or nav links), change the tour
@@ -394,7 +458,7 @@ shows that zoo's tours.
 
 Example: `<p class="where"><a href="../../?zoo=columbus#tours">Columbus Zoo &amp; Aquarium</a> · Photo Tour #6</p>`.
 
-Leave the `where` line as plain text when the card's `data-zoo` is `more` (Akron, Detroit, The
+Leave the `where` line as plain text when the card's `data-zoo` is `more` (Toledo, Detroit, The
 Wilds, field notes and other places), or when the line does not start with the zoo's name (for
 example "Newport, Kentucky").
 
@@ -526,13 +590,14 @@ its `og:image` and `twitter:image`. Keep those pointing at a real file in `asset
   leave it as it is. Do not add facts or descriptions, and do not write marketing copy.
 - **Voice, in the owner's words: "only the tour posts need first person, all other site can be
   third person".** The tour posts (a tour page's own text: the summary, the post text and the
-  Facebook line) are in Louie's first person: "I", never "Louie". The one place his name stays
-  in a post is the credit line "Photo by Louie". Everything else on the site may be in the third
+  Facebook line) are in Louie's first person: "I", never "Louie". Everything else on the site may be in the third
   person, including the home page About section, the Lewis & Clark feature, the footer and the
   copy around the tour cards. Do not rewrite existing text to change its person.
-- A credit names the real photographer or owner of the photo. Only Louie's own photos say
-  "Photo by Louie". A zoo's photo says, for example, "Photo: Columbus Zoo and Aquarium". Never
-  add "Photo by Louie" to a photo that is not his.
+- **Louie's own photos carry no credit line on tour pages.** The one place "Photo by Louie"
+  appears is the home page hero, under each hero photo. Never add "Photo by Louie" to a photo
+  that is not his.
+- A credit names the real photographer or owner of the photo. A zoo's photo says, for example,
+  "Photo: Columbus Zoo and Aquarium"; Louie's uncle's photos say "Photo credit: my uncle".
 - **Every photo not clearly Louie's gets a discovered, verified credit.** If a photo is not
   specifically attributed to Louie, or Louie says it was taken by someone else or came from
   somewhere else, find out who took it, verify it, and put that credit on the site under the
@@ -582,7 +647,7 @@ Work on a new branch, never on `main`. Then, in order:
    the photo, and `alt` text starting "Louie's photo of". Write no size or crop on the `<img>`.
 9. **Credits.** Put a `<p class="credit">` under any photo that is not Louie's, naming the real
    owner, discovered and verified as "Voice, credits, captions and the sitemap" describes.
-   "Photo by Louie" goes only on his own photos.
+   Louie's own photos get no credit line.
 10. **Facebook line.** End the body with `<p class="on-fb">I posted this on Facebook — …</p>`,
     its link reading "see all N photos there →" with the post's real photo count.
 11. **Share previews.** Fill in the share-preview tags once each (see "Share previews"), with the
@@ -591,11 +656,12 @@ Work on a new branch, never on `main`. Then, in order:
     neighbouring tours (see "When you add a tour").
 13. **Home page.** Add the tour card (newest first, or by date for a backfill), with the tour
     summary as its card text, the `blogPost` entry and the `ItemList` entry. Raise `numberOfItems` and every tour count the home page
-    shows, for example "All tours (64)" and that zoo's count in the filter.
+    shows, for example "All tours (157)" and that zoo's count in the filter.
 14. **Sitemap.** Add a `<url>` for `tours/<tour-slug>/` in `sitemap.xml`.
-15. **Check.** Open the page and the home page. Every link and photo works, the summary sits
-    under the `where` line, the photo is whole, and "Older tour" and "Newer tour" go to the
-    right pages.
+15. **Check.** Open the new page and the home page in a browser. Every link and photo works,
+    the summary sits under the `where` line, the photo is whole, "Older tour" and "Newer tour" go
+    to the right pages, and the new tour shows under the right zoo in the filter. This page check
+    is yours. A full site check is separate (see "Site check").
 16. **Change log.** Add a dated entry to `CHANGES.md`.
 
 ## Older tours: converted on 2026-11-28 (record only, do not repeat)
@@ -627,5 +693,54 @@ captions and dates).
 - GitHub Pages publishes the `main` branch to https://dmoneyoh.github.io/SafariLouieDotCom/.
   Anything on `main` is live.
 - Never change `main` directly. Make every change on a new branch.
-- The owner previews the branch before anything is merged. Nothing goes live until he approves.
+- Open a pull request (PR) for the branch. The owner previews it before anything is merged.
+- Nothing merges until the owner says so, in the form "merge commit PR N". Merge that PR with a
+  merge commit, not squash or rebase.
 - Add an entry to `CHANGES.md` for every change: the date, what changed, and why.
+
+## Facebook import, 2026-11-29 (record only, do not repeat)
+
+Louie's older Facebook tours were added in batches at the owner's request. This is a record of
+what was added. It is finished.
+
+Batch 1 added Photo Tours #2 to #5 (Night Hunters,
+African Journey, Museum of Science, The Rainforest). Batch 2 added six unnumbered 2025 posts
+(Back for the 2025 Season, After a Long, Wet Week, Celebrating Earth Day Weekend, What I Do
+for Earth Day, A Really Wet Day, Another Long, Busy and Wet Week), placed among them by date.
+Batch 3 added seven 2024 posts (2024: A Wild Year, Happy Holidays, 2024, A Calm Day at the
+Zoo, Pallas's Cat Kittens in Asia Quest, A Blazing Hot Day in Akron, Carnivores Posing for Me,
+International Cat Day). Batch 4 added eight posts from May to July 2024 (My Favorite Animal,
+the Amur Tiger, My Return from Texas and Missouri, A Stop at the Saint Louis Zoo, Deep in the
+Heart of Texas, Happy 4th of July, A 20,000-Step Walk, After a Long Weekend at Work, A Nice
+Sunday Morning in Asia Quest). Batch 5 added eight posts from November 2023 to April 2024 (Why
+I Photograph Endangered Species, A Trip Back to Cincy, My Second Time for UNEXTINCT, I Finally
+Went to See UNEXTINCT, First Wildlife Adventure of 2024, My Wild 2023 Year, Merry Christmas,
+Everyone, A Last-Minute Trip to the Toledo Zoo). Batch 6 added eight posts from July to
+October 2023 (A Wet Return to the Toledo Zoo, Trying Out My New Tripod, Why I Love Working at
+the Zoo, A Walk Through the Cleveland Metroparks Zoo, An Adventure at the Akron Zoo, A Nice,
+Calm, Peaceful Walk, My International Tiger Day Walk, The True King of the Jungle). Batch 7 added eight posts from May to July 2023 (Open Arms, Wings
+and Even Paws, The Georgia Aquarium, Zoo Atlanta, A Trip with My Coworkers, A Really Hot Day,
+My All-Time Favorite Cincy Visit, After 60 School Groups, Practice Shots Before the Queen
+City). Batch 8 added seven posts from January to April 2023 (A Few Hours Before My Shift,
+A Really Cold Day in Asia Quest, My Birthday Safari, After a 3-Hour Orientation, A Cloudy,
+Quiet Sunday, Back to Cincinnati After 17 Years, A 6-Hour Walk on a Cold Sunday). Batch 9
+added eight posts from September to December 2022 (Merry Christmas 2022, Just What I
+Needed, Two Hours After Work, First Day of Autumn, Six Hours and 30,000 Steps, A Wet Sunday
+at the Indianapolis Zoo, Fort Wayne Children's Zoo, A Calm Friday at the Toledo Zoo). Batch
+10 added seven posts from January to September 2022 (Worth a Walk, After a Tough Week,
+Smithsonian's National Zoo, Finally, A Wild Weekend in Two Places, A Little Bit of a Wet
+Week, A Wild Morning at The Wilds, We Have the Guts). Batch 11 added seven posts from
+November 2020 to September 2021 (An Amazing Day at The Wilds, A Wild Weekend in Pittsburgh,
+International Tiger Day 2021, A Nice Trip to the Zoo, Earth Day 2021, Wildlights 2020, Two
+Baby Giraffes). Batch 12 added six posts the first passes had set aside (International
+Tiger Day 2022, Three Pallas's Cat Kittens, Seven Years Since San Diego, A Pangolin at
+Memphis, My Beautiful Mandy, My First Cincinnati Zoo Trip, 2006). A throwback post keeps its
+Facebook date and is filed under the zoo it names. Batch 13 added the last set-aside posts (The
+Southern Bald Ibis, My Uncle's Trip to Omaha, A Scope for My Phone, How I Started, One Year
+of Safari Louie, New Species: The Ringtail, The New Baby Koala). Batch 14 added two throwback
+posts (17 Years Since My First Cincinnati Trip, The North Carolina Zoo's New Asia Area; the
+second uses the zoo's own pictures, each credited "Image: North Carolina Zoo"). Every tour-style post on the
+Safari Louie Facebook page through 2025 is now on the site. Not imported, on purpose: the
+single-species profile posts of 2020 and 2021, short videos, and posts with no photo of his
+(or, credited, his uncle's or the zoo's) that can be used. A later post becomes a tour through the
+checklist as usual.
