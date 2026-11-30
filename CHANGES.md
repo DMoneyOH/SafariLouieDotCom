@@ -4,8 +4,10 @@ Newest entry first. Add an entry for every change to the site: the date, what ch
 
 ## 2026-11-30: About Safari Louie: background and his iPhone photos
 
-**What changed.** The home page "About Safari Louie" section has two new paragraphs, after the
-first one:
+**What changed.** The home page "About Safari Louie" section has two new paragraphs, and the
+section is reordered so a reader learns who Louie is before the list of zoos: what the site is
+(one sentence), who Louie is, his iPhone photos, the species count and regular stops, then how
+to find tours. The existing sentences are moved, not reworded. The new paragraphs:
 
 - Background: Louie is autistic (the owner's decision to include it: "simple and factual"),
   animals are Louie's constant passion (YouTube videos, reading online, watching
