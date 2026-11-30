@@ -2,6 +2,24 @@
 
 Newest entry first. Add an entry for every change to the site: the date, what changed, and why.
 
+## 2026-11-30: Photo audit follow-up: Tiger Taiga lead photo and red panda hero
+
+**What changed.**
+
+- Tiger Taiga and Snow Leopard Pass: the lead photo is now the post's other "Amur Tiger & Cub"
+  photo, which has no people in it. The old one showed a person behind the glass. It is a
+  1600 x 900 copy at quality 85 of Facebook's 2048-pixel file, so the share-preview size, the
+  caption and the alt text are unchanged.
+- `home-hero-redpanda.jpg` is now the untouched 2048 x 1152 file Facebook serves for that photo,
+  in place of a re-saved copy. It is the same photo with the same framing, and it is smaller
+  (134 KB, was 193 KB).
+
+**Left as they are.** The three Lewis home-page images are crops of one moment from Louie's
+Earth Day reel. No still photo of that moment was found, so they are unchanged.
+
+**Why.** These were the two fixes the 2026-11-29 photo audit could not finish while Facebook
+was blocking page loads.
+
 ## 2026-11-29: Photo audit: every tour photo checked against its post; best versions in place
 
 **What changed.**
