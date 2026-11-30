@@ -146,6 +146,11 @@ the start of the photo's file name.
   `<p class="credit">` line under it (for example "Photo credit: my uncle" or "Image: North
   Carolina Zoo"), and its `alt` text never says "Louie's photo".
 - Home-page photos that belong to no tour start with `home-`, for example `home-hero-lewis.jpg`.
+- The home-page photos are checked (2026-11-30). `home-hero-redpanda.jpg` is the untouched
+  2048-pixel file Facebook serves for the photo in the Asia Quest at 20 post; keep it as it is.
+  The three Lewis images (`home-hero-lewis.jpg`, `home-hero-lewis-small.jpg`, `home-lewis.jpg`)
+  are crops of one moment from Louie's Earth Day reel. No still photo of that moment was found
+  in his posts or saved originals, so leave them as they are.
 - Use lowercase letters, digits and hyphens only. No spaces. The site is case-sensitive, so
   `Fiona.JPG` and `fiona.jpg` are different files.
 - Keep `alt` text on every photo, describing what the photo shows.
