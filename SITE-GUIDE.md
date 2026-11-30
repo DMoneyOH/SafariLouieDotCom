@@ -130,7 +130,21 @@ the start of the photo's file name.
 - **Photo size, in the owner's words: "use largest copy for clarity, but size appropriately for
   site".** Always take the largest copy the post offers. Then resize it to about 1600 pixels on
   the long edge and save it as JPEG at about quality 85. Never enlarge a photo that is already
-  smaller than that; save it at its own size.
+  smaller than that. Use the untouched file as Facebook serves it, and never save a smaller
+  re-encoded copy of it.
+- **Where the photo comes from.** Take each photo from the post's own photo viewer: open the
+  photo and use the image the viewer shows. Never take "the largest image on the page", because
+  that can pick up a photo from outside the post. Check every saved photo by eye against the post
+  before it goes on the site.
+- **The best version wins.** When the same photo exists at a larger size in another of Louie's
+  posts, or in his saved originals, use the largest one, resized as above.
+- **No people in photos.** Leave out any photo that shows a person, including a keeper's hand or
+  a visitor behind the glass. Use another photo from the same post instead. If none is left, the
+  tour has one photo fewer. The only exceptions are photos the owner has approved by name (the
+  2006 Cincinnati collage of Louie as a child) and drawings in a credited third-party image.
+- **Third-party images carry a visible credit.** A photo or drawing Louie did not make gets a
+  `<p class="credit">` line under it (for example "Photo credit: my uncle" or "Image: North
+  Carolina Zoo"), and its `alt` text never says "Louie's photo".
 - Home-page photos that belong to no tour start with `home-`, for example `home-hero-lewis.jpg`.
 - Use lowercase letters, digits and hyphens only. No spaces. The site is case-sensitive, so
   `Fiona.JPG` and `fiona.jpg` are different files.
