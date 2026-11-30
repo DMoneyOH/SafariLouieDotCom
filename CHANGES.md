@@ -15,6 +15,7 @@ to find tours. The owner reviewed an outside AI rewrite and picked what to keep.
   Animals are his deep, constant passion: YouTube videos, reading online, and watching the
   animals on his zoo visits, with rare patience and focus (confirmed by the owner). He works at
   the Columbus Zoo and Aquarium because he wants to be near the animals (the owner's wording).
+- The species count reads "over 1,000" (the owner's choice: it fits both 1,062 and the "over 1,200" in his How I Started post).
 - Smaller edits: the em dashes in the species sentence and the last paragraph became commas,
   "Regular stops" became "His regular stops", and the zoo-filter sentence was smoothed. A new
   `.about-view h3` style matches the section's heading font.
