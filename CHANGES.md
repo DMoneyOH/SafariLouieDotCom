@@ -2,6 +2,19 @@
 
 Newest entry first. Add an entry for every change to the site: the date, what changed, and why.
 
+## 2026-11-30: Species count reads "over 1,000" across the home page
+
+**What changed.** Every "1,062 species" on the home page now says "over 1,000 species", to match
+the About section: the home page JSON-LD description, the gold header strip, both copies of the
+Lewis hero slide text, the About Louie strip and the Lewis & Clark fact list. The fact list line
+also changed from "Two of the" to "One of", because Lewis and Clark are one species.
+
+**Left as they are.** Louie's own tour posts keep the totals he wrote at the time: "850 species"
+(Earth Day with Lewis the Tiger), "over 1,000 species" (My Wild 2023 Year), "1,500 species"
+(2024: A Wild Year) and "over 1,200 species" (How I Started).
+
+**Why.** The owner asked for the site's headers to say "over 1,000 species".
+
 ## 2026-11-30: About Safari Louie: background and his iPhone photos
 
 **What changed.** The home page "About Safari Louie" section is rewritten and reordered so a
