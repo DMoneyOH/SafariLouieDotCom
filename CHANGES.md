@@ -8,8 +8,8 @@ Newest entry first. Add an entry for every change to the site: the date, what ch
 first one:
 
 - Background: animals are Louie's constant interest (YouTube videos, reading online, watching
-  the animals on his zoo visits), and he works at the Columbus Zoo and Aquarium, not as an
-  animal keeper.
+  the animals on his zoo visits), and he works at the Columbus Zoo and Aquarium because he
+  wants to be near the animals (the owner's wording).
 - His gear: Louie takes his photos with an iPhone (different models over the years), sometimes
   with a lens attached, and never with a professional camera.
 
