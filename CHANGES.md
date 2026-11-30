@@ -6,7 +6,7 @@ Newest entry first. Add an entry for every change to the site: the date, what ch
 
 **What changed.** The home page "About Safari Louie" section has two new paragraphs, and the
 section is reordered so a reader learns who Louie is before the list of zoos: what the site is
-and the species count, who Louie is, his iPhone photos, the regular stops as their own
+and the species count, his iPhone photos, who Louie is, the regular stops as their own
 paragraph, then how to find tours. The existing sentences are moved, not reworded. The new paragraphs:
 
 - Background: Louie is autistic (the owner's decision to include it: "simple and factual"),
