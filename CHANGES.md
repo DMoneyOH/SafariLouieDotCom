@@ -2,7 +2,45 @@
 
 Newest entry first. Add an entry for every change to the site: the date, what changed, and why.
 
-## 2026-11-29: Older tours, batch 14: two throwback posts
+## 2026-11-29: Photo audit: every tour photo checked against its post; best versions in place
+
+**What changed.**
+
+- Every photo on all 156 photo tours was checked against Louie's own Facebook post, by image
+  fingerprint and by eye. All of them are from the right post. The one video tour has no photos
+  to check.
+- 245 photos on 68 tours had been saved as re-encoded copies at the same size as Facebook's
+  file. Each one is now the untouched file Facebook serves (from Louie's saved originals). The
+  sizes on the page did not change. These are the 2020 to 2023 posts, which Facebook keeps at
+  1440 pixels or smaller.
+- `halloween-at-the-zoo-2.jpg` (pileated gibbon) was 960 pixels wide. The same photo is in
+  Louie's Boo post at 2048 pixels, so it is now a 1600-pixel copy of that one, with the same
+  framing.
+- Why I Love Working at the Zoo: the short-beaked echidna photo is gone because a keeper's hand
+  and a person are in it. The post's only other photo, a penguin, also shows a keeper's hands,
+  so the tour now has three photos. The rhinoceros and tiger files are renumbered `-2` and `-3`.
+- `SITE-GUIDE.md`, "Photos": new rules on where photos come from (the post's photo viewer),
+  using the untouched and largest version, no people in photos, and visible credits for
+  third-party images.
+
+**Not changed yet (waiting on Facebook).**
+
+- Tiger Taiga and Snow Leopard Pass: the lead photo shows a person behind the glass. Its
+  replacement is the post's other "Amur Tiger & Cub" photo, which is not saved locally yet.
+- `home-hero-redpanda.jpg` is a re-saved copy of Facebook's 2048-pixel photo. A clean copy is
+  still to come.
+
+**Left as they are.**
+
+- `wildlights-2020-2.jpg` has a tiny, dark crowd silhouette along the bottom edge. Every other
+  Wildlights light photo has people in it, and the post's two animal photos have no clear
+  species, so it stays.
+- The Lewis home-page images (`home-hero-lewis.jpg`, `home-hero-lewis-small.jpg`,
+  `home-lewis.jpg`) are custom crops from the original site build. Their Facebook source was
+  not found, so they are unchanged.
+
+**Why.** The owner asked for the best quality photos the posts offer, with nothing on the site
+that did not come from the post.
 
 **What changed.**
 
