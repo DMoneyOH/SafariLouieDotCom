@@ -75,7 +75,7 @@ Do not redesign it.
      the `where` line is `field notes`, the card uses `data-zoo="more"`, the `alt` text has no
      place ("Louie's photo of a Capybara"), and the home `blogPost` headline is the title alone.
    - A post that names a zoo, or an area only one zoo has (Asia Quest is at the Columbus Zoo),
-     is filed under that zoo: a zoo link in the `where` line for the five main zoos, the zoo in
+     is filed under that zoo: a zoo link in the `where` line for the seven zoos in "The zoo name", the zoo in
      the `alt` text, and the home `blogPost` headline is the title, a dash and the zoo, as on the
      other zoo tours.
    - A post may offer only a smaller copy of a photo (about 1440 pixels wide). Use it as it is,
@@ -85,8 +85,17 @@ Do not redesign it.
    - Before adding a post, check it is not already on the site: search the tour pages for its
      Facebook link and its opening words. For example, the post that starts "From my return
      from the South" is already `international-tiger-day`.
-   - A zoo that is not one of the five in "The zoo name" uses `data-zoo="more"`, and its `where`
+   - A zoo that is not one of the seven in "The zoo name" uses `data-zoo="more"`, and its `where`
      line is plain text, for example `Toledo Zoo &amp; Aquarium · Photo Tour #4`.
+   - **A tour whose own post names one of the seven zoos goes under that zoo, never under
+     "Field notes & more"** (the owner's rule, 2026-11-30: a tour that names a zoo is
+     categorized by it). Akron Zoo and Indianapolis Zoo got their own filter for this. "Field
+     notes & more" keeps posts that name no zoo, year-in-review posts that list several zoos,
+     and zoos without their own filter. When you add a zoo, add it everywhere at once: the
+     `<option>` in the zoo filter with its count, the `ZOO_LABELS` entry in the home page script,
+     a `zoo-card` in "Where should the safari go?", the table in "The zoo name", and the
+     `data-zoo` list in "Home page patterns". Then fix the counts on "All tours" and "Field notes
+     & more".
 
 ## Folder layout
 
@@ -376,6 +385,8 @@ shows that zoo's tours.
 | `louisville` | `Louisville Zoo` |
 | `disney` | `Disney&#x27;s Animal Kingdom` |
 | `newport` | `Newport Aquarium` |
+| `akron` | `Akron Zoo` |
+| `indianapolis` | `Indianapolis Zoo` |
 
 Example: `<p class="where"><a href="../../?zoo=columbus#tours">Columbus Zoo &amp; Aquarium</a> · Photo Tour #6</p>`.
 
@@ -438,7 +449,8 @@ order, and ends at the oldest tour.
   When you change a tour's lead photo, rewrite its card's `hand` caption in the same change.
 - The card's `summary` is the same text as the tour page's `<p class="tour-summary">`, in the
   first person, and the tour's `blogPost` `"description"` in the JSON-LD matches it.
-- `data-zoo` is one of `columbus`, `cincinnati`, `louisville`, `newport`, `disney` or `more`.
+- `data-zoo` is one of `columbus`, `cincinnati`, `louisville`, `newport`, `disney`, `akron`,
+  `indianapolis` or `more`.
 - The newest tour card goes first.
 - The hero slides at the top use the `home-hero-*` photos. When a hero photo changes, rewrite that
   slide's title, text and dot label so they describe the new photo.
@@ -552,7 +564,7 @@ Work on a new branch, never on `main`. Then, in order:
    template" for the order of the parts.
 4. **Date.** Set the `<time datetime>`, the date text, `article:published_time` and the JSON-LD
    `datePublished` to the post's date.
-5. **Where line.** Write the zoo and tour number. If the zoo is one of the five in "The zoo
+5. **Where line.** Write the zoo and tour number. If the zoo is one of the seven in "The zoo
    name", link the zoo name (see "Wayfinding links").
 6. **Summary.** Write the `<p class="tour-summary">` from the post's own words: one to three
    first-person sentences (see "The tour summary"). Put the same text in the meta description,

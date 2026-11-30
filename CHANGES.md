@@ -2,6 +2,29 @@
 
 Newest entry first. Add an entry for every change to the site: the date, what changed, and why.
 
+## 2026-11-30: Akron Zoo and Indianapolis Zoo get their own filter
+
+**What changed.**
+
+- Seven tours moved out of "Field notes & more" to their zoo. Akron Zoo (5): Wild Asia, Akron
+  Zoo; Grizzly Ridge, Akron Zoo; Akron Zoo; A Blazing Hot Day in Akron; An Adventure at the
+  Akron Zoo. Indianapolis Zoo (2): Deserts, Indianapolis Zoo; A Wet Sunday at the Indianapolis
+  Zoo. Each one names its zoo in its own title and `where` line.
+- The zoo filter has two new options, "Akron Zoo (5)" and "Indianapolis Zoo (2)". "Field notes
+  & more" drops from 67 to 60. "All tours" stays at 157.
+- "Where should the safari go?" has an Akron Zoo card and an Indianapolis Zoo card. The card
+  grid is now four across on wide screens (two rows of four) and two across below 900 pixels.
+- The seven tour pages link the zoo name in their `where` line, like the other zoo tours.
+- `SITE-GUIDE.md`: Akron and Indianapolis added to "The zoo name" and the `data-zoo` list, and
+  a new rule: a tour whose post names one of the seven zoos goes under that zoo.
+
+**Why.** The owner asked for tours that name a zoo to be filed by that zoo, not under field notes.
+
+**Left in "Field notes & more".** Year-in-review posts that list Akron among several zoos (2025:
+A Year That Was Wild, 2024: A Wild Year, My Wild 2023 Year). Field-notes tours that only link to
+an Akron or Indianapolis tour as their older or newer neighbour (Carnivores Posing for Me, A
+Nice, Calm, Peaceful Walk, Six Hours and 30,000 Steps): their posts do not name either zoo.
+
 ## 2026-11-30: Photo audit follow-up: Tiger Taiga lead photo and red panda hero
 
 **What changed.**

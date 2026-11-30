@@ -3864,7 +3864,8 @@
   .by-zoo{padding:3.4rem 0 4.4rem;font-family:"Public Sans",system-ui,sans-serif;scroll-margin-top:20px;width:min(1180px,100% - 2.5rem);margin-inline:auto}
   .by-zoo h2{font-family:"Bitter",Georgia,serif;font-size:clamp(1.7rem,3.6vw,2.4rem);font-weight:800;text-align:center;margin:0;line-height:1.15}
   .by-zoo .lede{text-align:center;color:var(--ink-soft);margin-top:.6rem}
-  .zoo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem}
+  .zoo-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.2rem}
+  @media(max-width:900px){.zoo-grid{grid-template-columns:repeat(2,1fr)}}
   @media(max-width:620px){.zoo-grid{grid-template-columns:repeat(2,1fr)}}
   .zoo-card{
     background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
@@ -4020,7 +4021,9 @@
         <option value="louisville">Louisville Zoo (4)</option>
         <option value="newport">Newport Aquarium (1)</option>
         <option value="disney">Disney's Animal Kingdom (1)</option>
-        <option value="more">Field notes &amp; more (67)</option>
+        <option value="akron">Akron Zoo (5)</option>
+        <option value="indianapolis">Indianapolis Zoo (2)</option>
+        <option value="more">Field notes &amp; more (60)</option>
       </select>
     </div>
   </div>
@@ -4798,7 +4801,7 @@
       </a>
   </article>
 
-  <article id="wild-asia-akron-zoo" class="tour" data-zoo="more">
+  <article id="wild-asia-akron-zoo" class="tour" data-zoo="akron">
     <a class="tour-link" href="tours/wild-asia-akron-zoo/">
     <div class="polaroid">
       <span class="tape" aria-hidden="true"></span>
@@ -4814,7 +4817,7 @@
       </a>
   </article>
 
-  <article id="deserts-indianapolis-zoo" class="tour" data-zoo="more">
+  <article id="deserts-indianapolis-zoo" class="tour" data-zoo="indianapolis">
     <a class="tour-link" href="tours/deserts-indianapolis-zoo/">
     <div class="polaroid">
       <span class="tape" aria-hidden="true"></span>
@@ -4830,7 +4833,7 @@
       </a>
   </article>
 
-  <article id="grizzly-ridge-akron-zoo" class="tour" data-zoo="more">
+  <article id="grizzly-ridge-akron-zoo" class="tour" data-zoo="akron">
     <a class="tour-link" href="tours/grizzly-ridge-akron-zoo/">
     <div class="polaroid">
       <span class="tape" aria-hidden="true"></span>
@@ -4942,7 +4945,7 @@
       </a>
   </article>
 
-  <article id="akron-zoo" class="tour" data-zoo="more">
+  <article id="akron-zoo" class="tour" data-zoo="akron">
     <a class="tour-link" href="tours/akron-zoo/">
     <div class="polaroid">
       <span class="tape" aria-hidden="true"></span>
@@ -5294,7 +5297,7 @@
       </a>
   </article>
 
-  <article id="a-blazing-hot-day-in-akron" class="tour" data-zoo="more">
+  <article id="a-blazing-hot-day-in-akron" class="tour" data-zoo="akron">
     <a class="tour-link" href="tours/a-blazing-hot-day-in-akron/">
     <div class="polaroid">
       <span class="tape" aria-hidden="true"></span>
@@ -5678,7 +5681,7 @@
       </a>
   </article>
 
-  <article id="an-adventure-at-the-akron-zoo" class="tour" data-zoo="more">
+  <article id="an-adventure-at-the-akron-zoo" class="tour" data-zoo="akron">
     <a class="tour-link" href="tours/an-adventure-at-the-akron-zoo/">
     <div class="polaroid">
       <span class="tape" aria-hidden="true"></span>
@@ -6078,7 +6081,7 @@
       </a>
   </article>
 
-  <article id="a-wet-sunday-at-the-indianapolis-zoo" class="tour" data-zoo="more">
+  <article id="a-wet-sunday-at-the-indianapolis-zoo" class="tour" data-zoo="indianapolis">
     <a class="tour-link" href="tours/a-wet-sunday-at-the-indianapolis-zoo/">
     <div class="polaroid">
       <span class="tape" aria-hidden="true"></span>
@@ -6584,6 +6587,16 @@
       <span class="z-sub">The Florida road trip — Kilimanjaro Safaris</span>
       <span class="z-go">See the tours ›</span>
     </button>
+    <button type="button" class="zoo-card" data-filter-zoo="akron">
+      <span class="z-name">Akron Zoo</span>
+      <span class="z-sub">Grizzly Ridge, Wild Asia and a blazing hot day</span>
+      <span class="z-go">See the tours ›</span>
+    </button>
+    <button type="button" class="zoo-card" data-filter-zoo="indianapolis">
+      <span class="z-name">Indianapolis Zoo</span>
+      <span class="z-sub">The Deserts dome, meerkats and sand cats</span>
+      <span class="z-go">See the tours ›</span>
+    </button>
     <button type="button" class="zoo-card" data-filter-zoo="more">
       <span class="z-name">Field notes &amp; more</span>
       <span class="z-sub">Birders, holiday posts, and safaris beyond the zoo gates</span>
@@ -6673,6 +6686,8 @@
     louisville: 'Louisville Zoo',
     newport: 'Newport Aquarium',
     disney: "Disney's Animal Kingdom",
+    akron: 'Akron Zoo',
+    indianapolis: 'Indianapolis Zoo',
     more: 'Field notes & more'
   };
   var prevBtn = document.getElementById('prevBtn');
