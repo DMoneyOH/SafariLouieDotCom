@@ -2,6 +2,15 @@
 
 Newest entry first. Add an entry for every change to the site: the date, what changed, and why.
 
+## 2026-11-30: 12 tours per page
+
+**What changed.** The home page shows 12 tours per page instead of 8 (`PER_PAGE` in the home
+page script). The `?page=N` in every tour link in the home page JSON-LD (the `blogPost` and
+`ItemList` entries) is recomputed for 12 per page, and the pager's starting text reads "Page 1
+of 14". All tours: 14 pages. Columbus 5, Cincinnati 3, Field notes & more 5, every other zoo 1.
+
+**Why.** The owner asked for it. The desktop grid is three cards wide, so 8 left a gap on every
+page. 12 fills full rows at one, two and three columns.
 ## 2026-11-30: SITE-GUIDE.md ready for the maintainer handover
 
 **What changed.** `SITE-GUIDE.md` only. No page on the site changed.
