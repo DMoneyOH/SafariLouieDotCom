@@ -2,6 +2,25 @@
 
 Newest entry first. Add an entry for every change to the site: the date, what changed, and why.
 
+## 2026-11-30: Lewis & Clark are at the Columbus Zoo, not Cincinnati
+
+**What changed.**
+
+- The Lewis hero slide (kicker, text and photo credit, in the page and in the slide script) now
+  says Columbus Zoo.
+- The Lewis & Clark feature: the story runs in order (settling in at Columbus, his birthday
+  weekend, Earth Day) and the fact list says "photographed by Louie at the Columbus Zoo".
+- Two tours moved from Cincinnati to Columbus: Earth Day with Lewis the Tiger and Tyler's
+  Request: A HomeTown Safari. Their home cards, `where` lines and zoo links, photo `alt` text,
+  share-preview `alt` text and JSON-LD headlines changed to match.
+- Zoo filter counts: Columbus Zoo 54 to 56, Cincinnati Zoo 30 to 28.
+- `SITE-GUIDE.md`: a note that Lewis & Clark are at Columbus.
+
+**Why.** The owner pointed out that Lewis & Clark and their posts and photos are Columbus, not
+Cincinnati. Louie's own Asia Quest at 20 post says they arrived in January 2026, and both moved
+tours were posted after that (Tyler's on 30 March 2026, Earth Day on 22 April 2026) and show the
+brothers.
+
 ## 2026-11-30: Akron Zoo and Indianapolis Zoo get their own filter
 
 **What changed.**

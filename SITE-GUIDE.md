@@ -160,6 +160,10 @@ the start of the photo's file name.
   The three Lewis images (`home-hero-lewis.jpg`, `home-hero-lewis-small.jpg`, `home-lewis.jpg`)
   are crops of one moment from Louie's Earth Day reel. No still photo of that moment was found
   in his posts or saved originals, so leave them as they are.
+- **Lewis & Clark, the Amur tiger brothers, are at the Columbus Zoo and Aquarium.** They arrived
+  in January 2026 (Louie's Asia Quest at 20 post), and every Lewis or Clark photo and tour on the
+  site is from Columbus. Never label them, the Lewis hero or the Lewis & Clark feature as
+  Cincinnati (corrected 2026-11-30 at the owner's request).
 - Use lowercase letters, digits and hyphens only. No spaces. The site is case-sensitive, so
   `Fiona.JPG` and `fiona.jpg` are different files.
 - Keep `alt` text on every photo, describing what the photo shows.
