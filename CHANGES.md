@@ -2,14 +2,21 @@
 
 Newest entry first. Add an entry for every change to the site: the date, what changed, and why.
 
-## 2026-11-30: About Safari Louie: his photos are taken on an iPhone
+## 2026-11-30: About Safari Louie: background and his iPhone photos
 
-**What changed.** The home page "About Safari Louie" section has a new paragraph, after the
-first one: Louie takes his photos with an iPhone (different models over the years), sometimes
-with an add-on lens attached, and never with a professional camera.
+**What changed.** The home page "About Safari Louie" section has two new paragraphs, after the
+first one:
 
-**Why.** The owner asked for it, so visitors know the photos come from everyday gear. The
-paragraph states only what the owner said: no phone models, lens brands or counts.
+- Background: animals are Louie's constant interest (YouTube videos, reading online, watching
+  the animals on his zoo visits), and he works at the Columbus Zoo and Aquarium, not as an
+  animal keeper.
+- His gear: Louie takes his photos with an iPhone (different models over the years), sometimes
+  with a lens attached, and never with a professional camera.
+
+**Why.** The owner asked for a little background on Louie, and for visitors to know the photos
+come from everyday gear. The paragraphs state only what the owner said: no phone models, lens
+brands, counts or job titles. The gear line says "takes his photos", not "every photo", because
+some throwback tours (2006) have photos from before the iPhone existed.
 
 ## 2026-11-30: Photo audit follow-up: Tiger Taiga lead photo and red panda hero
 
