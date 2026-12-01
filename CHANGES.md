@@ -2,6 +2,13 @@
 
 Newest entry first. Add an entry for every change to the site: the date, what changed, and why.
 
+## 2026-12-01: Guide and change log pushed with every review fix
+
+**What changed.** `SITE-GUIDE.md` only. "Review after Muse's updates" now says the updated
+`SITE-GUIDE.md` and `CHANGES.md` go to the repo in the same push as every fix.
+
+**Why.** The owner asked for it, so Muse always reads the current rules from `main`.
+
 ## 2026-12-01: Muse publishes directly to main; review after her updates
 
 **What changed.** `SITE-GUIDE.md` only. No page on the site changed.

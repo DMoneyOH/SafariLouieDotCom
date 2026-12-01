@@ -186,6 +186,8 @@ format, photos, names, wording and the site-check list above. The email only sta
 The commits on `main` are what gets checked.
 
 - **Anything broken is fixed straight on `main`**, with a `CHANGES.md` entry.
+- **The updated `SITE-GUIDE.md` and `CHANGES.md` are pushed to the repo in the same push as every
+  fix**, so Muse always reads the current rules from `main`.
 - **Every fix also adds a rule to this guide**, saying plainly how to avoid that mistake next
   time. Add it to the section it belongs to, and to "The rules people trip on most" when it is
   likely to happen again.
