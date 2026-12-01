@@ -2,6 +2,15 @@
 
 Newest entry first. Add an entry for every change to the site: the date, what changed, and why.
 
+## 2026-12-01: Publishing and checklist match Muse's direct-to-main rule
+
+**What changed.** `SITE-GUIDE.md` only. "Checklist: adding a new tour" and "Publishing" still
+said never to change `main`. Both now say Muse commits straight to `main` and everyone else uses
+a branch and a pull request.
+
+**Why.** The two sections contradicted "Start here for maintainers", so a review applying the
+guide literally would have flagged every one of Muse's commits.
+
 ## 2026-12-01: Guide and change log pushed with every review fix
 
 **What changed.** `SITE-GUIDE.md` only. "Review after Muse's updates" now says the updated

@@ -649,7 +649,8 @@ its `og:image` and `twitter:image`. Keep those pointing at a real file in `asset
 
 ## Checklist: adding a new tour
 
-Work on a new branch, never on `main`. Then, in order:
+Muse commits straight to `main`; everyone else works on a new branch (see "Start here for
+maintainers"). Then, in order:
 
 1. **Slug.** Make the slug from the tour title (see "Folder layout").
 2. **Photos.** Pick up to four photos from the tour's own post, by "Photos per tour: up to
@@ -721,10 +722,12 @@ captions and dates).
 
 - GitHub Pages publishes the `main` branch to https://dmoneyoh.github.io/SafariLouieDotCom/.
   Anything on `main` is live.
-- Never change `main` directly. Make every change on a new branch.
-- Open a pull request (PR) for the branch. The owner previews it before anything is merged.
-- Nothing merges until the owner says so, in the form "merge commit PR N". Merge that PR with a
-  merge commit, not squash or rebase.
+- Muse commits straight to `main`, then sends the owner a "Safari Louie" email saying what went
+  live. Fixes from a review after her updates also go straight to `main`.
+- Everyone else never changes `main` directly: make the change on a new branch and open a pull
+  request (PR). The owner previews it before anything is merged.
+- A PR merges only when the owner says so, in the form "merge commit PR N". Merge it with a merge
+  commit, not squash or rebase.
 - Add an entry to `CHANGES.md` for every change: the date, what changed, and why.
 
 ## Facebook import, 2026-11-29 (record only, do not repeat)
