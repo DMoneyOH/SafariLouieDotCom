@@ -2,6 +2,20 @@
 
 Newest entry first. Add an entry for every change to the site: the date, what changed, and why.
 
+## 2026-12-01: Muse publishes directly to main; review after her updates
+
+**What changed.** `SITE-GUIDE.md` only. No page on the site changed.
+
+- "Start here for maintainers": Muse now commits straight to `main` (no branch, pull request or
+  merge go), adds a `CHANGES.md` entry in the same push, and sends the owner an email with "Safari
+  Louie" in the subject saying what went live. Everyone else still uses a branch and a PR.
+- New section "Review after Muse's updates": Maeve-main or Max reviews every commit on `main`
+  since the last review, fixes anything broken straight on `main`, and adds a rule to this guide
+  for every fix so the mistake does not repeat.
+
+**Why.** The owner allowed Muse to publish without waiting for a merge go (2026-12-01), and asked
+for a review after each of her updates.
+
 ## 2026-11-30: 12 tours per page
 
 **What changed.** The home page shows 12 tours per page instead of 8 (`PER_PAGE` in the home
