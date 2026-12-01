@@ -9,16 +9,30 @@ Do not redesign it.
 
 - **Muse** does the routine upkeep: adding Louie's new Facebook posts as tours, and small fixes
   the owner asks for.
-- **Maeve-main or Max** runs a site check (see "Site check"), only when the owner asks for one.
-- **The owner (the Director)** previews every change and decides what goes live.
+- **Maeve-main or Max** reviews Muse's work after each "Safari Louie" email that reports new posts
+  (see "Review after Muse's updates"), and runs a full site check (see "Site check") when the owner
+  asks for one.
+- **The owner (the Director)** previews every change from anyone other than Muse and decides what
+  goes live.
 
-**How a change goes live.**
+**How a change goes live: Muse.** The owner allowed Muse to publish directly (2026-12-01).
 
-1. Make the change on a new branch, never on `main`. `main` is the live site.
+1. Commit straight to `main`. No branch, no pull request and no merge go from the owner are needed.
+   `main` is the live site, so check every page you touched (step 15 of the checklist) before you
+   push.
+2. Add a dated entry to `CHANGES.md` in the same push: what changed and why.
+3. Send the owner an email with "Safari Louie" in the subject that says which posts or fixes went
+   live. That email starts the review.
+
+**How a change goes live: everyone else.**
+
+1. Make the change on a new branch, never on `main`.
 2. Add a dated entry to `CHANGES.md`: what changed and why.
 3. Open a pull request (PR) on GitHub for the branch.
 4. The owner previews it. Nothing merges until he says so, in the form "merge commit PR N". Merge
    that PR with a merge commit (not squash, not rebase). GitHub Pages then publishes `main`.
+   Exception: a fix made during a review after Muse's updates goes straight to `main` (see
+   "Review after Muse's updates").
 
 **The rules people trip on most.** Each one has a full section below.
 
@@ -163,6 +177,19 @@ only when the owner asks for one. It covers:
 - no family first names, and the fixed facts above are still true.
 
 Maintainers do not need to run one. Do the page check in step 15 of the checklist instead.
+
+## Review after Muse's updates
+
+When an email with "Safari Louie" in the subject says new posts or fixes went live, Maeve-main or
+Max reviews every commit on `main` since the last review against this guide: code, design,
+format, photos, names, wording and the site-check list above. The email only starts the review.
+The commits on `main` are what gets checked.
+
+- **Anything broken is fixed straight on `main`**, with a `CHANGES.md` entry.
+- **Every fix also adds a rule to this guide**, saying plainly how to avoid that mistake next
+  time. Add it to the section it belongs to, and to "The rules people trip on most" when it is
+  likely to happen again.
+- The owner is told what was broken and which rule was added.
 
 ## Folder layout
 
