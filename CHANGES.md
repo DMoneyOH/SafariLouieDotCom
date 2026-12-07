@@ -2,6 +2,27 @@
 
 Newest entry first. Add an entry for every change to the site: the date, what changed, and why.
 
+## 2026-12-07: New tour: Merry Christmas from the Safari Family 2026
+
+**What changed.**
+
+- One of Louie's Facebook posts is now on the site, with its post text edited for grammar and
+  punctuation in his voice, a tour summary from the post, and four of his photos from the post:
+  - `merry-christmas-from-the-safari-family-2026`, Merry Christmas from the Safari Family 2026, Season's Greetings, 6 December 2026.
+- Filing: the post names no zoo, so it is filed under Field notes & more as Season's Greetings,
+  like the 2025 Christmas post. Its title adds the year because "Merry Christmas from the Safari
+  Family" is already used by the 2025 tour.
+- The post has 21 photos. The first is a greeting card, so it is not used. The four photos used
+  are the first four labelled animal photos, one per species: Straw-Colored Fruit Bat (the lead),
+  Malayan Flying Fox, Amur Tigers and Bumblebee Poison Dart Frog. The lead photo's largest copy
+  is 960 pixels wide, so it is used as served.
+- Home page: one new card, `blogPost` and `ItemList` entries, and the tour counts (158 in all,
+  Field notes & more 61). `sitemap.xml` lists the new page. Fiona the Hippo, the tour before it,
+  links forward to it as its newer tour.
+
+**Why.** Louie posted it on 6 December 2026, and the weekly new-post check adds each new
+tour-style post as a tour.
+
 ## 2026-12-01: Publishing and checklist match Muse's direct-to-main rule
 
 **What changed.** `SITE-GUIDE.md` only. "Checklist: adding a new tour" and "Publishing" still
